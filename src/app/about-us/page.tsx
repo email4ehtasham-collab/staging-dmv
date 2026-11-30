@@ -13,6 +13,7 @@ import { pageMetadata } from "@/lib/seo/resolve";
 
 import StarsIcon from '@/assets/stars.svg';
 import PageSchema from "@/components/Schema/PageSchema";
+import { withOgImage } from "@/data/seo/ogImages";
 
 const baseMetadata: Metadata = {
   title: "About DMV General Contracting Group | Licensed General Contractor Bethesda MD",
@@ -24,7 +25,7 @@ const baseMetadata: Metadata = {
 };
 
 export function generateMetadata(): Promise<Metadata> {
-  return pageMetadata("/about-us", baseMetadata);
+  return pageMetadata("/about-us", baseMetadata).then((metadata) => withOgImage(metadata, "/about-us"));
 }
 
 function AboutPage() {

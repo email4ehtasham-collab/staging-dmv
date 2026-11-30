@@ -7,6 +7,7 @@ import { pageMetadata } from "@/lib/seo/resolve";
 import styles from './style.module.scss';
 import Faqs from './faqs';
 import PageSchema from "@/components/Schema/PageSchema";
+import { withOgImage } from "@/data/seo/ogImages";
 
 const baseMetadata: Metadata = {
   title: "FAQs Concerning Our General Contractor Services",
@@ -18,7 +19,7 @@ const baseMetadata: Metadata = {
 };
 
 export function generateMetadata(): Promise<Metadata> {
-  return pageMetadata("/faqs", baseMetadata);
+  return pageMetadata("/faqs", baseMetadata).then((metadata) => withOgImage(metadata, "/faqs"));
 }
 
 function FaqPage() {

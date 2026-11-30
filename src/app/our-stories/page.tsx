@@ -7,6 +7,7 @@ import styles from "./style.module.scss";
 import NavitemActive from "@/components/Common/NavitemActive";
 import GoogleReviews from "@/components/Testimonials/GoogleReviews";
 import PageSchema from "@/components/Schema/PageSchema";
+import { withOgImage } from "@/data/seo/ogImages";
 
 const baseMetadata: Metadata = {
     title: "Behind The Scenes Where Our Construction Projects Take Shape",
@@ -19,7 +20,7 @@ const baseMetadata: Metadata = {
 };
 
 export function generateMetadata(): Promise<Metadata> {
-    return pageMetadata("/our-stories", baseMetadata);
+    return pageMetadata("/our-stories", baseMetadata).then((metadata) => withOgImage(metadata, "/our-stories"));
 }
 
 export default function OurStoriesPage() {

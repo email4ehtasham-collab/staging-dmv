@@ -14,7 +14,7 @@ export default function CtaBanner() {
             id="cta-title"
             size="large"
             tone="inverse"
-            eyebrow={<Badge className={styles.badge}>Free Consultation</Badge>}
+            eyebrow={<Badge className={styles.badge + " nostars"} variant="primary_red">Free Consultation</Badge>}
             title="Planning a Home Renovation or Upgrade?"
             text={<>Speak directly with our <strong>project managers &amp; architectural designers</strong> today for a <strong>complimentary estimate</strong>.</>}
           />

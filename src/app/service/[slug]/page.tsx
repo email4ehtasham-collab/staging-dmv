@@ -12,6 +12,7 @@ import StarsIcon from '@/assets/stars.svg';
 
 import styles from "./style.module.scss";
 import PageSchema from "@/components/Schema/PageSchema";
+import { withOgImage } from "@/data/seo/ogImages";
 
 export function generateStaticParams() {
     return ServiceData.map((service) => ({ slug: service.slug }));
@@ -34,7 +35,7 @@ export async function generateMetadata(
     alternates: {
         canonical: `/service/${slug}`,
     },
-  });
+  }).then((metadata) => withOgImage(metadata, `/service/${slug}`));
 
 }
 

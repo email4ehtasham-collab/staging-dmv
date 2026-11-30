@@ -6,6 +6,7 @@ import ServiceData from "@/data/services/ServiceData";
 import locationMetadata from "@/data/services/locationMetadata";
 import getDynamicLocationComponent, { getLocationStaticParams } from "../../getDynamicLocationComponent";
 import PageSchema from "@/components/Schema/PageSchema";
+import { withOgImage } from "@/data/seo/ogImages";
 
 export const dynamicParams = false;
 
@@ -34,7 +35,7 @@ export async function generateMetadata(
         alternates: {
             canonical: `/service/${slug}/${location}`,
         },
-    });
+    }).then((metadata) => withOgImage(metadata, `/service/${slug}/${location}`));
 }
 
 export default async function Page({ params }: { params: Promise<{ slug: string; location: string }> }) {

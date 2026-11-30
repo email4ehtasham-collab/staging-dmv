@@ -11,6 +11,8 @@ type Neighborhood = {
   description: string;
   tag: string;
   icon: NeighborhoodIcon;
+  /** USPS zip code(s) for the neighborhood. */
+  zips: string[];
 };
 
 type PermitRow = {
@@ -32,6 +34,7 @@ const neighborhoods: Neighborhood[] = [
       "Victorian rowhouses sit inside the Capitol Hill Historic District, where exterior changes go through historic review.",
     tag: "Historic district",
     icon: "landmark",
+    zips: ["20002", "20003"],
   },
   {
     name: "Georgetown",
@@ -39,6 +42,7 @@ const neighborhoods: Neighborhood[] = [
       "Federal and Victorian rowhouses here have exterior work reviewed by the Commission of Fine Arts under the Old Georgetown Act.",
     tag: "Old Georgetown Act",
     icon: "landmark",
+    zips: ["20007"],
   },
   {
     name: "Chevy Chase DC",
@@ -46,6 +50,7 @@ const neighborhoods: Neighborhood[] = [
       "Detached colonials and Tudors on tree-lined streets are often ready for new kitchens, baths and additions.",
     tag: "Tree-lined streets",
     icon: "trees",
+    zips: ["20015"],
   },
   {
     name: "The Palisades",
@@ -53,6 +58,7 @@ const neighborhoods: Neighborhood[] = [
       "Bungalows, colonials and newer homes above the Potomac make additions and whole-house updates common.",
     tag: "Above the Potomac",
     icon: "house",
+    zips: ["20016"],
   },
   {
     name: "Forest Hills",
@@ -60,6 +66,7 @@ const neighborhoods: Neighborhood[] = [
       "Larger detached houses near Rock Creek Park suit whole-home renovations and additions.",
     tag: "Rock Creek Park",
     icon: "trees",
+    zips: ["20008"],
   },
 ];
 
@@ -198,7 +205,16 @@ export default function DcGuide() {
                     <NeighborhoodIcon icon={neighborhood.icon} />
                   </span>
                   <h3>{neighborhood.name}</h3>
-                  <p>{neighborhood.description}</p>
+                  <p>
+                    {neighborhood.description} {neighborhood.zips.length > 1 ? "Zip codes" : "Zip code"}:{" "}
+                    {neighborhood.zips.map((zip, index) => (
+                      <span key={zip}>
+                        {index > 0 ? " and " : ""}
+                        <strong>{zip}</strong>
+                      </span>
+                    ))}
+                    .
+                  </p>
                 </div>
               </article>
             ))}
@@ -225,7 +241,7 @@ export default function DcGuide() {
             title="Who Issues Building Permits in Washington, DC?"
             text={
               <>
-                The DC Department of Buildings (DOB) issues building permits in Washington, DC. That covers additions, interior alterations and new plumbing, electrical or HVAC work. DOB&apos;s list exempts finish work such as painting, tiling, carpeting, cabinets and countertops, but only outside historic districts. Inside one, the Historic Preservation Office, or the Commission of Fine Arts in Georgetown, also reviews exterior changes. Common District jobs and their reviewers:
+                <strong>The DC Department of Buildings (DOB) issues building permits in Washington, DC.</strong> That covers additions, interior alterations and new plumbing, electrical or HVAC work. DOB&apos;s list exempts finish work such as painting, tiling, carpeting, cabinets and countertops, but only outside historic districts. Inside one, the Historic Preservation Office, or the Commission of Fine Arts in Georgetown, also reviews exterior changes. Common District jobs and their reviewers:
               </>
             }
           />

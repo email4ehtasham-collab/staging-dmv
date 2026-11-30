@@ -86,15 +86,15 @@ const aduFaqs: Faq[] = [
 const bethesdaFaqs: Faq[] = [
   {
     question: "Are you licensed to work in Bethesda, MD?",
-    answer: "Yes. Maryland Home Improvement Commission license #156178 covers our home improvement work in Bethesda and every other Maryland county. The state's license search shows it as active. General liability insurance is in force on all Bethesda sites.",
+    answer: <><strong>Yes. Maryland Home Improvement Commission license #156178 covers our home improvement work in Bethesda and every other Maryland county.</strong> The state&apos;s license search shows it as active. General liability insurance is in force on all Bethesda sites.</>,
   },
   {
     question: "Who issues building permits in Bethesda?",
-    answer: "Montgomery County DPS issues building permits in Bethesda, and WSSC Water issues plumbing and gas permits. Homes in incorporated towns such as Somerset also need a town permit. Historic districts add a Historic Area Work Permit for exterior changes.",
+    answer: <><strong>Montgomery County DPS issues building permits in Bethesda, and WSSC Water issues plumbing and gas permits.</strong> Homes in incorporated towns such as Somerset also need a town permit. Historic districts add a Historic Area Work Permit for exterior changes.</>,
   },
   {
     question: "How much does a general contractor cost?",
-    answer: "Usually 10% to 20% of the project cost, and up to 25% or 30% on complex custom work. The fee is built into the total on your estimate, not added later. It pays for scheduling trades, permits, supervision and responsibility for the result.",
+    answer: <><strong>Usually 10% to 20% of the project cost, and up to 25% or 30% on complex custom work.</strong> The fee is built into the total on your estimate, not added later. It pays for scheduling trades, permits, supervision and responsibility for the result.</>,
   },
   {
     question: "What is the difference between a contractor and a general contractor?",
@@ -109,15 +109,15 @@ const bethesdaFaqs: Faq[] = [
 const washingtonDcFaqs: Faq[] = [
   {
     question: "Are you licensed to work in Washington, DC?",
-    answer: "Yes. We hold DC DLCP license #410526000209, which you can confirm in the District's Scout database or the DLCP online portal. Across the line in Maryland, MHIC #156178 applies. Every District site is insured under our general liability policy, and DC trade licenses cover the electrical, plumbing and mechanical work.",
+    answer: <><strong>Yes. We hold DC DLCP license #410526000209, which you can confirm in the District&apos;s Scout database or the DLCP online portal.</strong> Across the line in Maryland, MHIC #156178 applies. Every District site is insured under our general liability policy, and DC trade licenses cover the electrical, plumbing and mechanical work.</>,
   },
   {
     question: "Who issues building permits in Washington, DC?",
-    answer: "The DC Department of Buildings issues them. In a historic district, the Historic Preservation Office also reviews exterior plans, and in Georgetown the Commission of Fine Arts does. A condo building adds its own sign-off on top. Our office assembles and submits each filing for you.",
+    answer: <><strong>The DC Department of Buildings issues them.</strong> In a historic district, the Historic Preservation Office also reviews exterior plans, and in Georgetown the Commission of Fine Arts does. A condo building adds its own sign-off on top. Our office assembles and submits each filing for you.</>,
   },
   {
     question: "How much does a general contractor cost in DC?",
-    answer: "DC general contractors usually add 10% to 20% to the build cost, and 25% to 30% on demanding custom work. You are paying for trade coordination, DOB and preservation paperwork, a supervisor on site each day and one company liable for the outcome. In our estimates it is built into the line-item price, not added at the end.",
+    answer: <><strong>DC general contractors usually add 10% to 20% to the build cost, and 25% to 30% on demanding custom work.</strong> You are paying for trade coordination, DOB and preservation paperwork, a supervisor on site each day and one company liable for the outcome. In our estimates it is built into the line-item price, not added at the end.</>,
   },
   {
     question: "What is the difference between a contractor and a general contractor?",

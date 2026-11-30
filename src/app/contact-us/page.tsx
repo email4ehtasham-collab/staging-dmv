@@ -9,6 +9,7 @@ import GoogleMap from '@/components/GoogleMap';
 
 import StarsIcon from '@/assets/stars.svg';
 import PageSchema from "@/components/Schema/PageSchema";
+import { withOgImage } from "@/data/seo/ogImages";
 
 const baseMetadata: Metadata = {
   title: "Contact DMV General Contracting Group | Free Consultation Bethesda MD",
@@ -20,7 +21,7 @@ const baseMetadata: Metadata = {
 };
 
 export function generateMetadata(): Promise<Metadata> {
-  return pageMetadata("/contact-us", baseMetadata);
+  return pageMetadata("/contact-us", baseMetadata).then((metadata) => withOgImage(metadata, "/contact-us"));
 }
 
 

@@ -42,10 +42,10 @@ export default function HeroBanner() {
             DMV General Contracting Group is a <strong>licensed residential general contractor in Maryland and DC</strong>, with <strong>35 years of experience</strong> in home remodeling. We design, permit and build kitchens, bathrooms, basements, ADUs, additions and whole-home renovations under <strong>one contract</strong>, so you never have to hire and schedule separate trades yourself.
           </p>
           <div className={styles.actions}>
-            <Button href="/contact-us" data-estimate-trigger icon={<ArrowIcon />}>
+            <Button href="/contact-us" variant="primary_red" data-estimate-trigger icon={<ArrowIcon />}>
               Get Free Estimate
             </Button>
-            <Button href="tel:+12407301292" variant="secondary" icon={<PhoneIcon />} iconPosition="left">
+            <Button href="tel:+12407301292" variant="primary" icon={<PhoneIcon />} iconPosition="left">
               +1 240-730-1292
             </Button>
           </div>

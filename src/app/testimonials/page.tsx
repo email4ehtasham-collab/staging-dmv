@@ -9,6 +9,7 @@ import { Suspense } from "react";
 
 import StarsIcon from '@/assets/stars.svg';
 import PageSchema from "@/components/Schema/PageSchema";
+import { withOgImage } from "@/data/seo/ogImages";
 
 const GlobalStyles = createGlobalStyle`
     .modal-video {
@@ -114,7 +115,7 @@ const baseMetadata: Metadata = {
 };
 
 export function generateMetadata(): Promise<Metadata> {
-  return pageMetadata("/testimonials", baseMetadata);
+  return pageMetadata("/testimonials", baseMetadata).then((metadata) => withOgImage(metadata, "/testimonials"));
 }
 
 

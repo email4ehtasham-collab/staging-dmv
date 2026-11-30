@@ -10,6 +10,7 @@ import StarsIcon from '@/assets/stars.svg';
 import styles from "./style.module.scss";
 import ProjectsVideos from "@/components/ProjectsVideos/ProjectsVideos";
 import PageSchema from "@/components/Schema/PageSchema";
+import { withOgImage } from "@/data/seo/ogImages";
 
 const baseMetadata: Metadata = {
   title: "Home Renovation Projects & Portfolio | DMV General Contracting Group Bethesda MD",
@@ -21,7 +22,7 @@ const baseMetadata: Metadata = {
 };
 
 export function generateMetadata(): Promise<Metadata> {
-  return pageMetadata("/projects", baseMetadata);
+  return pageMetadata("/projects", baseMetadata).then((metadata) => withOgImage(metadata, "/projects"));
 }
 
 export default function ProjectsPage() {

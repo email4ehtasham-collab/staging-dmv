@@ -2,7 +2,7 @@ import { ButtonHTMLAttributes, ReactNode } from "react";
 import Link from "next/link";
 import styles from "./style.module.scss";
 
-type ButtonVariant = "primary" | "secondary" | "white";
+type ButtonVariant = "primary" | "secondary" | "white" | "primary_red" | "accent";
 
 interface ButtonBaseProps {
   variant?: ButtonVariant;

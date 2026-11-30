@@ -1,7 +1,7 @@
 import { ReactNode } from "react";
 import styles from "./style.module.scss";
 
-type BadgeVariant = "brand" | "accent";
+type BadgeVariant = "brand" | "accent" | "primary_red";
 
 interface BadgeProps {
   children: ReactNode;

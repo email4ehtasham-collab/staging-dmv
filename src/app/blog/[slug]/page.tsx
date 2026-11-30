@@ -11,6 +11,7 @@ import StarsIcon from '@/assets/stars.svg';
 
 import "./style.scss";
 import PageSchema from "@/components/Schema/PageSchema";
+import { withOgImage } from "@/data/seo/ogImages";
 
 export function generateStaticParams() {
   const slugs = new Set<string>([
@@ -36,7 +37,7 @@ export async function generateMetadata(
     alternates: {
       canonical: `/blog/${slug}`,
     },
-  });
+  }).then((metadata) => withOgImage(metadata, `/blog/${slug}`));
 }
 
 export default async function BlogDetailPage(

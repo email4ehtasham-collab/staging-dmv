@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/seo/resolve";
+import Link from "next/link";
 import Estimate from "@/components/Home/Estimate/Estimate";
 import FiveSteps from "@/components/Home/FiveSteps/FiveSteps";
 import HomeFaq from "@/components/Home/HomeFaq/HomeFaq";
@@ -12,8 +13,10 @@ import DcGuide from "@/components/ServiceArea/DcGuide";
 import DcProjectsReviews from "@/components/ServiceArea/DcProjectsReviews";
 import HomesMatrix from "@/components/ServiceArea/HomesMatrix";
 import ServiceAreaPage from "@/components/ServiceArea/ServiceAreaPage";
-import SupportingServices from "@/components/ServiceArea/SupportingServices";
 import PageSchema from "@/components/Schema/PageSchema";
+import BethesdaOfficeLocation from "@/components/ServiceArea/BethesdaOfficeLocation";
+import { GOOGLE_BUSINESS_PROFILE_URL } from "@/data/home/homePageMedia";
+import { withOgImage } from "@/data/seo/ogImages";
 
 const baseMetadata: Metadata = {
   title: "General Contractor in Washington, DC | Home Remodeling",
@@ -25,7 +28,7 @@ const baseMetadata: Metadata = {
 };
 
 export function generateMetadata(): Promise<Metadata> {
-  return pageMetadata("/service-area/washington-dc", baseMetadata);
+  return pageMetadata("/service-area/washington-dc", baseMetadata).then((metadata) => withOgImage(metadata, "/service-area/washington-dc"));
 }
 
 export default function WashingtonDcServiceAreaPage() {
@@ -35,46 +38,42 @@ export default function WashingtonDcServiceAreaPage() {
       badgeLabel="Service Area · Washington, DC"
       title="General Contractor & Home Remodeling in"
       titleAccent="Washington, DC"
-      intro="For rowhouse and condo owners in the District, DMV General Contracting Group is the licensed residential general contractor in Washington, DC. We design, permit and build remodels of rowhouses, condos and historic homes under one contract. Typical District jobs are English basement conversions, rowhouse kitchens, new baths, rear additions and full-house renovations, and our team brings 35 years of work on older homes to each one. Get a free estimate; the visit covers the house from cellar stairs to roof hatch. You can also call (240) 730-1292 any day."
+      intro={
+        <>
+          For rowhouse and condo owners in the District, DMV General Contracting Group is the licensed residential{" "}
+          <strong>general contractor in Washington, DC</strong>. We design, permit and build remodels of rowhouses, condos and historic homes under one contract. Typical District jobs are English basement conversions, rowhouse kitchens, new baths, rear additions and full-house renovations, and our team brings 35 years of work on older homes to each one.
+        </>
+      }
       credentials={[
         "DC DLCP #410526000209",
         "MHIC #156178",
-        "4.9 out of 5 on Google",
+        "4.9 on Google (59 reviews)",
         "1-year workmanship warranty",
       ]}
-      factsTitle="Working With Us in Washington, DC"
-      factsSubtitle="5 essential operational facts"
-      heroImage="/images/services/general-contractor.webp"
+      heroImage="/images/service-area/washington-dc/general-contractor-washington-dc.webp"
       heroImageAlt="General contractor remodeling a rowhouse in Washington, DC"
-      facts={[
-        {
-          label: "DC license",
-          value: "DLCP #410526000209",
-        },
-        {
-          label: "Permit agency",
-          value: "DC Department of Buildings (DOB)",
-        },
-        {
-          label: "Historic review",
-          value: "HPO and Old Georgetown Board submittals assembled in-house",
-        },
-        {
-          label: "Condo approvals",
-          value: "Board and management packages prepared for you",
-        },
-        {
-          label: "Warranty",
-          value: "1 year on workmanship",
-        },
+      glance={[
+        { label: "DC DLCP license", value: "#410526000209" },
+        { label: "Permit agency", value: "DC DOB" },
+        { label: "Historic review", value: "Handled in-house" },
+        { label: "Workmanship warranty", value: "1 year" },
       ]}
+      glanceLink={{ label: "See DC Pricing", href: "#costs" }}
+      reviewText="District homeowners rate our work 4.9 on Google (59 reviews)."
     >
       <PageSchema path="/service-area/washington-dc" />
 
       <HomeServices
         eyebrow="Services"
         title="Home Remodeling Services in Washington, DC"
-        text="Our home remodeling in Washington, DC covers seven core services, each adapted to the way District houses were built:"
+        citySlug="washington-dc"
+        showCardEyebrow={false}
+        text={
+          <>
+            Our <strong>home remodeling in Washington, DC</strong> covers seven core services, each adapted to the way District
+            houses were built:
+          </>
+        }
         align="center"
         serviceOrder={[
           "kitchen-remodeling",
@@ -88,6 +87,7 @@ export default function WashingtonDcServiceAreaPage() {
         serviceOverrides={[
           {
             slug: "kitchen-remodeling",
+            image: "/images/service-area/washington-dc/kitchen-remodeling-washington-dc.webp",
             eyebrow: "Kitchen remodeling in Washington, DC",
             title: "Kitchen Remodeling",
             href: "/service/kitchen-remodeling/washington-dc",
@@ -96,6 +96,7 @@ export default function WashingtonDcServiceAreaPage() {
           },
           {
             slug: "bathroom-remodeling",
+            image: "/images/service-area/washington-dc/bathroom-remodeling-washington-dc.webp",
             eyebrow: "Bathroom remodeling in Washington, DC",
             title: "Bathroom Remodeling",
             href: "/service/bathroom-remodeling/washington-dc",
@@ -104,6 +105,7 @@ export default function WashingtonDcServiceAreaPage() {
           },
           {
             slug: "basement-remodeling",
+            image: "/images/service-area/washington-dc/basement-remodeling-washington-dc.webp",
             eyebrow: "Basement remodeling in Washington, DC",
             title: "Basement Remodeling",
             href: "/service/basement-remodeling/washington-dc",
@@ -112,6 +114,7 @@ export default function WashingtonDcServiceAreaPage() {
           },
           {
             slug: "home-additions",
+            image: "/images/service-area/washington-dc/home-additions-washington-dc.webp",
             eyebrow: "Home additions in Washington, DC",
             title: "Home Additions",
             href: "/service/home-additions/washington-dc",
@@ -120,6 +123,7 @@ export default function WashingtonDcServiceAreaPage() {
           },
           {
             slug: "adu",
+            image: "/images/service-area/washington-dc/adu-construction-washington-dc.webp",
             eyebrow: "ADUs in Washington, DC",
             title: "ADU Construction",
             href: "/service/adu/washington-dc",
@@ -128,6 +132,7 @@ export default function WashingtonDcServiceAreaPage() {
           },
           {
             slug: "whole-home-renovation",
+            image: "/images/service-area/washington-dc/whole-home-renovation-washington-dc.webp",
             eyebrow: "Whole-home renovation in Washington, DC",
             title: "Whole-Home Renovation",
             imageAlt: "Whole-home renovation of a Washington, DC rowhouse",
@@ -135,63 +140,11 @@ export default function WashingtonDcServiceAreaPage() {
           },
           {
             slug: "design-build",
+            image: "/images/service-area/washington-dc/design-build-remodeling-washington-dc.webp",
             eyebrow: "Design-build remodeling",
             title: "Design-Build",
             imageAlt: "Design-build remodeling project in Washington, DC",
             desc: "We keep drawings, DOB filings and construction under one contract with design-build remodeling.",
-          },
-        ]}
-      />
-
-      <SupportingServices
-        eyebrow="Supporting Services"
-        title="Supporting trades are available across the District as well:"
-        text="One crew schedule covers whichever of these your project needs."
-        groups={[
-          {
-            title: "Systems",
-            icon: "systems",
-            links: [
-              { label: "Electrical services in DC", href: "/service/electrical-services/washington-dc" },
-              { label: "Plumbing services in DC", href: "/service/plumbing-services/washington-dc" },
-              { label: "HVAC in DC", href: "/service/hvac/washington-dc" },
-            ],
-          },
-          {
-            title: "Exteriors",
-            icon: "exterior",
-            links: [
-              { label: "Roofing in DC", href: "/service/roofing/washington-dc" },
-              { label: "Siding installation in DC", href: "/service/siding-installation/washington-dc" },
-            ],
-          },
-          {
-            title: "Interiors",
-            icon: "structure",
-            links: [
-              { label: "Framing in DC", href: "/service/framing/washington-dc" },
-              { label: "Drywall in DC", href: "/service/drywall/washington-dc" },
-              { label: "Flooring in DC", href: "/service/flooring-remodeling/washington-dc" },
-              { label: "Carpet installation in DC", href: "/service/carpet-installation/washington-dc" },
-            ],
-          },
-          {
-            title: "Outdoors",
-            icon: "outdoor",
-            links: [
-              { label: "Decks in DC", href: "/service/decks/washington-dc" },
-              { label: "Patios in DC", href: "/service/patios/washington-dc" },
-              { label: "Hardscaping in DC", href: "/service/hardscaping/washington-dc" },
-              { label: "Concrete work in DC", href: "/service/concrete/washington-dc" },
-              { label: "Fences in DC", href: "/service/fence-installation/washington-dc" },
-            ],
-          },
-          {
-            title: "Cleanouts",
-            icon: "cleanout",
-            links: [
-              { label: "Junk removal in DC", href: "/service/junk-removal/washington-dc" },
-            ],
           },
         ]}
       />
@@ -293,7 +246,7 @@ export default function WashingtonDcServiceAreaPage() {
         showContact={false}
       />
 
-      <ClientReviews id="home-reviews" />
+      <ClientReviews id="home-reviews" title="What DC Homeowners Say" />
       <LicensedInsured variant="washington-dc" />
 
       <DcProjectsReviews />
@@ -324,13 +277,77 @@ export default function WashingtonDcServiceAreaPage() {
         noteText="Maryland jobs follow county or city permit rules instead of DOB, and we file those too."
       />
 
+      <BethesdaOfficeLocation
+        sectionId="dc-location"
+        title="Our Office and Directions From Washington, DC"
+        workNoun="DC remodels"
+        mapTitle="DMV General Contracting Group LLC | General Contractor in Washington, DC"
+        mapUrl="https://www.google.com/maps/d/embed?mid=1UYs7FUNhU54UGGMhJhXPKzMrGpAwYPw&ehbc=2E312F&noprof=1"
+        text={
+          <>
+            Our crews work across{" "}
+            <a target="_blank" rel="noopener noreferrer" href="https://en.wikipedia.org/wiki/Washington,_D.C.">
+              Washington, DC
+            </a>{" "}
+            from our office in North Bethesda, just over the Maryland line. Visit us, or use the map to plan the drive.
+          </>
+        }
+        napTitle="Our office near Washington, DC"
+        directionsTitle="Driving from downtown DC"
+        directions={
+          <>
+            <p>From downtown DC near Farragut Square, the drive follows Wisconsin Avenue north. Follow these 4 steps:</p>
+            <ol>
+              <li>Take Massachusetts Avenue NW northwest to Wisconsin Avenue NW.</li>
+              <li>Turn right onto Wisconsin Avenue NW and continue north into Maryland through downtown Bethesda (MD-355).</li>
+              <li>North of Bethesda, MD-355 becomes Rockville Pike; turn left onto Old Georgetown Road.</li>
+              <li>Turn right onto Grand Park Avenue; our office is at #500.</li>
+            </ol>
+            <p>
+              The route ends at{" "}
+              <a href={GOOGLE_BUSINESS_PROFILE_URL} target="_blank" rel="noopener noreferrer">
+                11810 Grand Park Ave #500, North Bethesda, MD 20852
+              </a>
+              .
+            </p>
+          </>
+        }
+      />
+
       <HomeFaq
         variant="washington-dc"
         title="Frequently Asked Questions"
         text="Have a question that isn't here? Call us 7 days a week."
       />
 
-      <Estimate />
+      <Estimate
+        content={{
+          title: "Hire a Licensed General Contractor in Washington, DC",
+          text: (
+            <>
+              Rowhouses, condos and historic homes need a{" "}
+              <strong>licensed residential general contractor in Washington, DC</strong> who treats DOB permits and
+              historic review as part of the job. That is the service we bring to homeowners across the District.
+            </>
+          ),
+          intro: (
+            <>
+              Book a <Link href="/contact-us">free estimate</Link> through our site or at{" "}
+              <a href="tel:+12407301292">(240) 730-1292</a>, and pick a visit time that works for you, even on a
+              Saturday or Sunday.
+            </>
+          ),
+          contact: (
+            <>
+              <a href={GOOGLE_BUSINESS_PROFILE_URL} target="_blank" rel="noopener noreferrer">
+                DMV General Contracting Group LLC, 11810 Grand Park Ave #500, North Bethesda, MD 20852
+              </a>
+              . Phone <a href="tel:+12407301292">(240) 730-1292</a>. Email{" "}
+              <a href="mailto:support@dmv-gc.com">support@dmv-gc.com</a>. Open 7 days a week.
+            </>
+          ),
+        }}
+      />
     </ServiceAreaPage>
   );
 }

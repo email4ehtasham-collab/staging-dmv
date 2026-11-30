@@ -90,7 +90,7 @@ export default function About() {
             <Button href="/contact-us" data-estimate-trigger icon={<ArrowIcon />}>
               Schedule A Free Consultation
             </Button>
-            <Button href="/our-team" variant="secondary" icon={<ArrowIcon />}>
+            <Button href="/our-team" variant="accent" icon={<ArrowIcon />}>
               Meet Our Team
             </Button>
           </div>

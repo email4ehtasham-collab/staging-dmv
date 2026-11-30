@@ -16,6 +16,7 @@ import locationStyles from "@/components/ServiceLocation/service-location.module
 import servicesData from "@/data/services/ServiceData";
 import styles from "./style.module.scss";
 import PageSchema from "@/components/Schema/PageSchema";
+import { withOgImage } from "@/data/seo/ogImages";
 
 const baseMetadata: Metadata = {
   title: "General Contractor & Remodeling Services in Maryland & DC",
@@ -27,7 +28,7 @@ const baseMetadata: Metadata = {
 };
 
 export function generateMetadata(): Promise<Metadata> {
-  return pageMetadata("/services", baseMetadata);
+  return pageMetadata("/services", baseMetadata).then((metadata) => withOgImage(metadata, "/services"));
 }
 
 type ServiceItem = {

@@ -25,6 +25,7 @@ import { homeRecentProjects, homeServiceOverrides } from "@/data/home/homePageMe
 import { Metadata } from "next";
 import PageSchema from "@/components/Schema/PageSchema";
 import { pageMetadata } from "@/lib/seo/resolve";
+import { withOgImage } from "@/data/seo/ogImages";
 
 const baseMetadata: Metadata = {
   title: "General Contractor Maryland & DC | DMV General Contracting",
@@ -36,7 +37,7 @@ const baseMetadata: Metadata = {
 };
 
 export function generateMetadata(): Promise<Metadata> {
-  return pageMetadata("/", baseMetadata);
+  return pageMetadata("/", baseMetadata).then((metadata) => withOgImage(metadata, "/"));
 }
 
 

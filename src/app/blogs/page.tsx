@@ -7,6 +7,7 @@ import NavitemActive from "@/components/Common/NavitemActive";
 
 import styles from "./style.module.scss";
 import PageSchema from "@/components/Schema/PageSchema";
+import { withOgImage } from "@/data/seo/ogImages";
 
 const baseMetadata: Metadata = {
   title: "Discover Our Construction Blogs for Modern Building Ideas",
@@ -18,7 +19,7 @@ const baseMetadata: Metadata = {
 };
 
 export function generateMetadata(): Promise<Metadata> {
-    return pageMetadata("/blogs", baseMetadata);
+    return pageMetadata("/blogs", baseMetadata).then((metadata) => withOgImage(metadata, "/blogs"));
 }
 
 export default function ProjectsPage() {

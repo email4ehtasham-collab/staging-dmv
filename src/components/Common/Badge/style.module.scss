@@ -27,6 +27,11 @@
   background: var(--dmv-color-accent, #d4af37);
   color: var(--dmv-color-heading, #0f172a);
 }
+.primary_red {
+  border-color: rgba(212, 175, 55, 0.3);
+  background: var(--dmv-color-brand_red, #c63940);;
+  color: var(--dmv-color-inverse, #fff);
+}
 
 .icon {
   display: inline-flex;
