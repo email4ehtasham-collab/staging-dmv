@@ -1,6 +1,8 @@
 "use client";
+import ResponsiveImage from "@/components/Common/ResponsiveImage";
 
 import NavitemActive from "@/components/Common/NavitemActive";
+import ClientReviews from "@/components/Home/ClientReviews/ClientReviews";
 import Link from "next/link";
 import { useEffect } from "react";
 import { Accordion } from "react-bootstrap";
@@ -185,7 +187,7 @@ export default function Drywall({ data }) {
                     </div>
 
                     <div className="image-holder main-image">
-                        <img src={`.${data.image}`} alt={data.title}/>
+                        <ResponsiveImage src={`.${data.image}`} alt={data.title}/>
                     </div>
 
                     <div className="intro">
@@ -304,6 +306,7 @@ export default function Drywall({ data }) {
                     <div className="table-responsive">
                         <div className="table-holder">
                             <table className="cost-table level-table">
+                                <tbody>
                                 <tr>
                                 <th>Level</th>
                                 <th>Description</th>
@@ -339,6 +342,7 @@ export default function Drywall({ data }) {
                                 <td>Full skim coat over entire surface after Level 4; ultimate smooth finish</td>
                                 <td>Semi-gloss or gloss paint, strong raking light, high-end spaces</td>
                                 </tr>
+                                </tbody>
                             </table>
                         </div>
                     </div>
@@ -355,6 +359,7 @@ export default function Drywall({ data }) {
                     <div className="table-responsive">
                         <div className="table-holder">
                             <table className="cost-table type-table">
+                                <tbody>
                                 <tr>
                                 <th>Drywall Type</th>
                                 <th>Key Feature</th>
@@ -395,6 +400,7 @@ export default function Drywall({ data }) {
                                 <td>Bends for curved walls without breaking</td>
                                 <td>Arched openings, curved accent walls, radius corners</td>
                                 </tr>
+                                </tbody>
                             </table>
                         </div>
                     </div>
@@ -492,6 +498,7 @@ export default function Drywall({ data }) {
                     <div className="table-responsive">
                         <div className="table-holder">
                             <table className="cost-table remodel-table">
+                                <tbody>
                                 <tr>
                                 <th>Project Type</th>
                                 <th>Drywall Work Typically Involved</th>
@@ -520,6 +527,7 @@ export default function Drywall({ data }) {
                                 <td><strong>Whole-Home Renovation</strong></td>
                                 <td>Skim coat existing walls, patch after all trade rough-in, Level 5 finish where specified, uniform surface delivery for painting crew</td>
                                 </tr>
+                                </tbody>
                             </table>
                         </div>
                     </div>
@@ -532,6 +540,7 @@ export default function Drywall({ data }) {
                     <div className="table-responsive">
                         <div className="table-holder">
                             <table className="cost-table">
+                                <tbody>
                                 <tr>
                                 <th>Service</th>
                                 <th>Typical Cost Range</th>
@@ -587,6 +596,7 @@ export default function Drywall({ data }) {
                                 <td>$3.00 – $6.00 / sq ft</td>
                                 <td>Higher cost than walls due to overhead work</td>
                                 </tr>
+                                </tbody>
                             </table>
                         </div>
                     </div>
@@ -596,6 +606,8 @@ export default function Drywall({ data }) {
                         <p>Our team will assess the scope of your project and provide a detailed, no-surprise estimate — at no charge, with no obligation.</p>
                         <Link href="/contact-us" className="cta-btn">Schedule Free Drywall Estimate →</Link>
                     </div>
+
+                    <ClientReviews id="home-reviews" />
 
                     <h2>Why Choose DMV General Contracting Group for Drywall in Bethesda</h2>
                     <p>

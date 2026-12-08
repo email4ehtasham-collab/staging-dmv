@@ -31,11 +31,11 @@ function BlogsCard({image, title, description, slug, id}) {
             <LazyLoadImage src={image} alt={title} />
         </div>
         <div className='grid' data-gap="10" grid-item-width="1/1">
-            <h4 className='font-weight-bold'>
+            <h2 className='font-weight-bold h4'>
                 <Link to={`/blog/${slug}`} >
                     {title}
                 </Link>
-            </h4>
+            </h2>
             <div className='description-holder'>
                 <p>
                     {`${description.slice(0, 250)}...`}

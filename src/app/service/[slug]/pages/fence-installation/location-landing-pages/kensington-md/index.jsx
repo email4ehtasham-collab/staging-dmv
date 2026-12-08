@@ -69,7 +69,7 @@ const KensingtonMD = () => {
                     <div className="banner">
                         <div className="icon">🛡️</div>
                         <div>
-                            <h3>Fence Installation Built for Kensington's Larger Lots & Estate Properties</h3>
+                            <h2 className="h3">Fence Installation Built for Kensington's Larger Lots & Estate Properties</h2>
                             <p>Kensington is known for larger residential properties, mature landscaping, wooded lots, pools and custom homes where fence installation often involves significantly more planning than a simple backyard perimeter. DMV General Contracting Group installs fencing for privacy, security, pets, pool safety and property definition — with solutions selected around the home's architecture, lot conditions, terrain and neighborhood requirements.</p>
                         </div>
                     </div>
@@ -265,9 +265,9 @@ const KensingtonMD = () => {
                     <div className="internal-links">
                         <h2>Explore Our Other Services in Kensington, MD</h2>
                         <ul>
-                            <li><Link href="/service/home-additions/kensington-md">Home Additions in Kensington, MD</Link></li>
+                            <li>Home Additions in Kensington, MD</li>
                             <li><Link href="/service/kitchen-remodeling/kensington-md">Kitchen Remodeling in Kensington, MD</Link></li>
-                            <li><Link href="/service/bathroom-remodeling/kensington-md">Bathroom Remodeling in Kensington, MD</Link></li>
+                            <li>Bathroom Remodeling in Kensington, MD</li>
                             <li><Link href="/service/basement-remodeling/kensington-md">Basement Remodeling in Kensington, MD</Link></li>
                             <li><Link href="/service/design-build/kensington-md">Design-Build Contractor in Kensington, MD</Link></li>
                             <li><Link href="/service/decks/kensington-md">Decks & Porches in Kensington, MD</Link></li>

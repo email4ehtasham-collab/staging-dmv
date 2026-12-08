@@ -60,7 +60,7 @@ const GarrettParkMD = () => {
                 <div className="banner">
                     <div className="icon">🏠</div>
                     <div>
-                        <h3>Garrett Park's 1900s–1940s Bungalows Were Built Before Wall-to-Wall Carpet Was Standard — Which Means the Carpet Coming Up May Be Covering Original Hardwood Worth Refinishing, and the Staircase Being Carpeted May Have Craftsman Trim Worth Protecting</h3>
+                        <h2 className="h3">Garrett Park's 1900s–1940s Bungalows Were Built Before Wall-to-Wall Carpet Was Standard — Which Means the Carpet Coming Up May Be Covering Original Hardwood Worth Refinishing, and the Staircase Being Carpeted May Have Craftsman Trim Worth Protecting</h2>
                         <p>Garrett Park is one of Maryland's most architecturally coherent historic communities — a National Register Historic District whose Craftsman bungalows, Victorian cottages, and colonial revivals along the MARC Brunswick Line corridor were built in the era before wall-to-wall carpet was common practice. When old carpet is removed from a 1928 Garrett Park Craftsman bungalow, what lies underneath is not predictable the way it would be in a 1995 Kentlands colonial. It may be original fir or oak hardwood in refinishable condition — flooring worth uncovering rather than covering again. It may be wide-plank subfloor that shows the craft of original construction. Or it may be plywood from a mid-century renovation that proceeded carpet without reservation. DMV General Contracting Group checks what is actually underneath at every Garrett Park estimate — and we tell homeowners honestly what we find, including when refinishing makes more sense than recarpeting. On the staircases of Garrett Park's Craftsman bungalows, original stringer profiles, hand-finished newel posts, and period balusters carry the character of the home — and tack strip placement that would be perfectly appropriate on a 1965 Silver Spring split-level can damage woodwork on a 1930 Garrett Park bungalow that is genuinely irreplaceable. We install stair carpet using methods calibrated to the specific trim profiles of Garrett Park's bungalow era. No historic review process applies to interior carpet — your color, fiber, and style choices are entirely your own.</p>
                     </div>
                 </div>
@@ -339,7 +339,7 @@ const GarrettParkMD = () => {
                         <li><Link href="/service/siding-installation/garrett-park-md">Siding Installation in Garrett Park, MD</Link></li>
                         <li><Link href="/service/adu/garrett-park-md">ADU Construction in Garrett Park, MD</Link></li>
                         <li><Link href="/service/decks/garrett-park-md">Deck Building in Garrett Park, MD</Link></li>
-                        <li><Link href="/service/design-build/garrett-park-md">Design-Build Contractor in Garrett Park, MD</Link></li>
+                        <li>Design-Build Contractor in Garrett Park, MD</li>
                     </ul>
                 </div>
 

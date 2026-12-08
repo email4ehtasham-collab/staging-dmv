@@ -92,7 +92,7 @@
     background: #fff8f0;
     border-color: #f0cfa0;
 
-    h3 { color: #8B4513; }
+    h3, .h3 { color: #8B4513; }
   }
 
   .permit-banner {
@@ -111,7 +111,7 @@
       margin-top: 2px;
     }
 
-    h3 {
+    h3, .h3 {
       font-size: 16px;
       font-family: sans-serif;
       font-weight: 700;
@@ -169,7 +169,7 @@
     border-radius: 10px;
     border-top: 4px solid #6a1b9a;
 
-    h3 {
+    h3, .h3 {
       font-size: 16px;
       margin: 0 0 8px;
       color: #111;
@@ -217,7 +217,7 @@
     padding: 18px 16px;
     border-radius: 10px;
 
-    h3 {
+    h3, .h3 {
       font-size: 15px;
       font-family: sans-serif;
       font-weight: 700;
@@ -251,7 +251,7 @@
       background: #f3e5f5;
       border: 2px solid #6a1b9a;
 
-      h3 { color: #6a1b9a; }
+      h3, .h3 { color: #6a1b9a; }
       .permit-tag { background: #6a1b9a; }
     }
 
@@ -259,7 +259,7 @@
       background: #e3f0fa;
       border: 2px solid #2973b0;
 
-      h3 { color: #2973b0; }
+      h3, .h3 { color: #2973b0; }
       .permit-tag { background: #2973b0; }
     }
   }
@@ -277,7 +277,7 @@
     border: 1px solid #e1bee7;
     border-radius: 10px;
 
-    h3 {
+    h3, .h3 {
       font-size: 15px;
       font-family: sans-serif;
       margin: 0 0 4px;
@@ -333,7 +333,7 @@
     border: 1px solid #e1bee7;
     border-radius: 10px;
 
-    h3 {
+    h3, .h3 {
       font-size: 15px;
       font-family: sans-serif;
       margin: 0 0 4px;

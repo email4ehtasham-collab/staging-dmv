@@ -7,141 +7,6 @@ import { useMyContext } from "@/hooks/context";
 import "../city-service-style.scss";
 import "./style.scss";
 
-const schemaJsonLd = {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "LocalBusiness",
-      "@id": "https://www.dmv-gc.com/#business",
-      "name": "DMV-GC Group",
-      "alternateName": "DMV General Contracting Group LLC",
-      "url": "https://www.dmv-gc.com",
-      "telephone": "+12407301292",
-      "email": "support@dmv-gc.com",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "11810 Grand Park Ave, Suite 500",
-        "addressLocality": "North Bethesda",
-        "addressRegion": "MD",
-        "postalCode": "20852",
-        "addressCountry": "US"
-      },
-      "areaServed": {
-        "@type": "City",
-        "name": "North Bethesda",
-        "sameAs": "https://en.wikipedia.org/wiki/North_Bethesda,_Maryland"
-      },
-      "hasCredential": [
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "MHIC License #156178"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "DLCP License #410526000209"
-        }
-      ],
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "reviewCount": "97",
-        "bestRating": "5"
-      },
-      "priceRange": "$$$"
-    },
-    {
-      "@type": "Service",
-      "name": "Flooring Installation in North Bethesda, MD",
-      "serviceType": "Flooring Installation",
-      "provider": {
-        "@id": "https://www.dmv-gc.com/#business"
-      },
-      "areaServed": {
-        "@type": "City",
-        "name": "North Bethesda"
-      },
-      "description": "Full-service flooring installation and replacement in North Bethesda, MD. LVP, engineered hardwood, wide-plank oak, and porcelain tile for Pike & Rose condos, White Flint townhomes, Wildwood single-family homes — with concrete slab subfloor expertise and condo HOA acoustic rule compliance.",
-      "offers": {
-        "@type": "Offer",
-        "priceCurrency": "USD",
-        "priceSpecification": {
-          "@type": "PriceSpecification",
-          "minPrice": "4",
-          "maxPrice": "18",
-          "priceCurrency": "USD",
-          "unitCode": "SQFT"
-        }
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://www.dmv-gc.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Services",
-          "item": "https://www.dmv-gc.com/services"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Flooring",
-          "item": "https://www.dmv-gc.com/service/flooring-remodeling"
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
-          "name": "North Bethesda, MD",
-          "item": "https://www.dmv-gc.com/service/flooring-remodeling/north-bethesda-md"
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "How much does flooring installation cost in North Bethesda, MD?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Flooring in North Bethesda typically costs $3–$32 per square foot. For condos: premium LVP with acoustic underlayment runs $6–$12/sq ft; engineered hardwood glue-down runs $8–$16/sq ft; porcelain tile on slab runs $8–$16/sq ft. For single-family homes: wide-plank white oak runs $10–$18/sq ft; hardwood refinishing costs $3–$6/sq ft. A Pike & Rose condo whole-unit package runs $8,000–$22,000. A Wildwood single-family package runs $14,000–$28,000."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I install solid hardwood floors in a North Bethesda condo?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. North Bethesda condos have concrete slab subfloors. Solid hardwood nail-down requires a wood subfloor. The correct hardwood spec for a condo is engineered hardwood, which can be glued to concrete with moisture-blocking adhesive. Premium engineered hardwood with a 4mm+ wear layer provides the same look and feel as solid hardwood without the installation problems."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do North Bethesda condo HOAs allow new flooring installation?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Most do, but require acoustic underlayment beneath hard flooring. The specific requirement varies by building — minimum IIC rating, specific product, or prior written approval. Standard 1mm foam does not meet most North Bethesda condo minimums. DMV-GC Group obtains and reviews the building's flooring rules before any materials are ordered and specifies the correct acoustic underlayment product with published tested assembly ratings."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is DMV-GC Group licensed for flooring in North Bethesda, MD?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. DMV-GC Group holds Maryland MHIC license #156178 and is headquartered at 11810 Grand Park Ave, Suite 500 — in North Bethesda. Fully bonded, insured, and backed by a 1-year workmanship warranty on every project."
-          }
-        }
-      ]
-    }
-  ]
-};
-
 const NorthBethesdaMD = () => {
   const { setActiveMenuItem } = useMyContext();
 
@@ -160,23 +25,21 @@ const NorthBethesdaMD = () => {
     },
     {
       question: "What acoustic underlayment does my North Bethesda condo HOA require?",
-      answer: `It depends on your specific building. North Bethesda condo associations universally require acoustic underlayment under hard flooring, but the specific requirement varies — some specify minimum IIC rating (commonly IIC 50 or higher), some require a specific product, and some require prior written approval. Standard 1mm foam does not meet most North Bethesda condo minimums. DMV-GC Group obtains your specific building's flooring rules before materials are ordered, specifies the correct acoustic underlayment with published tested assembly ratings, and handles any prior-approval submission your building requires.`
+      answer: `It depends on your specific building. North Bethesda condo associations universally require acoustic underlayment under hard flooring, but the specific requirement varies — some specify minimum IIC rating (commonly IIC 50 or higher), some require a specific product, and some require prior written approval. Standard 1mm foam does not meet most North Bethesda condo minimums. DMV General Contracting Group obtains your specific building's flooring rules before materials are ordered, specifies the correct acoustic underlayment with published tested assembly ratings, and handles any prior-approval submission your building requires.`
     },
     {
-      question: "Does DMV-GC Group coordinate freight elevator access for North Bethesda condo flooring projects?",
+      question: "Does DMV General Contracting Group coordinate freight elevator access for North Bethesda condo flooring projects?",
       answer: `Yes — this is a standard part of every North Bethesda condo flooring project. We contact building management to reserve freight elevator access for material delivery and debris removal, confirm permitted work hours, and ensure debris removal is scheduled within building restrictions. Managing building logistics before the project starts prevents day-of delays that occur when elevator access has not been reserved or debris scheduling has not been confirmed.`
     },
     {
-      question: "Is DMV-GC Group licensed for flooring in North Bethesda, MD?",
-      answer: `Yes — and we are headquartered here. DMV-GC Group holds Maryland MHIC license #156178 and operates from 11810 Grand Park Ave, Suite 500, North Bethesda. Fully bonded, comprehensive general liability and workers' compensation coverage, and a 1-year workmanship warranty on every North Bethesda flooring project — whether in a Pike & Rose condo unit or a Wildwood single-family home.`
+      question: "Is DMV General Contracting Group licensed for flooring in North Bethesda, MD?",
+      answer: `Yes — and we are headquartered here. DMV General Contracting Group holds Maryland MHIC license #156178 and operates from 11810 Grand Park Ave #500, North Bethesda. Fully bonded, comprehensive general liability and workers' compensation coverage, and a 1-year workmanship warranty on every North Bethesda flooring project — whether in a Pike & Rose condo unit or a Wildwood single-family home.`
     }
   ];
 
   return (
     <div className="city-service-detail-page flooring-north-bethesda-md">
       <div className="container">
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaJsonLd) }} />
-
         <nav className="breadcrumb" aria-label="Breadcrumb">
           <Link href="/">Home</Link><span>›</span><Link href="/services">Services</Link><span>›</span><Link href="/service/flooring-remodeling">Flooring Installation</Link><span>›</span>North Bethesda, MD
         </nav>
@@ -197,7 +60,7 @@ const NorthBethesdaMD = () => {
         <div className="hq-box">
           <div className="hq-icon">📍</div>
           <div>
-            <h3>DMV-GC Group Is Based in North Bethesda — 11810 Grand Park Ave, Suite 500</h3>
+            <h2 className="h3">DMV-GC Group Is Based in North Bethesda — 11810 Grand Park Ave, Suite 500</h2>
             <p>We are not a contractor who occasionally serves North Bethesda — we are headquartered here. Our office is in the Grand Park corridor, steps from Pike &amp; Rose. We know the buildings, the HOA processes, and condo management contacts. When a Pike &amp; Rose condo owner or a Wildwood homeowner calls us, they are calling the local contractor — not a regional company routing a crew from Silver Spring or Rockville.</p>
           </div>
         </div>
@@ -242,7 +105,7 @@ const NorthBethesdaMD = () => {
         <div className="author-box">
           <div className="author-avatar">🪵</div>
           <div className="author-info">
-            <h4>About DMV-GC Group — North Bethesda&apos;s Local Licensed Flooring Contractor</h4>
+            <h3 className="h4">About DMV-GC Group — North Bethesda&apos;s Local Licensed Flooring Contractor</h3>
             <p>DMV General Contracting Group is based at 11810 Grand Park Ave, Suite 500 — in North Bethesda. We have completed flooring projects in Pike &amp; Rose condos, White Flint mid-rise units, Wildwood single-family homes, and Luxmanor properties. We know the condo HOA acoustic requirements at North Bethesda&apos;s major buildings, the concrete slab conditions in high-rise units, and the plywood subfloor patterns in the single-family neighborhoods. MHIC licensed, insured, 1-year workmanship warranty on every project.</p>
             <div className="author-creds">
               <span className="cred">MHIC #156178</span>
@@ -534,7 +397,7 @@ const NorthBethesdaMD = () => {
         <div className="internal-links">
           <h2>Explore Our Other Services in North Bethesda, MD</h2>
           <ul>
-            <li><Link href="/service/kitchen-remodeling/north-bethesda-md">Kitchen Remodeling in North Bethesda, MD</Link></li>
+            <li>Kitchen Remodeling in North Bethesda, MD</li>
             <li><Link href="/service/bathroom-remodeling/north-bethesda-md">Bathroom Remodeling in North Bethesda, MD</Link></li>
             <li><Link href="/service/basement-remodeling/north-bethesda-md">Basement Remodeling in North Bethesda, MD</Link></li>
             <li><Link href="/service/adu/north-bethesda-md">ADU Construction in North Bethesda, MD</Link></li>

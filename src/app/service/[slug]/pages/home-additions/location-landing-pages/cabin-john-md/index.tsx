@@ -59,7 +59,7 @@ const CabinJohnMD = () => {
                 <div className="banner">
                     <div className="icon">🏘️</div>
                     <div>
-                        <h3>C&amp;O Canal Moisture Expertise — Why It Matters for Your Cabin John, MD Addition</h3>
+                        <h2 className="h3">C&amp;O Canal Moisture Expertise — Why It Matters for Your Cabin John, MD Addition</h2>
                         <p>Cabin John&apos;s position between the C&amp;O Canal and Cabin John Creek creates the highest ambient moisture conditions in Montgomery County — and home additions here require a contractor who designs for that moisture environment from the start. Crawlspace foundation conditions in many Cabin John homes mean that addition foundations must be designed and waterproofed with Cabin John&apos;s elevated ground moisture in mind. Additions that connect to existing crawlspace-foundation Cabin John homes require moisture barrier continuity across the old-to-new foundation transition — a detail that generic addition contractors do not plan for. Additionally, Cabin John&apos;s wooded lots create irregular terrain that affects excavation and foundation approaches. DMV General Contracting Group&apos;s architects and structural engineers design Cabin John additions with moisture management as a core design criterion — not an afterthought.</p>
                     </div>
                 </div>

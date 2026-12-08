@@ -1,6 +1,8 @@
 "use client";
+import ResponsiveImage from "@/components/Common/ResponsiveImage";
 
 import NavitemActive from "@/components/Common/NavitemActive";
+import ClientReviews from "@/components/Home/ClientReviews/ClientReviews";
 import Link from "next/link";
 import { useEffect } from "react";
 import { Accordion } from "react-bootstrap";
@@ -192,7 +194,7 @@ export default function FlooringRemodeling({ data }) {
                     </div>
 
                     <div className="image-holder main-image">
-                        <img src={`.${data.image}`} alt={data.title}/>
+                        <ResponsiveImage src={`.${data.image}`} alt={data.title}/>
                     </div>
 
                     <div className="intro">
@@ -288,6 +290,7 @@ export default function FlooringRemodeling({ data }) {
                     <div className="table-responsive">
                         <div className="table-holder">
                             <table className="cost-table">
+                                <tbody>
                                 <tr>
                                 <th>Room</th>
                                 <th>Best Choice</th>
@@ -342,6 +345,7 @@ export default function FlooringRemodeling({ data }) {
                                 <td>Professional look; easy to keep clean; works well with desk chairs</td>
                                 <td>Carpet (chair wheels sink in)</td>
                                 </tr>
+                                </tbody>
                             </table>
                         </div>
                     </div>
@@ -352,6 +356,7 @@ export default function FlooringRemodeling({ data }) {
                     </p>
 
                     <table className="cost-table">
+                        <tbody>
                         <tr>
                         <th>Factor</th>
                         <th>Solid Hardwood</th>
@@ -397,6 +402,7 @@ export default function FlooringRemodeling({ data }) {
                         <td className="mid">Moderate</td>
                         <td className="good">Excellent</td>
                         </tr>
+                        </tbody>
                     </table>
 
                     <div className="tip">
@@ -421,6 +427,7 @@ export default function FlooringRemodeling({ data }) {
                     </p>
 
                     <table className="cost-table">
+                        <tbody>
                         <tr>
                         <th>Flooring Type</th>
                         <th>Installed Cost (per sq ft)</th>
@@ -466,6 +473,7 @@ export default function FlooringRemodeling({ data }) {
                         <td>$3 – $6</td>
                         <td>$3,000 – $6,000</td>
                         </tr>
+                        </tbody>
                     </table>
 
                     <p>
@@ -477,6 +485,8 @@ export default function FlooringRemodeling({ data }) {
                         <p>Our team will visit your home, measure every room, assess your subfloor, and provide a detailed material-by-material estimate — free of charge, with no obligation.</p>
                         <Link href="/contact-us" className="cta-btn">Schedule Free Flooring Consultation →</Link>
                     </div>
+
+                    <ClientReviews id="home-reviews" />
 
                     <h2>Why Bethesda Homeowners Choose DMV General Contracting Group for Flooring</h2>
                     <p>

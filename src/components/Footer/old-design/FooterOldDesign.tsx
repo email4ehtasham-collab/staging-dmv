@@ -35,7 +35,7 @@ export default function FooterOldDesign() {
                             <path d="M164.6,265.268h95.9c11.4,0,19.8-9.4,20.8-20.8v-142.2c0-11.4-9.4-20.8-20.8-20.8c-11.4,0-20.8,9.4-20.8,20.8v121.4h-75.1 c-11.4,0-20.8,9.4-20.8,20.8S153.1,265.268,164.6,265.268z"/>
                         </svg>
                         <div className="cta-text">
-                            <h4>Hours</h4>
+                            <h3 className="h4">Hours</h3>
                             <span>Available 7 Days a Week</span>
                         </div>
                     </div>
@@ -64,7 +64,7 @@ export default function FooterOldDesign() {
                     <div className='mb-3'>
                         <Link href={'/'} className={styles['logo-holder']}>
                             <Image 
-                                src='/images/logo.png' 
+                                src='/images/logo.webp' 
                                 alt='DMV General Contracting Group â€”Licensed General Contractor North Bethesda MD 240-730-1292' 
                                 width={230}
                                 height={70}

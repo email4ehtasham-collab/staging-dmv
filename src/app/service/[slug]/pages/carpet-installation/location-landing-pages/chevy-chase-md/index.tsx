@@ -60,7 +60,7 @@ const ChevyChaseMD = () => {
                 <div className="banner">
                     <div className="icon">🏛️</div>
                     <div>
-                        <h3>Chevy Chase's 1920s–1940s Colonials, Tudors, and Cape Cods Were Built When Hardwood Was the Standard Floor — Which Means the Old Carpet Coming Up May Be Concealing Original Oak Worth Refinishing, and the Formal Staircase Being Carpeted Carries Period Trim Worth Protecting</h3>
+                        <h2 className="h3">Chevy Chase's 1920s–1940s Colonials, Tudors, and Cape Cods Were Built When Hardwood Was the Standard Floor — Which Means the Old Carpet Coming Up May Be Concealing Original Oak Worth Refinishing, and the Formal Staircase Being Carpeted Carries Period Trim Worth Protecting</h2>
                         <p>Chevy Chase is one of Montgomery County's most prestigious and architecturally consistent residential communities — a collection of five incorporated villages and surrounding unincorporated neighborhoods whose 1920s–1940s colonials, English tudors, Georgian revivals, and cape cods line Connecticut Avenue and its side streets in one of the DC area's most recognizable streetscapes. These homes were built when wide-plank oak hardwood was the standard residential floor material — wall-to-wall carpet came later, installed in the 1950s through 1980s over original flooring that in many cases has never been removed. When old carpet is pulled from a 1935 Chevy Chase colonial, what lies beneath may be original oak in refinishable condition — flooring that a homeowner would not have chosen to carpet again had they known it was there. DMV General Contracting Group checks what is under old carpet at every Chevy Chase estimate before recommending recarpeting as the default path. On Chevy Chase's formal staircases — the wide, center-hall colonial stairs with their turned balusters, substantial newel posts, and detailed stringer profiles — tack strip placement that would be appropriate on a 1970s split-level can damage woodwork that defines the home's architectural character. We install stair carpet on Chevy Chase's formal colonial and tudor staircases with methods calibrated specifically to their trim profiles and construction era. No permit required for interior carpet under any of Chevy Chase's six permit authorities.</p>
                     </div>
                 </div>
@@ -368,7 +368,7 @@ const ChevyChaseMD = () => {
                         <li><Link href="/service/basement-remodeling/chevy-chase-md">Basement Remodeling in Chevy Chase, MD</Link></li>
                         <li><Link href="/service/siding-installation/chevy-chase-md">Siding Installation in Chevy Chase, MD</Link></li>
                         <li><Link href="/service/adu/chevy-chase-md">ADU Construction in Chevy Chase, MD</Link></li>
-                        <li><Link href="/service/decks/chevy-chase-md">Deck Building in Chevy Chase, MD</Link></li>
+                        <li>Deck Building in Chevy Chase, MD</li>
                         <li><Link href="/service/design-build/chevy-chase-md">Design-Build Contractor in Chevy Chase, MD</Link></li>
                     </ul>
                 </div>

@@ -33,7 +33,7 @@ const NorthBethesdaMD = () => {
         },
         {
             question: "Is DMV General Contracting Group local to North Bethesda?",
-            answer: "Yes \u2014 DMV General Contracting Group is headquartered at 11810 Grand Park Ave, Suite 500, North Bethesda, MD 20852. North Bethesda is our home community. When we do drywall work in North Bethesda, we are working in the same neighborhood where our office is located."
+            answer: "Yes \u2014 DMV General Contracting Group is headquartered at 11810 Grand Park Ave #500, North Bethesda, MD 20852. North Bethesda is our home community. When we do drywall work in North Bethesda, we are working in the same neighborhood where our office is located."
         },
         {
             question: "Can drywall be coordinated with a North Bethesda remodeling or addition project?",
@@ -68,7 +68,7 @@ const NorthBethesdaMD = () => {
                     <div className="banner">
                         <div className="icon">🏡</div>
                         <div>
-                            <h3>Drywall Services Built for North Bethesda's Two Housing Eras</h3>
+                            <h2 className="h3">Drywall Services Built for North Bethesda's Two Housing Eras</h2>
                             <p>North Bethesda's housing stock spans two distinct eras — 1950s–1970s ranches and colonials in Luxmanor, Tilden Woods, and Garrett Park Estates, and newer townhomes and attached homes near the Pike & Rose corridor and White Flint area. Each era has different drywall conditions and renovation needs. DMV General Contracting Group serves both, from whole-room skim coating in a 1962 ranch to new drywall in a second-story addition above a single-level footprint. Because we are headquartered here at 11810 Grand Park Ave, Suite 500, we know the community's housing stock in detail — and we are never far from the job.</p>
                         </div>
                     </div>
@@ -245,13 +245,13 @@ const NorthBethesdaMD = () => {
                         <h2>Explore Our Other Services in North Bethesda, MD</h2>
                         <ul>
                             <li><Link href="/service/home-additions/north-bethesda-md">Home Additions in North Bethesda, MD</Link></li>
-                            <li><Link href="/service/kitchen-remodeling/north-bethesda-md">Kitchen Remodeling in North Bethesda, MD</Link></li>
+                            <li>Kitchen Remodeling in North Bethesda, MD</li>
                             <li><Link href="/service/bathroom-remodeling/north-bethesda-md">Bathroom Remodeling in North Bethesda, MD</Link></li>
                             <li><Link href="/service/basement-remodeling/north-bethesda-md">Basement Remodeling in North Bethesda, MD</Link></li>
                             <li><Link href="/service/design-build/north-bethesda-md">Design-Build Contractor in North Bethesda, MD</Link></li>
                             <li><Link href="/service/electrical-services/north-bethesda-md">Electrical Services in North Bethesda, MD</Link></li>
                             <li><Link href="/service/plumbing-services/north-bethesda-md">Plumbing Services in North Bethesda, MD</Link></li>
-                            <li><Link href="/service/siding-installation/north-bethesda-md">Siding Installation in North Bethesda, MD</Link></li>
+                            <li>Siding Installation in North Bethesda, MD</li>
                         </ul>
                     </div>
 

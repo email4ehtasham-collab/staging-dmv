@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { openEstimateScheduler } from "./openEstimateScheduler";
 import "./styles.scss";
 
 declare global {
@@ -23,9 +24,11 @@ const GoogleCalendarButton = ({ variant = "floating" }: Props) => {
     useEffect(() => {
         if (!targetRef.current || isInitialized.current) return;
 
+        let cancelled = false;
+
         const loadCalendar = () => {
+            if (cancelled || isInitialized.current) return;
             if (
-                !isInitialized.current &&
                 window.calendar &&
                 targetRef.current &&
                 typeof window.calendar.schedulingButton?.load === "function"
@@ -41,25 +44,49 @@ const GoogleCalendarButton = ({ variant = "floating" }: Props) => {
             }
         };
 
-        if (window.calendar) {
-            loadCalendar();
-        } else {
-            const scriptExists = document.querySelector(`script[src="${SCRIPT_SRC}"]`);
-            if (!scriptExists) {
-                const script = document.createElement("script");
-                script.src = SCRIPT_SRC;
-                script.async = true;
-                script.onload = () => loadCalendar();
-                document.body.appendChild(script);
+        const ensureScript = () => {
+            if (window.calendar) {
+                loadCalendar();
+                return;
             }
-        }
+
+            const scriptExists = document.querySelector<HTMLScriptElement>(`script[src="${SCRIPT_SRC}"]`);
+            if (scriptExists) {
+                scriptExists.addEventListener("load", loadCalendar);
+                return;
+            }
+
+            const script = document.createElement("script");
+            script.src = SCRIPT_SRC;
+            script.async = true;
+            script.onload = () => loadCalendar();
+            document.body.appendChild(script);
+        };
+
+        // Load the third-party scheduling script only after the visitor interacts,
+        // so it never blocks the initial page load.
+        const interactionEvents = ["pointerdown", "touchstart", "keydown", "scroll"] as const;
+        const onFirstInteraction = () => {
+            ensureScript();
+            interactionEvents.forEach((eventName) =>
+                window.removeEventListener(eventName, onFirstInteraction)
+            );
+        };
+
+        interactionEvents.forEach((eventName) =>
+            window.addEventListener(eventName, onFirstInteraction, { passive: true })
+        );
+
+        return () => {
+            cancelled = true;
+            interactionEvents.forEach((eventName) =>
+                window.removeEventListener(eventName, onFirstInteraction)
+            );
+        };
     }, []);
 
     const handleClick = () => {
-        const btn = document.querySelector<HTMLElement>(".qxCTlb");
-        if (btn) {
-            btn.click();
-        }
+        openEstimateScheduler();
     };
 
     return (

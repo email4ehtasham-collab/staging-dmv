@@ -69,7 +69,7 @@ const LaurelMD = () => {
                     <div className="banner">
                         <div className="icon">🛡️</div>
                         <div>
-                            <h3>Fence Installation Built for Laurel's Larger Lots & Estate Properties</h3>
+                            <h2 className="h3">Fence Installation Built for Laurel's Larger Lots & Estate Properties</h2>
                             <p>Laurel is known for larger residential properties, mature landscaping, wooded lots, pools and custom homes where fence installation often involves significantly more planning than a simple backyard perimeter. DMV General Contracting Group installs fencing for privacy, security, pets, pool safety and property definition — with solutions selected around the home's architecture, lot conditions, terrain and neighborhood requirements.</p>
                         </div>
                     </div>
@@ -266,7 +266,7 @@ const LaurelMD = () => {
                         <h2>Explore Our Other Services in Laurel, MD</h2>
                         <ul>
                             <li><Link href="/service/home-additions/laurel-md">Home Additions in Laurel, MD</Link></li>
-                            <li><Link href="/service/kitchen-remodeling/laurel-md">Kitchen Remodeling in Laurel, MD</Link></li>
+                            <li>Kitchen Remodeling in Laurel, MD</li>
                             <li><Link href="/service/bathroom-remodeling/laurel-md">Bathroom Remodeling in Laurel, MD</Link></li>
                             <li><Link href="/service/basement-remodeling/laurel-md">Basement Remodeling in Laurel, MD</Link></li>
                             <li><Link href="/service/design-build/laurel-md">Design-Build Contractor in Laurel, MD</Link></li>

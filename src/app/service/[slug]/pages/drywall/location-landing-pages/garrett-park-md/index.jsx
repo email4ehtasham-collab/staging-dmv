@@ -64,7 +64,7 @@ const GarrettParkMD = () => {
                     <div className="banner">
                         <div className="icon">🏡</div>
                         <div>
-                            <h3>Drywall Services Designed for Garrett Park Homes & Remodeling Projects</h3>
+                            <h2 className="h3">Drywall Services Designed for Garrett Park Homes & Remodeling Projects</h2>
                             <p>Garrett Park has a mix of established homes, additions, remodels and renovation projects. DMV General Contracting Group provides drywall work that can stand alone or be coordinated with larger remodeling projects, including kitchens, bathrooms, basements, additions and whole-home renovations.</p>
                         </div>
                     </div>
@@ -282,7 +282,7 @@ const GarrettParkMD = () => {
                             <li><Link href="/service/bathroom-remodeling/garrett-park-md">Bathroom Remodeling in Garrett Park, MD</Link></li>
                             <li><Link href="/service/basement-remodeling/garrett-park-md">Basement Remodeling in Garrett Park, MD</Link></li>
                             <li><Link href="/service/home-additions/garrett-park-md">Home Additions in Garrett Park, MD</Link></li>
-                            <li><Link href="/service/design-build/garrett-park-md">Design-Build Contractor in Garrett Park, MD</Link></li>
+                            <li>Design-Build Contractor in Garrett Park, MD</li>
                             <li><Link href="/service/plumbing-services/garrett-park-md">Plumbing & Electrical Services in Garrett Park, MD</Link></li>
                         </ul>
                     </div>

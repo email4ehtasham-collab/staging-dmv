@@ -76,7 +76,7 @@
   .spec-box {
     background: #fff8f0;
     border-color: #f0cfa0;
-    h3 { color: #8B4513; }
+    h3, .h3 { color: #8B4513; }
   }
 
   .adu-type-grid {
@@ -94,7 +94,7 @@
     border-top: 4px solid #c0392b;
     position: relative;
 
-    h3 {
+    h3, .h3 {
       font-size: 16px;
       margin: 0 0 8px;
       color: #111;
@@ -180,7 +180,7 @@
 
     .icon { font-size: 26px; margin-bottom: 8px; }
 
-    h3 {
+    h3, .h3 {
       font-size: 13px;
       font-family: sans-serif;
       font-weight: 700;
@@ -209,7 +209,7 @@
     border: 1px solid #f0dedd;
     border-radius: 10px;
 
-    h3 {
+    h3, .h3 {
       font-size: 15px;
       font-family: sans-serif;
       margin: 0 0 6px;

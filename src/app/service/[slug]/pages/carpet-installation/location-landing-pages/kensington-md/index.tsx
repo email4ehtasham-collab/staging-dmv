@@ -60,7 +60,7 @@ const KensingtonMD = () => {
                 <div className="banner">
                     <div className="icon">🏛️</div>
                     <div>
-                        <h3>Kensington's Carpet Story Splits Across Two Genuinely Different Housing Eras — 1890s–1920s Victorians in the Historic District and 1950s–60s Mid-Century Homes Throughout Rock Creek Hills and Kensington Heights — and What's Actually Under Your Old Carpet Depends on Which One You're In</h3>
+                        <h2 className="h3">Kensington's Carpet Story Splits Across Two Genuinely Different Housing Eras — 1890s–1920s Victorians in the Historic District and 1950s–60s Mid-Century Homes Throughout Rock Creek Hills and Kensington Heights — and What's Actually Under Your Old Carpet Depends on Which One You're In</h2>
                         <p>Founded in the 1890s by developer Brainard Warner as a Victorian-era retreat along the B&O Railroad line, Kensington's historic core still carries the Queen Anne, Georgian Revival, and Victorian Cottage homes visible today on streets like Prospect Street, Calvert Place, and Montgomery — many built with original wide-plank subflooring, balloon framing, and hand-finished stair trim worth protecting during any renovation. Surrounding neighborhoods like Rock Creek Hills, Kensington Heights, and Parkwood took shape later, largely in the postwar boom of the 1950s and 1960s, with more straightforward mid-century construction underneath. A Kensington carpet project should start with knowing which era a home belongs to — it changes what we expect to find under the old carpet, and how carefully we need to work around original woodwork.</p>
                     </div>
                 </div>
@@ -335,7 +335,7 @@ const KensingtonMD = () => {
                     <ul>
                         <li><Link href="/service/flooring-remodeling/kensington-md">Hardwood, LVP & Tile Flooring in Kensington, MD</Link></li>
                         <li><Link href="/service/kitchen-remodeling/kensington-md">Kitchen Remodeling in Kensington, MD</Link></li>
-                        <li><Link href="/service/bathroom-remodeling/kensington-md">Bathroom Remodeling in Kensington, MD</Link></li>
+                        <li>Bathroom Remodeling in Kensington, MD</li>
                         <li><Link href="/service/basement-remodeling/kensington-md">Basement Remodeling in Kensington, MD</Link></li>
                         <li><Link href="/service/siding-installation/kensington-md">Siding Installation in Kensington, MD</Link></li>
                         <li><Link href="/service/adu/kensington-md">ADU Construction in Kensington, MD</Link></li>

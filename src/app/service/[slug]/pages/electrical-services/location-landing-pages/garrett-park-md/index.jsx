@@ -65,7 +65,7 @@ const GarrettParkMD = () => {
                     <div className="banner">
                         <div className="icon">🏛️</div>
                         <div>
-                            <h3>Garrett Park Is a National Register Historic District — Its 1900s–1940s Bungalows, Foursquares, and Colonial Revival Homes Carry Electrical Conditions That Require a Contractor Who Knows the Town Permit Office, EPA RRP Protocols, and How to Work Inside Historic Plaster Walls Without Destroying What Makes These Homes Worth Preserving</h3>
+                            <h2 className="h3">Garrett Park Is a National Register Historic District — Its 1900s–1940s Bungalows, Foursquares, and Colonial Revival Homes Carry Electrical Conditions That Require a Contractor Who Knows the Town Permit Office, EPA RRP Protocols, and How to Work Inside Historic Plaster Walls Without Destroying What Makes These Homes Worth Preserving</h2>
                             <p>Garrett Park is one of the most architecturally distinctive communities in Montgomery County — a National Register Historic District whose compact, tree-shaded streets are lined with early 20th century bungalows, craftsman foursquares, and colonial revival homes built between the 1890s and 1940s. The electrical systems in these homes reflect that age: knob-and-tube wiring routed through balloon framing, 60-amp fuse boxes that have never been updated, and original plaster walls that cannot be opened and patched like modern drywall without visible damage to the home's historic fabric. Electrical work in Garrett Park requires a contractor who understands all three realities simultaneously — the Town of Garrett Park permit office at 4600 Oxford Street (not MoCo DPS, which cannot accept Garrett Park permit applications), EPA RRP lead paint compliance for the pre-1978 painted surfaces that all electrical work will disturb, and the skill to route new wiring through historic balloon-framed walls with the minimum of plaster disruption. DMV General Contracting Group brings all three to every Garrett Park electrical project — and files every permit at 4600 Oxford Street, the only correct permit office for electrical work within Garrett Park's town limits.</p>
                         </div>
                     </div>
@@ -376,7 +376,7 @@ const GarrettParkMD = () => {
                         <h2>Explore Our Other Services in Garrett Park, MD</h2>
                         <ul>
                             <li><Link href="/service/home-additions/garrett-park-md">Home Additions in Garrett Park, MD</Link></li>
-                            <li><Link href="/service/design-build/garrett-park-md">Design-Build Contractor in Garrett Park, MD</Link></li>
+                            <li>Design-Build Contractor in Garrett Park, MD</li>
                             <li><Link href="/service/kitchen-remodeling/garrett-park-md">Kitchen Remodeling in Garrett Park, MD</Link></li>
                             <li><Link href="/service/bathroom-remodeling/garrett-park-md">Bathroom Remodeling in Garrett Park, MD</Link></li>
                             <li><Link href="/service/siding-installation/garrett-park-md">Siding Installation in Garrett Park, MD</Link></li>

@@ -1,3 +1,4 @@
+import ResponsiveImage from "@/components/Common/ResponsiveImage";
 import Image from "next/image";
 import Link from "next/link";
 import NavitemActive from "@/components/Common/NavitemActive";
@@ -6,6 +7,8 @@ import { Metadata } from "next";
 
 import styles from "./style.module.scss";
 import { seoFor, toMetadata } from "@/lib/seo/resolve";
+import PageSchema from "@/components/Schema/PageSchema";
+import { withOgImage } from "@/data/seo/ogImages";
 
 export async function generateMetadata(): Promise<Metadata> {
   const seo = await seoFor("/our-team", {
@@ -14,7 +17,7 @@ export async function generateMetadata(): Promise<Metadata> {
       "Meet the dedicated professionals who make our projects successful.",
   });
 
-  return toMetadata(seo, "/our-team");
+  return withOgImage(toMetadata(seo, "/our-team"), "/our-team");
 }
 
 export default function OurTeam() {
@@ -22,10 +25,11 @@ export default function OurTeam() {
 
     return (
         <main className="page-wrapper">
+            <PageSchema path="/our-team" />
             <NavitemActive nav="our-team" />
             <div className={styles['banner-holder']}>
 				<div className={`image-holder ${styles["image-holder"]}`}>
-					<img src={'/images/our-team-bg.jpg'} alt={'our team'} />
+					<ResponsiveImage src={'/images/our-team-bg.webp'} alt={'our team'} priority />
 				</div>
 				<div className='container'>
 					<div className={styles['content-data']}>
@@ -76,7 +80,7 @@ export default function OurTeam() {
                     <div className={styles['team-profile__sidebar']}>
                         {TEAM_MEMBERS.map((member) => (
                             <Link key={member.slug} href={`/our-team/${member.slug}`} className={`${styles['team-profile__thumb'] + " " + (member.slug === selectedMember.slug ? styles['active'] : "")}`} title={member.name}>
-                                <img src={member.image} alt={member.name} />
+                                <ResponsiveImage src={member.image} alt={member.name} />
                             </Link>
                         ))}
                     </div>

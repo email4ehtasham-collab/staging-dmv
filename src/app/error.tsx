@@ -16,7 +16,7 @@ export default function Error({
   return (
     <main className="page-wrapper">
       <div className="container py-5 text-center">
-        <h2 className="mb-3">Something went wrong</h2>
+        <h1 className="mb-3 h2">Something went wrong</h1>
         <p className="mb-4 text-muted">
           An unexpected error occurred. Please try again.
         </p>

@@ -21,15 +21,15 @@ const KensingtonMD = () => {
             answer: "Kensington's home prices are priced below Bethesda and Chevy Chase equivalents despite sharing the same Montgomery County school district, the same Metro Red Line access at Kensington station (or nearby Bethesda/Silver Spring stations), and comparable proximity to DC employment. This gap between Kensington's current prices and its underlying location value means renovation dollars build equity against a lower base — a well-executed design-build renovation on a $650,000 Kensington home produces a stronger percentage return than the same renovation on a $900,000 Bethesda home. As Kensington's community trajectory continues improving through its historic town center and surrounding development, renovation-driven equity gains compound that advantage further."
         },
         {
-            question: "How does DMV-GC Group handle MoCo DPS permits for Kensington projects?",
-            answer: "Kensington is unincorporated Montgomery County — all building permits go through MoCo DPS at 2425 Reedie Drive, Wheaton. DMV-GC Group's in-house permit team handles all MoCo DPS filings, structural plan reviews, zoning submissions, and inspection scheduling for every Kensington project. We file complete packages that do not require supplemental submissions. Kensington homeowners never contact MoCo DPS during their project."
+            question: "How does DMV General Contracting Group handle MoCo DPS permits for Kensington projects?",
+            answer: "Kensington is unincorporated Montgomery County — all building permits go through MoCo DPS at 2425 Reedie Drive, Wheaton. DMV General Contracting Group's in-house permit team handles all MoCo DPS filings, structural plan reviews, zoning submissions, and inspection scheduling for every Kensington project. We file complete packages that do not require supplemental submissions. Kensington homeowners never contact MoCo DPS during their project."
         },
         {
             question: "Can Kensington's historic homes support open-concept conversions and additions?",
-            answer: "In most cases, yes — but Kensington's older housing stock (many homes built in the 1920s–1950s) requires careful structural assessment before any open-concept conversion. DMV-GC Group's in-house structural engineers walk Kensington homes and assess load-bearing wall conditions before any design is finalized — accounting for the framing methods and construction standards of the era in which the home was built. For properties within Kensington's historic districts, our permit team coordinates with Montgomery County Historic Preservation as needed."
+            answer: "In most cases, yes — but Kensington's older housing stock (many homes built in the 1920s–1950s) requires careful structural assessment before any open-concept conversion. DMV General Contracting Group's in-house structural engineers walk Kensington homes and assess load-bearing wall conditions before any design is finalized — accounting for the framing methods and construction standards of the era in which the home was built. For properties within Kensington's historic districts, our permit team coordinates with Montgomery County Historic Preservation as needed."
         },
         {
-            question: "Is DMV-GC Group licensed for design-build work in Kensington, MD?",
+            question: "Is DMV General Contracting Group licensed for design-build work in Kensington, MD?",
             answer: "Yes. DMV General Contracting Group holds Maryland MHIC license #156178 — required for all home improvement and construction work in Kensington, which is unincorporated Montgomery County. Fully bonded, comprehensive general liability and workers' compensation coverage, and a 1-year workmanship warranty on every Kensington design-build project."
         }
     ];
@@ -59,7 +59,7 @@ const KensingtonMD = () => {
                 <div className="banner">
                     <div className="icon">📈</div>
                     <div>
-                        <h3>Kensington's Charming Character and Strong Location Value Make It One of Montgomery County's Best Opportunities for Design-Build Renovations That Close the Gap Between Current Prices and Underlying Location Value</h3>
+                        <h2 className="h3">Kensington's Charming Character and Strong Location Value Make It One of Montgomery County's Best Opportunities for Design-Build Renovations That Close the Gap Between Current Prices and Underlying Location Value</h2>
                         <p>Kensington offers a unique combination: a charming historic town center, established residential neighborhoods with mature trees and generous lot sizes, Montgomery County school district access, and proximity to DC via the Metro Red Line — all at home prices that consistently run below comparable Bethesda and Chevy Chase properties. That price gap is the renovation ROI opportunity. DMV General Contracting Group has completed design-build renovations throughout Kensington's residential neighborhoods — North Kensington, South Kensington, and the established communities surrounding Kensington station — delivering additions, open-concept conversions, ADU constructions, and whole-home renovations under one contract, one team, and one point of accountability. MoCo DPS at 2425 Reedie Drive is the permit jurisdiction for all Kensington projects — our permit team files complete packages there regularly.</p>
                     </div>
                 </div>
@@ -91,12 +91,14 @@ const KensingtonMD = () => {
                 <p>The design-build method places architectural design and construction under one contract and one firm. For Kensington homeowners whose renovation ROI depends on budget accuracy and quality execution:</p>
 
                 <table className="compare-table">
+                    <tbody>
                     <tr><th>Factor</th><th>Design-Build (DMV-GC Group)</th><th>Traditional (Separate Architect + GC)</th></tr>
                     <tr><td><strong>Budget accuracy</strong></td><td>Construction team prices design in real time — no bid shock</td><td>Architect designs, GC bids higher — redesign costs time and money</td></tr>
                     <tr><td><strong>Structural assessment</strong></td><td>Engineer walks home before design — no mid-demo surprises</td><td>GC discovers load-bearing wall mid-demolition — change order</td></tr>
                     <tr><td><strong>Permit filing</strong></td><td>In-house team files complete MoCo DPS package first try</td><td>Incomplete package requires resubmission — weeks of delay</td></tr>
                     <tr><td><strong>Accountability</strong></td><td>One firm responsible — no blame gap</td><td>Architect and GC blame each other for overruns</td></tr>
                     <tr><td><strong>ROI impact</strong></td><td>Budget-accurate project preserves renovation return</td><td>Every overrun directly compresses the ROI</td></tr>
+                    </tbody>
                 </table>
 
                 <h2>Design-Build Services We Offer in Kensington, MD</h2>
@@ -147,6 +149,7 @@ const KensingtonMD = () => {
                 <h2>Design-Build Project Costs in Kensington, MD</h2>
 
                 <table className="cost-table">
+                    <tbody>
                     <tr><th>Project Type</th><th>Typical Design-Build Cost</th><th>Typical Value Added</th></tr>
                     <tr><td>Open-Concept Conversion</td><td>$18,000 – $48,000+</td><td>$30,000 – $58,000</td></tr>
                     <tr><td>Kitchen Remodel</td><td>$30,000 – $85,000+</td><td>$35,000 – $75,000</td></tr>
@@ -155,6 +158,7 @@ const KensingtonMD = () => {
                     <tr><td>Rear or Side Addition</td><td>$90,000 – $260,000+</td><td>$140,000 – $230,000</td></tr>
                     <tr><td>ADU Construction</td><td>$65,000 – $190,000+</td><td>$1,500–$2,000/month rental</td></tr>
                     <tr><td>Whole-Home Renovation</td><td>$110,000 – $350,000+</td><td>Significant equity capture</td></tr>
+                    </tbody>
                 </table>
 
                 <div className="tip">

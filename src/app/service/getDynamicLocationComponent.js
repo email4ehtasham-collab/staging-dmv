@@ -15,6 +15,7 @@ const components = {
     "cabin-john-md": dynamic(() => import("./[slug]/pages/kitchen-remodeling/location-landing-pages/cabin-john-md")),
   },
   "basement-remodeling": {
+    "bethesda-md": dynamic(() => import("./[slug]/pages/basement-remodeling/location-landing-pages/bethesda-md")),
     "cabin-john-md": dynamic(() => import("./[slug]/pages/basement-remodeling/location-landing-pages/cabin-john-md")),
     "chevy-chase-md": dynamic(() => import("./[slug]/pages/basement-remodeling/location-landing-pages/chevy-chase-md")),
     "gaithersburg-md": dynamic(() => import("./[slug]/pages/basement-remodeling/location-landing-pages/gaithersburg-md")),
@@ -57,6 +58,8 @@ const components = {
     "wheaton-md": dynamic(() => import("./[slug]/pages/concrete/location-landing-pages/wheaton-md")),
   },
   "adu": {
+    "bethesda-md": dynamic(() => import("./[slug]/pages/adu/location-landing-pages/bethesda-md")),
+    "cabin-john-md": dynamic(() => import("./[slug]/pages/adu/location-landing-pages/cabin-john-md")),
     "chevy-chase-md": dynamic(() => import("./[slug]/pages/adu/location-landing-pages/chevy-chase-md")),
     "gaithersburg-md": dynamic(() => import("./[slug]/pages/adu/location-landing-pages/gaithersburg-md")),
     "garrett-park-md": dynamic(() => import("./[slug]/pages/adu/location-landing-pages/garrett-park-md")),
@@ -121,6 +124,7 @@ const components = {
     "wheaton-md": dynamic(() => import("./[slug]/pages/carpet-installation/location-landing-pages/wheaton-md")),
   },
   "home-additions": {
+    "bethesda-md": dynamic(() => import("./[slug]/pages/home-additions/location-landing-pages/bethesda-md")),
     "cabin-john-md": dynamic(() => import("./[slug]/pages/home-additions/location-landing-pages/cabin-john-md")),
     "chevy-chase-md": dynamic(() => import("./[slug]/pages/home-additions/location-landing-pages/chevy-chase-md")),
     "gaithersburg-md": dynamic(() => import("./[slug]/pages/home-additions/location-landing-pages/gaithersburg-md")),

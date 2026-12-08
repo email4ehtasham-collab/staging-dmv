@@ -25,8 +25,8 @@
     .intro-box { font-size: 17px; line-height: 1.8; color: #333; margin-bottom: 32px; padding: 20px 24px; background: #ebf6ff; border-radius: 8px; border: 1px solid #cbe5fb; }
 
     /* SECTIONS */
-    h2 { font-size: 24px; font-weight: 700; color: #111; margin: 40px 0 14px; border-bottom: 2px solid #cbe5fb; padding-bottom: 8px; }
-    h3 { font-size: 18px; font-weight: 700; color: #222; margin: 24px 0 10px; }
+    h2, .h2 { font-size: 24px; font-weight: 700; color: #111; margin: 40px 0 14px; border-bottom: 2px solid #cbe5fb; padding-bottom: 8px; }
+    h3, .h3 { font-size: 18px; font-weight: 700; color: #222; margin: 24px 0 10px; }
     p { margin-bottom: 16px; color: #333; }
 
     /* SERVICE LIST */
@@ -39,7 +39,7 @@
     .step { display: flex; gap: 16px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid #f0f0f0; }
     .step:last-child { border-bottom: none; }
     .step-num { width: 36px; height: 36px; background: var(--primary-color); color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; flex-shrink: 0; }
-    .step-content h3 { margin: 0 0 4px; font-size: 16px; }
+    .step-content h3, .step-content .h3 { margin: 0 0 4px; font-size: 16px; }
     .step-content p { margin: 0; font-size: 14px; color: #555; }
 
     /* COST TABLE */
@@ -64,24 +64,24 @@
     .use-type-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; margin: 16px 0 24px; }
     .use-type-box { padding: 18px 14px; background: var(--card-style2-bg); border: 1px solid var(--card-style2-border); border-radius: 10px; text-align: center; }
     .use-type-box .icon { font-size: 26px; margin-bottom: 8px; }
-    .use-type-box h3 { font-size: 13px; font-family: sans-serif; font-weight: 700; color: var(--primary-color); margin: 0 0 6px; }
+    .use-type-box h3, .use-type-box .h3 { font-size: 13px; font-family: sans-serif; font-weight: 700; color: var(--primary-color); margin: 0 0 6px; }
     .use-type-box p { font-size: 12px; color: #666; margin: 0; line-height: 1.5; }
 
     /* HOME TYPE GRID */
     .home-type-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; margin: 16px 0 24px; }
     .home-type-box { padding: 16px 14px; background: var(--card-style2-bg); border: 1px solid var(--card-style2-border); border-radius: 10px; text-align: center; }
     .home-type-box .icon { font-size: 24px; margin-bottom: 8px; }
-    .home-type-box h3 { font-size: 13px; font-family: sans-serif; font-weight: 700; color: var(--primary-color); margin: 0 0 5px; }
+    .home-type-box h3, .home-type-box .h3 { font-size: 13px; font-family: sans-serif; font-weight: 700; color: var(--primary-color); margin: 0 0 5px; }
     .home-type-box p { font-size: 12px; color: #666; margin: 0; line-height: 1.5; }
 
     /* FEATURE GRID */
     .feature-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 16px 0 24px; }
     .feature-card { padding: 18px 16px; background: var(--card-style2-bg); border: 1px solid var(--card-style2-border); border-radius: 10px; }
-    .feature-card h3 { font-size: 15px; font-family: sans-serif; margin: 0 0 6px; color: var(--primary-color); font-weight: 700; }
+    .feature-card h3, .feature-card .h3 { font-size: 15px; font-family: sans-serif; margin: 0 0 6px; color: var(--primary-color); font-weight: 700; }
     .feature-card p { font-size: 13px; color: #555; margin: 0; line-height: 1.6; }
 
-    h2.accordion-header{margin: 0; border: 0; padding-bottom: 0; }
-    h3.accordion-header{margin: 0; border: 0; padding-bottom: 0; }
+    h2.accordion-header, .h2.accordion-header{margin: 0; border: 0; padding-bottom: 0; }
+    h3.accordion-header, .h3.accordion-header{margin: 0; border: 0; padding-bottom: 0; }
 
     /* TRUST BOXES */
     .trust-bar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 16px 0 28px; }
@@ -100,7 +100,7 @@
         border-radius: 50%; display: flex; align-items: center;
         justify-content: center; font-size: 22px; flex-shrink: 0;
     }
-    .author-info h4 { font-size: 15px; font-family: sans-serif; font-weight: 700; color: #111; margin: 0 0 4px; }
+    .author-info h4, .author-info .h4 { font-size: 15px; font-family: sans-serif; font-weight: 700; color: #111; margin: 0 0 4px; }
     .author-info p { font-size: 13px; color: #555; margin: 0; line-height: 1.6; font-family: sans-serif; }
     .author-creds {
         display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px;
@@ -113,37 +113,37 @@
 
     .neighborhood-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 16px 0 24px; }
     .neighborhood-card { padding: 18px 16px; background: var(--card-style2-bg); border: 1px solid var(--card-style2-border); border-radius: 10px; }
-    .neighborhood-card h3 { font-size: 15px; font-family: sans-serif; margin: 0 0 6px; color: var(--primary-color); font-weight: 700; }
+    .neighborhood-card h3, .neighborhood-card .h3 { font-size: 15px; font-family: sans-serif; margin: 0 0 6px; color: var(--primary-color); font-weight: 700; }
     .neighborhood-card p { font-size: 13px; color: #555; margin: 0; line-height: 1.6; }
 
     .spec-box { background: #fff8f0; border: 1px solid #f0cfa0; border-radius: 10px; padding: 20px 22px; margin: 20px 0; }
-    .spec-box h3 { font-size: 16px; font-family: sans-serif; font-weight: 700; color: #8B4513; margin: 0 0 10px; }
+    .spec-box h3, .spec-box .h3 { font-size: 16px; font-family: sans-serif; font-weight: 700; color: #8B4513; margin: 0 0 10px; }
     .spec-box ul { margin: 0; padding: 0 0 0 20px; }
     .spec-box ul li { font-size: 13px; color: #555; margin-bottom: 6px; line-height: 1.7; }
 
     .historic-box { background: #fff8f0; border: 1px solid #f0cfa0; border-radius: 10px; padding: 20px 22px; margin: 20px 0; }
-    .historic-box h3 { font-size: 16px; font-family: sans-serif; font-weight: 700; color: #8B4513; margin: 0 0 10px; }
+    .historic-box h3, .historic-box .h3 { font-size: 16px; font-family: sans-serif; font-weight: 700; color: #8B4513; margin: 0 0 10px; }
     .historic-box ul { margin: 0; padding: 0 0 0 20px; }
     .historic-box ul li { font-size: 13px; color: #555; margin-bottom: 6px; line-height: 1.7; }
 
     .challenge-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 16px 0 24px; }
     .challenge-card { padding: 18px 16px; background: var(--card-style2-bg); border: 1px solid var(--card-style2-border); border-radius: 10px; }
     .challenge-card .number { font-size: 28px; font-weight: 700; color: var(--primary-color); margin-bottom: 6px; }
-    .challenge-card h3 { font-size: 15px; font-family: sans-serif; margin: 0 0 6px; color: var(--primary-color); font-weight: 700; }
+    .challenge-card h3, .challenge-card .h3 { font-size: 15px; font-family: sans-serif; margin: 0 0 6px; color: var(--primary-color); font-weight: 700; }
     .challenge-card p { font-size: 13px; color: #555; margin: 0; line-height: 1.6; }
 
     .compare-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 16px 0 24px; }
     .compare-box { padding: 18px 16px; border-radius: 10px; }
     .compare-box.stay { background: #eafaf1; border: 1px solid #a3d9b1; }
     .compare-box.move { background: #fef9e7; border: 1px solid #f0d9a0; }
-    .compare-box h3 { font-size: 15px; font-family: sans-serif; margin: 0 0 8px; font-weight: 700; }
+    .compare-box h3, .compare-box .h3 { font-size: 15px; font-family: sans-serif; margin: 0 0 8px; font-weight: 700; }
     .compare-box ul { margin: 0; padding: 0 0 0 18px; }
     .compare-box ul li { font-size: 13px; color: #555; margin-bottom: 4px; line-height: 1.5; }
 
     .tip-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; margin: 16px 0 24px; }
     .tip-box { padding: 18px 14px; background: var(--card-style1-bg); border: 1px solid var(--card-style1-border); border-radius: 10px; text-align: center; }
     .tip-box .icon { font-size: 26px; margin-bottom: 8px; }
-    .tip-box h3 { font-size: 13px; font-family: sans-serif; font-weight: 700; color: var(--primary-color); margin: 0 0 6px; }
+    .tip-box h3, .tip-box .h3 { font-size: 13px; font-family: sans-serif; font-weight: 700; color: var(--primary-color); margin: 0 0 6px; }
     .tip-box p { font-size: 12px; color: #666; margin: 0; line-height: 1.5; }
 
     .review-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 16px 0 28px; }
@@ -158,7 +158,7 @@
 
     /* CTA BANNER */
     .cta-banner { background: var(--primary-color); color: #fff; padding: 28px 32px; border-radius: 10px; margin: 36px 0; text-align: center; }
-    .cta-banner h2 { color: #fff; border: none; font-size: 22px; margin: 0 0 8px; }
+    .cta-banner h2, .cta-banner .h2 { color: #fff; border: none; font-size: 22px; margin: 0 0 8px; }
     .cta-banner p { color: rgba(255,255,255,0.88); margin: 0 0 18px; font-size: 15px; }
     .cta-btn { display: inline-block; background: #fff; color: var(--primary-color); padding: 12px 28px; border-radius: 6px; font-weight: 700; font-size: 15px; text-decoration: none; margin: 4px;}
     .cta-btn.outline {
@@ -170,7 +170,7 @@
         background: #f9f9f9; border: 1px solid #e8e8e8;
         border-radius: 8px; padding: 18px 22px; margin: 18px 0;
     }
-    .nearby-box h3 { margin: 0 0 8px; font-size: 16px; }
+    .nearby-box h3, .nearby-box .h3 { margin: 0 0 8px; font-size: 16px; }
     .nearby-box p { margin: 0; font-size: 14px; color: #555; }
 
     .tip { background: #eef5fb; border-left: 4px solid #2973b0; padding: 14px 18px; border-radius: 0 8px 8px 0; margin: 20px 0; font-size: 14px; color: #1c5a8c; font-family: sans-serif; line-height: 1.6; }

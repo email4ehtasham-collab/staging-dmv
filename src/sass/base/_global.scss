@@ -337,7 +337,7 @@
 	}
 
 	.before-after-slider__delimiter-icon{
-		--size: 80px; height: var(--size) !important; width: var(--size) !important; background: url('../../../public/images/resize-icon.png') no-repeat; background-position: center;
+		--size: 80px; height: var(--size) !important; width: var(--size) !important; background: url('../../../public/images/resize-icon.webp') no-repeat; background-position: center;
 	
 		@media (max-width: 768px) {
 			--size: 40px; padding: 10px; background-size: contain; border: 5px solid white;

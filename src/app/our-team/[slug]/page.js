@@ -1,3 +1,4 @@
+import ResponsiveImage from "@/components/Common/ResponsiveImage";
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
@@ -7,6 +8,8 @@ import { seoFor, toMetadata } from "@/lib/seo/resolve";
 
 import styles from "../style.module.scss";
 import NavitemActive from "@/components/Common/NavitemActive";
+import PageSchema from "@/components/Schema/PageSchema";
+import { withOgImage } from "@/data/seo/ogImages";
 
 export function generateStaticParams() {
   return TEAM_MEMBERS.map((member) => ({ slug: member.slug }));
@@ -23,7 +26,7 @@ export async function generateMetadata({ params }) {
       : "",
   });
 
-  return toMetadata(seo, `/our-team/${slug}`);
+  return withOgImage(toMetadata(seo, `/our-team/${slug}`), `/our-team/${slug}`);
 }
 
 export default async function OurTeam({ params }) {
@@ -37,12 +40,13 @@ export default async function OurTeam({ params }) {
 
   return (
     <main className="page-wrapper">
+      <PageSchema path={`/our-team/${slug}`} />
       <NavitemActive nav="our-team" />
 
       {/* (optional) banner — include if you want same as main page */}
       <div className={styles['banner-holder']}>
         <div className={`image-holder ${styles["image-holder"]}`}>
-          <img src={'/images/our-team-bg.jpg'} alt={'our team'} />
+          <ResponsiveImage src={'/images/our-team-bg.webp'} alt={'our team'} priority />
         </div>
 
         <div className="container">
@@ -108,7 +112,7 @@ export default async function OurTeam({ params }) {
                   ${member.slug === selectedMember.slug ? styles['active'] : ""}
                 `}
               >
-                <img src={member.image} alt={member.name} />
+                <ResponsiveImage src={member.image} alt={member.name} />
               </Link>
             ))}
           </div>

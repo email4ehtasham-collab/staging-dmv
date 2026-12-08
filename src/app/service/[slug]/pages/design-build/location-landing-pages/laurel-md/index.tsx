@@ -18,11 +18,11 @@ const LaurelMD = () => {
     const faqData = [
         {
             question: "How many permit jurisdictions does Laurel, MD have and which one covers my home?",
-            answer: "Laurel has three permit jurisdictions: the City of Laurel (permit office at 8103 Sandy Spring Road, Laurel, MD 20707) for incorporated city properties; Montgomery County DPS (2425 Reedie Drive, Wheaton) for unincorporated MoCo addresses including West Laurel and Montpelier; and Prince George's County DPS for unincorporated PG County addresses including Laurel Lakes and Russett. The correct jurisdiction for your property cannot be determined from the street address or ZIP code alone — parcel-level lookup is required. DMV-GC Group confirms the correct jurisdiction for every Laurel project at the free consultation before any permit-required scope begins."
+            answer: "Laurel has three permit jurisdictions: the City of Laurel (permit office at 8103 Sandy Spring Road, Laurel, MD 20707) for incorporated city properties; Montgomery County DPS (2425 Reedie Drive, Wheaton) for unincorporated MoCo addresses including West Laurel and Montpelier; and Prince George's County DPS for unincorporated PG County addresses including Laurel Lakes and Russett. The correct jurisdiction for your property cannot be determined from the street address or ZIP code alone — parcel-level lookup is required. DMV General Contracting Group confirms the correct jurisdiction for every Laurel project at the free consultation before any permit-required scope begins."
         },
         {
-            question: "Does DMV-GC Group serve both MoCo and PG County addresses in Laurel?",
-            answer: "Yes. DMV-GC Group holds Maryland MHIC license #156178 — valid for home improvement and construction work throughout Maryland, including all three Laurel permit jurisdictions: City of Laurel, unincorporated Montgomery County, and unincorporated Prince George's County. We file with whichever of the three authorities governs your specific parcel — City of Laurel at 8103 Sandy Spring Road, MoCo DPS at 2425 Reedie Drive, or PG County DPS — and manage the full permit process in-house for each jurisdiction."
+            question: "Does DMV General Contracting Group serve both MoCo and PG County addresses in Laurel?",
+            answer: "Yes. DMV General Contracting Group holds Maryland MHIC license #156178 — valid for home improvement and construction work throughout Maryland, including all three Laurel permit jurisdictions: City of Laurel, unincorporated Montgomery County, and unincorporated Prince George's County. We file with whichever of the three authorities governs your specific parcel — City of Laurel at 8103 Sandy Spring Road, MoCo DPS at 2425 Reedie Drive, or PG County DPS — and manage the full permit process in-house for each jurisdiction."
         },
         {
             question: "How much does a design-build renovation cost in Laurel, MD?",
@@ -33,7 +33,7 @@ const LaurelMD = () => {
             answer: "ADU eligibility in Laurel depends on which jurisdiction governs your parcel. City of Laurel, Montgomery County, and Prince George's County each implement Maryland's 2021 ADU reforms with jurisdiction-specific rules governing ADU size, setback, owner-occupancy requirements, and eligible lot types. Our architects confirm ADU eligibility under the specific rules that apply to your parcel at the free consultation — not by assuming MoCo or PG County rules apply uniformly across all Laurel addresses."
         },
         {
-            question: "Is DMV-GC Group licensed for design-build in Laurel, MD?",
+            question: "Is DMV General Contracting Group licensed for design-build in Laurel, MD?",
             answer: "Yes. DMV General Contracting Group holds Maryland MHIC license #156178 — required for all home improvement and construction work in Laurel across all three permit jurisdictions. Fully bonded, comprehensive general liability and workers' compensation coverage, and a 1-year workmanship warranty on every Laurel design-build project."
         }
     ];
@@ -64,7 +64,7 @@ const LaurelMD = () => {
                 <div className="banner">
                     <div className="icon">📋</div>
                     <div>
-                        <h3>Laurel Is the Only Community in the DMV Region That Straddles Two County Lines and Contains an Incorporated City — Producing Three Separate Permit Jurisdictions That Most Contractors Cannot Navigate Correctly</h3>
+                        <h2 className="h3">Laurel Is the Only Community in the DMV Region That Straddles Two County Lines and Contains an Incorporated City — Producing Three Separate Permit Jurisdictions That Most Contractors Cannot Navigate Correctly</h2>
                         <p>Laurel sits at the boundary of Montgomery County and Prince George's County, with the incorporated City of Laurel overlapping both. The result is a tri-jurisdiction permit landscape that is unique in Maryland: properties within the City of Laurel file permits at 8103 Sandy Spring Road, Laurel, MD 20707; unincorporated Montgomery County addresses — West Laurel, Montpelier, and areas north and west of the city limits — file with MoCo DPS at 2425 Reedie Drive, Wheaton; and unincorporated Prince George's County addresses — Laurel Lakes, Russett, and areas south and east of the city line — file with PG County DPS. Three permit offices. Three sets of zoning rules. Three inspection processes. One ZIP code that covers all three. A contractor who assumes all Laurel addresses file with the same authority will get two out of three wrong. DMV General Contracting Group confirms the correct jurisdiction for every Laurel project by parcel address before any permit-required scope begins — filing with the City of Laurel, MoCo DPS, or PG County DPS as the specific parcel requires. One firm, one contract, all three jurisdictions navigated correctly.</p>
                     </div>
                 </div>
@@ -143,7 +143,7 @@ const LaurelMD = () => {
                 <div className="author-box">
                     <div className="author-avatar">🏗️</div>
                     <div className="author-info">
-                        <h4>About DMV-GC Group — Laurel's Design-Build Contractor</h4>
+                        <h3 className="h4">About DMV-GC Group — Laurel's Design-Build Contractor</h3>
                         <p>DMV General Contracting Group holds Maryland MHIC license #156178 — valid for design-build work in Laurel across all three permit jurisdictions: City of Laurel, unincorporated Montgomery County, and unincorporated Prince George's County. We have completed kitchen remodels, open-concept conversions, rear additions, ADU constructions, bathroom renovations, and whole-home renovations throughout Laurel's established neighborhoods. We confirm jurisdiction by parcel at the consultation and file with the correct authority — City of Laurel at 8103 Sandy Spring Road, MoCo DPS at 2425 Reedie Drive, or PG County DPS — before any permit-required scope begins. One firm, one contract, all three Laurel jurisdictions served correctly.</p>
                         <div className="author-creds">
                             <span className="cred">MHIC #156178</span>
@@ -340,7 +340,7 @@ const LaurelMD = () => {
                 <div className="internal-links">
                     <h2>Explore Our Other Services in Laurel, MD</h2>
                     <ul>
-                        <li><Link href="/service/kitchen-remodeling/laurel-md">Kitchen Remodeling in Laurel, MD</Link></li>
+                        <li>Kitchen Remodeling in Laurel, MD</li>
                         <li><Link href="/service/bathroom-remodeling/laurel-md">Bathroom Remodeling in Laurel, MD</Link></li>
                         <li><Link href="/service/basement-remodeling/laurel-md">Basement Remodeling in Laurel, MD</Link></li>
                         <li><Link href="/service/adu/laurel-md">ADU Construction in Laurel, MD</Link></li>

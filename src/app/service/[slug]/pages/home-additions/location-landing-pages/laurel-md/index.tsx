@@ -56,7 +56,7 @@ const LaurelMD = () => {
                 <div className="banner">
                     <div className="icon">🏘️</div>
                     <div>
-                        <h3>Three-Jurisdiction Permit Expertise — Why It Matters for Your Laurel, MD Addition</h3>
+                        <h2 className="h3">Three-Jurisdiction Permit Expertise — Why It Matters for Your Laurel, MD Addition</h2>
                         <p>Laurel straddles three permit jurisdictions — the City of Laurel (permit office: 8103 Sandy Spring Road), Montgomery County (MoCo DPS at 2425 Reedie Drive for West Laurel and Montpelier), and Prince George&apos;s County (PG County DPS for Laurel Lakes and Russett). Filing a Laurel addition permit with the wrong office produces rejection. DMV General Contracting Group confirms Laurel permit jurisdiction by parcel at the free consultation — the correct permit office is confirmed before any design work begins. We serve all three Laurel jurisdictions with the same in-house permit team and architectural and structural engineering capability.</p>
                     </div>
                 </div>
@@ -145,7 +145,7 @@ const LaurelMD = () => {
                     <ul>
                         <li><Link href="/service/design-build/laurel-md">Design-Build Contractor in Laurel, MD</Link></li>
                         <li><Link href="/service/adu/laurel-md">ADU Construction in Laurel, MD</Link></li>
-                        <li><Link href="/service/kitchen-remodeling/laurel-md">Kitchen Remodeling in Laurel, MD</Link></li>
+                        <li>Kitchen Remodeling in Laurel, MD</li>
                         <li><Link href="/service/basement-remodeling/laurel-md">Basement Remodeling in Laurel, MD</Link></li>
                         <li><Link href="/service/siding-installation/laurel-md">Siding Installation in Laurel, MD</Link></li>
                     </ul>

@@ -59,7 +59,7 @@ const GaithersburgMD = () => {
                 <div className="banner">
                     <div className="icon">🏘️</div>
                     <div>
-                        <h3>Dual Jurisdiction Expertise — Why It Matters for Your Gaithersburg, MD Addition</h3>
+                        <h2 className="h3">Dual Jurisdiction Expertise — Why It Matters for Your Gaithersburg, MD Addition</h2>
                         <p>Gaithersburg presents a dual-jurisdiction permit landscape that catches less experienced contractors by surprise: properties in Kentlands and Lakelands file with the City of Gaithersburg DPW, while Crown Farm, Washingtonian Woods, and unincorporated MoCo properties file with MoCo DPS at 2425 Reedie Drive. Filing an addition permit with the wrong office for a Gaithersburg property produces rejection and weeks of delay. DMV General Contracting Group confirms permit jurisdiction by parcel at the free consultation and files with the correct authority for every Gaithersburg addition project. Additionally, Kentlands and Crown Farm homeowners should note that the Kentlands ARC and Crown Farm HOA require approval for exterior additions before permits are submitted.</p>
                     </div>
                 </div>

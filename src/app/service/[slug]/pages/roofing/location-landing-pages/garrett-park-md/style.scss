@@ -7,7 +7,7 @@
         padding: 22px;
         margin: 30px 0;
     }
-    .historic-box h3 {
+    .historic-box h3, .historic-box .h3 {
         color: #3b2314;
         margin-top: 0;
     }
@@ -29,7 +29,7 @@
         padding: 20px 22px;
         margin: 20px 0;
     }
-    .permit-box h3 {
+    .permit-box h3, .permit-box .h3 {
         font-size: 16px;
         font-family: sans-serif;
         font-weight: 700;
@@ -44,7 +44,6 @@
     }
 
     @media (max-width: 600px) {
-        .historic-box,
-        .permit-box { padding: 16px 14px; }
+        .historic-box, .permit-box { padding: 16px 14px; }
     }
 }

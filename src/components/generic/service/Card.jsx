@@ -17,7 +17,7 @@ function Card({ image, title, description, slug, id, cover }) {
             />
         </div>
         <div className='grid card-details' data-gap="10" grid-item-width="1/1">
-            <h4 className='font-weight-bold'><Link className="text-decoration-none text-content" href={`/service/${slug}`}>{title}</Link></h4>
+            <h2 className='font-weight-bold h4'><Link className="text-decoration-none text-content" href={`/service/${slug}`}>{title}</Link></h2>
                 <p>
                     {`${description.slice(0, 250)}...`}
                 </p>

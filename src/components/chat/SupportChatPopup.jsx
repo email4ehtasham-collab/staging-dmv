@@ -4,7 +4,6 @@ import { useEffect, useRef, useState, useMemo } from "react";
 import styled from "styled-components";
 
 import { io } from 'socket.io-client';
-import axios from "axios";
 const StyledCom = styled.div`
     position: absolute;
     bottom: 70px;
@@ -473,15 +472,19 @@ function SupportChatPopup({ isActive, onClose }) {
     const handleContinue = async () => {
         if (firstName && lastName && phoneNumber && email) {
             try {
-                const response = await axios.post('https://api.dmv-gc.com/api/chat/save-chat-form', {
-                    firstName,
-                    lastName,
-                    phoneNumber,
-                    email
+                const response = await fetch('https://api.dmv-gc.com/api/chat/save-chat-form', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        firstName,
+                        lastName,
+                        phoneNumber,
+                        email
+                    }),
                 });
     
-                if (response.status === 200) {
-                    const { chatId } = response.data; // Get the generated chatId from the backend response
+                if (response.ok) {
+                    const { chatId } = await response.json(); // Get the generated chatId from the backend response
                     const userInfo = { firstName, lastName, phoneNumber, email, chatId }; // Store chatId with user info
                     localStorage.setItem('userInfo', JSON.stringify(userInfo)); // Store in localStorage
                     socket.connect();

@@ -1,4 +1,5 @@
 "use client";
+import ResponsiveImage from "@/components/Common/ResponsiveImage";
 
 import Link from "next/link";
 
@@ -12,15 +13,15 @@ function Card({ cardImage, afterImage, id, category, description, slug , imageAl
     <div id={slug} className={styles["project-card"]}>
         <div className={`image-holder ${styles["card-image"]}`}>
             {parseInt(id) <= -1 ? (
-                <img src={afterImage} />
+                <ResponsiveImage src={afterImage} />
             ) : (
-                <img src={cardImage} alt={imageAlt ? imageAlt : category } />
+                <ResponsiveImage src={cardImage} alt={imageAlt ? imageAlt : category } />
             )}
-            <img src={afterImage} />
+            <ResponsiveImage src={afterImage} />
         </div>
         <div className={`${styles['card-details']}`}>
             <Link className="text-content text-decoration-none" href={`/project/${slug}`}>
-                <h4 className='mb-2'>{category}</h4>
+                <h2 className='mb-2 h4'>{category}</h2>
             </Link>
             <div className={styles['description-holder']}>
                 <p>{description}</p>

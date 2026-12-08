@@ -1,659 +1,984 @@
 "use client";
 
-import NavitemActive from "@/components/Common/NavitemActive";
+import Image from "next/image";
 import Link from "next/link";
-import { useEffect } from "react";
-import { Accordion } from "react-bootstrap";
-import styled from "styled-components";
+import type { ReactNode } from "react";
+import Badge from "@/components/Common/Badge";
+import Button from "@/components/Common/Button";
+import Container from "@/components/Common/Container";
+import NavitemActive from "@/components/Common/NavitemActive";
+import ClientReviews from "@/components/Home/ClientReviews/ClientReviews";
+import SectionHeading from "@/components/Common/SectionHeading";
+import Estimate from "@/components/Home/Estimate/Estimate";
+import HomeFaq from "@/components/Home/HomeFaq/HomeFaq";
+import InHomeConsultation from "@/components/Home/InHomeConsultation/InHomeConsultation";
+import LicensedInsured from "@/components/Home/LicensedInsured/LicensedInsured";
+import Permits from "@/components/Home/Permits/Permits";
+import RecentProjects from "@/components/Home/RecentProjects/RecentProjects";
+import type { ProjectCardData } from "@/components/Home/RecentProjects/ProjectCard";
+import { GOOGLE_BUSINESS_PROFILE_URL } from "@/data/home/homePageMedia";
+import styles from "./style.module.scss";
 
-const StyledCom = styled.div`
-    --card-style1-bg: #f0f7f0;
-    --card-style1-border: #b8ddb8;
-    --card-style2-bg: #ebf6ff;
-    --card-style2-border: #cbe5fb;
+type AdditionService = {
+    image?: string;
+    imageAlt?: string;
+    title?: string;
+};
 
-    padding-top: 20px;
+type ServiceIconName =
+    | "renovation"
+    | "openConcept"
+    | "layout"
+    | "refresh"
+    | "building"
+    | "addition"
+    | "island"
+    | "custom";
 
-    /* BREADCRUMB */
-    .breadcrumb { font-size: 13px; color: #888; margin-bottom: 28px; }
-    .breadcrumb a { color: var(--primary-color); text-decoration: none; }
-    .breadcrumb span { margin: 0 6px; }
+type AdditionServiceItem = {
+    title: string;
+    text: string;
+    icon: ServiceIconName;
+};
 
-    /* HERO */
-    .hero { border-left: 4px solid var(--primary-color); padding-left: 20px; margin-bottom: 36px; }
-    h1 { font-size: 34px; font-weight: 700; line-height: 1.2; color: #111; margin-bottom: 12px; }
-    .hero-meta { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 14px; }
-    .hero-badge { font-size: 12px; font-weight: 600; padding: 4px 12px; border-radius: 20px; background: #ebf6ff; color: var(--primary-color); border: 1px solid #cbe5fb; }
+type RelatedWorkItem = {
+    title: string;
+    text: ReactNode;
+};
 
-    .main-image{margin-bottom: 32px; height: 500px; border-radius: 20px; overflow: hidden}
+type Faq = {
+    question: string;
+    answer: string;
+};
 
-    /* INTRO */
-    .intro { font-size: 17px; line-height: 1.8; color: #333; margin-bottom: 32px; padding: 20px 24px; background: #ebf6ff; border-radius: 8px; border: 1px solid #cbe5fb; }
+const additionServices: AdditionServiceItem[] = [
+    {
+        icon: "building",
+        title: "Second Story",
+        text: "We add a full or partial upper floor, which can double living space without using any yard. Our engineers confirm the walls and foundation can carry the load before design starts.",
+    },
+    {
+        icon: "addition",
+        title: "Rear or Ground-Floor Room",
+        text: "We extend the house with a family room, office or playroom on a new foundation. Floor height, ceiling lines and trim match the original rooms.",
+    },
+    {
+        icon: "renovation",
+        title: "Bump-Out",
+        text: "We push one wall out a few feet to enlarge a cramped kitchen, bath or breakfast nook. A small foundation or a cantilever keeps the cost well below a full addition.",
+    },
+    {
+        icon: "island",
+        title: "Primary Suite",
+        text: "We build a bedroom with its own bathroom and walk-in closet, usually at the back of the ground floor or over a garage. It suits families planning for one-level living.",
+    },
+    {
+        icon: "openConcept",
+        title: "Kitchen Extension",
+        text: "We enlarge the kitchen into new space for an island, a walk-in pantry or an eat-in area. Cabinets and appliances are designed with the extension, not squeezed in later.",
+    },
+    {
+        icon: "custom",
+        title: "Sunroom or Four-Season Room",
+        text: "We build insulated, heated and cooled glass rooms for year-round use, unlike a three-season porch.",
+    },
+    {
+        icon: "layout",
+        title: "Garage",
+        text: "We add attached or detached garages, with the option of a finished room or apartment above.",
+    },
+    {
+        icon: "refresh",
+        title: "In-Law Suite",
+        text: "We create private suites with a sitting area, a bathroom and often a kitchenette. A suite with its own entrance and full kitchen becomes an accessory dwelling unit (ADU), which follows separate zoning rules.",
+    },
+];
 
-    /* SECTIONS */
-    h2 { font-size: 24px; font-weight: 700; color: #111; margin: 40px 0 14px; border-bottom: 2px solid #cbe5fb; padding-bottom: 8px; }
-    h3 { font-size: 18px; font-weight: 700; color: #222; margin: 24px 0 10px; }
-    p { margin-bottom: 16px; color: #333; }
+const buildComparison = [
+    {
+        factor: "Cost per sq ft",
+        up: "Often higher, because of structural reinforcement and a new roof",
+        out: "Often lower when the site is level and easy to reach",
+    },
+    {
+        factor: "Foundation",
+        up: "The existing foundation must carry the load, sometimes with reinforcement",
+        out: "New footings or a slab under the added footprint",
+    },
+    {
+        factor: "Yard space",
+        up: "Unchanged",
+        out: "Reduced by the new footprint",
+    },
+    {
+        factor: "Zoning limit that matters most",
+        up: "Height: 35 ft to the peak in Montgomery County's R-60 zone; 35 ft in DC rowhouse zones",
+        out: "Setbacks and lot coverage: 35% in the R-60 zone",
+    },
+    {
+        factor: "Disruption",
+        up: "The upper floor is often unusable during construction",
+        out: "Most of the house stays in use until the tie-in",
+    },
+    {
+        factor: "Best for",
+        up: "Small lots and houses with a sound structure",
+        out: "Larger lots and one-level living",
+    },
+];
 
-    /* SERVICE LIST */
-    .service-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 16px 0 24px; }
-    .service-item { padding: 14px 16px; background: #fafafa; border: 1px solid #e8e8e8; border-radius: 8px; font-size: 15px; color: #222; display: flex; align-items: flex-start; gap: 10px; }
-    .service-item::before { content: "✓"; color: var(--primary-color); font-weight: 700; flex-shrink: 0; }
+const additionCosts = [
+    {
+        type: "Bump-out",
+        size: "50–150 sq ft",
+        cost: "About $30,000–$75,000",
+    },
+    {
+        type: "Room addition",
+        size: "300–500 sq ft",
+        cost: "About $100,000–$200,000",
+    },
+    {
+        type: "Second story",
+        size: "800–1,200 sq ft",
+        cost: "About $200,000–$450,000+",
+    },
+];
 
-    /* PROCESS STEPS */
-    .steps { display: flex; flex-direction: column; gap: 0; margin: 16px 0 24px; }
-    .step { display: flex; gap: 16px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid #f0f0f0; }
-    .step:last-child { border-bottom: none; }
-    .step-num { width: 36px; height: 36px; background: var(--primary-color); color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; flex-shrink: 0; }
-    .step-content h3 { margin: 0 0 4px; font-size: 16px; }
-    .step-content p { margin: 0; font-size: 14px; color: #555; }
+const movingCosts = [
+    {
+        cost: "Selling and buying costs",
+        adding: "None",
+        moving: "Agent commission on the sale, plus buyer closing costs",
+    },
+    {
+        cost: "Transfer taxes",
+        adding: "None",
+        moving: "1% Montgomery County transfer tax plus 0.5% Maryland transfer tax",
+    },
+    {
+        cost: "Mortgage",
+        adding: "Keep your current loan, or add a renovation loan",
+        moving: "A new loan at current rates on a larger balance",
+    },
+    {
+        cost: "Neighborhood and schools",
+        adding: "Unchanged",
+        moving: "Start over",
+    },
+    {
+        cost: "Disruption",
+        adding: "Months of construction at home",
+        moving: "Packing, moving and settling into a new house",
+    },
+];
 
-    /* COST TABLE */
-    .cost-table { width: 100%; border-collapse: collapse; margin: 16px 0 24px; font-size: 14px; }
-    .cost-table th { background: var(--primary-color); color: #fff; padding: 10px 14px; text-align: left; }
-    .cost-table td { padding: 10px 14px; border: 1px solid #ccc; color: #333; }
-    .cost-table tr:nth-child(even) td { background: #fafafa; }
+const systemConnections = [
+    {
+        title: "Foundation and Framing",
+        text: "New footings are sized for your soil and the load above. New framing is fastened to existing walls and floors so both parts settle together.",
+    },
+    {
+        title: "Roof Tie-In",
+        text: "We join the new roof to the old at a matching pitch where possible and flash every intersection. An old roof near the end of its life gets replaced, so both sides age together.",
+    },
+    {
+        title: "Siding and Windows",
+        text: "We match existing siding, brick or trim. New windows line up with the originals in size, style and head height.",
+    },
+    {
+        title: "Heating, Cooling and Electrical",
+        text: "We confirm the furnace, AC and panel have spare capacity before the design is final. Short capacity means added duct runs, a ductless mini-split or a bigger panel.",
+    },
+];
 
-    .table-responsive{
-        width: 100%;
-        overflow-x: auto;
+const processSteps = [
+    {
+        number: "01",
+        title: "Feasibility and zoning.",
+        text: "We measure the house, check setbacks and confirm what your lot allows.",
+    },
+    {
+        number: "02",
+        title: "Design with 3D renderings.",
+        text: "You see the addition in 3D first, so changes happen on screen rather than on site.",
+    },
+    {
+        number: "03",
+        title: "Engineering.",
+        text: "Our in-house engineers size the foundation, beams and framing and prepare structural drawings.",
+    },
+    {
+        number: "04",
+        title: "Permits.",
+        text: "We submit drawings to the right office, answer every review comment and schedule each inspection.",
+    },
+    {
+        number: "05",
+        title: "Construction.",
+        text: "We pour the foundation, frame walls and roof, rough in systems, close walls and install finishes.",
+    },
+    {
+        number: "06",
+        title: "Handover.",
+        text: "After final approval, the rooms are yours, backed by a 1-year workmanship warranty.",
+    },
+];
+
+const timelineRows = [
+    {
+        phase: "Feasibility and design",
+        duration: "1–3 months",
+    },
+    {
+        phase: "Engineering and permits",
+        duration: "1–3 months, varying by permit office",
+    },
+    {
+        phase: "Construction: bump-out or small room",
+        duration: "2–3 months",
+    },
+    {
+        phase: "Construction: large room or second story",
+        duration: "4–6 months",
+    },
+];
+
+const relatedWorkItems: RelatedWorkItem[] = [
+    {
+        title: "Kitchen remodels.",
+        text: "An addition that opens into the kitchen is the moment to remodel it so old and new spaces work as one room.",
+    },
+    {
+        title: "New bathrooms.",
+        text: "A primary suite or in-law addition usually needs a bathroom designed with it.",
+    },
+    {
+        title: "Roof replacement.",
+        text: "An aging roof is best replaced during the tie-in, and our roofing crew matches both sides.",
+    },
+    {
+        title: "Exterior matching.",
+        text: "New siding installation across the house is sometimes simpler than matching faded siding.",
+    },
+    {
+        title: "Heating and cooling.",
+        text: "Our HVAC services extend ductwork or add a mini-split for the new rooms.",
+    },
+];
+
+// Home additions hub areas: 11 Montgomery County communities, Laurel and DC, with zip codes.
+// Kensington has no home additions page yet, so it is listed without a link.
+const areaLinks: { label: string; zips: string; href?: string; wide?: boolean }[] = [
+    { label: "Bethesda", zips: "20814, 20816, 20817", href: "/service/home-additions/bethesda-md" },
+    { label: "North Bethesda", zips: "20852", href: "/service/home-additions/north-bethesda-md" },
+    { label: "Rockville", zips: "20850, 20851, 20852, 20853", href: "/service/home-additions/rockville-md" },
+    { label: "Potomac", zips: "20854", href: "/service/home-additions/potomac-md" },
+    { label: "Chevy Chase", zips: "20815", href: "/service/home-additions/chevy-chase-md" },
+    { label: "Gaithersburg", zips: "20877, 20878, 20879, 20882", href: "/service/home-additions/gaithersburg-md" },
+    { label: "Kensington", zips: "20895" },
+    { label: "Silver Spring", zips: "20901, 20902, 20903, 20904, 20905, 20906, 20910", href: "/service/home-additions/silver-spring-md" },
+    { label: "Wheaton", zips: "20902, 20906", href: "/service/home-additions/wheaton-md" },
+    { label: "Garrett Park", zips: "20896", href: "/service/home-additions/garrett-park-md" },
+    { label: "Cabin John", zips: "20818", href: "/service/home-additions/cabin-john-md" },
+    { label: "Laurel", zips: "20707, 20708, 20723, 20724", href: "/service/home-additions/laurel-md" },
+    { label: "DC", zips: "20001, 20002, 20003, 20004, 20005, 20006, 20007, 20008, 20009, 20010, 20011, 20012, 20015, 20016, 20017, 20018, 20019, 20020, 20024, 20032, 20036, 20037", href: "/service/home-additions/washington-dc", wide: true },
+];
+
+const SERVICE_AREA_MAP_EMBED_URL =
+    "https://www.google.com/maps/d/u/0/embed?mid=18yZmZjXwVotzSHlIUaeEYMgoXUZnUI0&ehbc=2E312F&noprof=1";
+
+// Home-additions-hub-only image copies (public/images/home-additions/), each used once on this page.
+// Both come from our Chevy Chase porch addition. EXIF GPS points to the Google Business Profile pin.
+const additionHeroImage = {
+    src: "/images/general-contractor-montgomery-county-md-brick-colonial.webp",
+    alt: "Home additions in Montgomery County, Maryland: screened porch addition built above a garage in Chevy Chase",
+};
+
+const additionProjects: ProjectCardData[] = [
+    {
+        title: "Screened Porch Addition Above Garage",
+        location: "Chevy Chase, Maryland",
+        text: "We transformed the garage area into a functional porch, managing every step from permits to final inspection.",
+        href: "/project/robert-b-porch-addition-over-garage",
+        image: "/images/home-additions/chevy-chase-screened-porch-addition-interior.webp",
+        imageAlt: "Inside the screened porch addition above a garage in Chevy Chase, MD, with a ceiling fan and white railings",
+    },
+];
+
+const additionFaqs: Faq[] = [
+    {
+        question: "Do I need a permit for an addition?",
+        answer: "Yes. No jurisdiction we serve lets an addition go up without a building permit. Plans must meet setback, height and lot coverage limits, and historic districts add a separate review. A new bathroom adds a plumbing permit, which we file along with the building permit.",
+    },
+    {
+        question: "Can we live at home while you build the addition?",
+        answer: "Yes, for most ground-floor additions. The new space stays sealed off until the final tie-in to the house. For a second story, some families move out while the roof is open. We set the schedule with you before construction starts.",
+    },
+    {
+        question: "Can I bring my own architect or plans?",
+        answer: "Yes. We build from your architect's drawings, or our in-house designers and engineers take the design from there. Our engineers still verify every beam and footing on outside plans. Outside drawings sometimes need revisions to meet local setback or coverage rules.",
+    },
+    {
+        question: "What is included in your estimate?",
+        answer: "A line-item breakdown of design, engineering, permits, labor and materials. You see exactly where each dollar goes before construction starts. Any change later goes into a written change order, as Maryland home improvement law requires.",
+    },
+    {
+        question: "Is it cheaper to build an addition or buy a bigger house?",
+        answer: "Often the addition, once you count moving costs. Selling means agent commission, and buying in Montgomery County means a 1% county transfer tax plus 0.5% to the state. An addition also keeps your current mortgage rate, school and neighborhood.",
+    },
+];
+
+function CheckIcon({ className }: { className?: string }) {
+    return (
+        <svg className={className} viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <circle cx="10" cy="10" r="9" stroke="currentColor" strokeWidth="1.6" />
+            <path d="m6 10 2.5 2.5L14 7" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+    );
+}
+
+function ArrowIcon({ className }: { className?: string }) {
+    return (
+        <svg className={className} viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M4 10h11M11 6l4 4-4 4" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+    );
+}
+
+function StarIcon() {
+    return (
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="m12 2 2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8L12 2Z" />
+        </svg>
+    );
+}
+
+function ServiceIcon({ name }: { name: ServiceIconName }) {
+    const props = {
+        viewBox: "0 0 24 24",
+        fill: "none",
+        stroke: "currentColor",
+        strokeWidth: 1.6,
+        strokeLinecap: "round" as const,
+        strokeLinejoin: "round" as const,
+    };
+
+    switch (name) {
+        case "building":
+            return (
+                <svg {...props}>
+                    <path d="M4 21V7l8-4 8 4v14M9 21v-5h6v5M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01" />
+                </svg>
+            );
+        case "addition":
+            return (
+                <svg {...props}>
+                    <path d="M3 21V9l9-6 9 6v12M3 21h18M9 21v-6h6v6M3 12h18" />
+                </svg>
+            );
+        case "renovation":
+            return (
+                <svg {...props}>
+                    <path d="m14 4 6 6-3 3-6-6 3-3ZM11 7l-7 7v4h4l7-7" />
+                </svg>
+            );
+        case "island":
+            return (
+                <svg {...props}>
+                    <path d="M3 10h18v7H3zM6 10V6h12v4M9 17v4M15 17v4" />
+                </svg>
+            );
+        case "openConcept":
+            return (
+                <svg {...props}>
+                    <path d="M3 21V8l7-4 7 4v13M17 12h4v9M3 21h18M9 21v-5h4v5" />
+                </svg>
+            );
+        case "layout":
+            return (
+                <svg {...props}>
+                    <path d="M4 4h16v16H4zM4 11h16M11 4v16" />
+                </svg>
+            );
+        case "refresh":
+            return (
+                <svg {...props}>
+                    <path d="M20 7v5h-5M4 17v-5h5M19 12a7 7 0 0 0-12-4L4 11M5 12a7 7 0 0 0 12 4l3-3" />
+                </svg>
+            );
+        default:
+            return (
+                <svg {...props}>
+                    <path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4" />
+                </svg>
+            );
     }
-    .table-holder{
-        min-width: 600px;
-    }
+}
 
-    /* AREAS */
-    .areas-grid { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 24px; }
-    .area-pill { padding: 6px 14px; background: #ebf6ff; border: 1px solid #cbe5fb; border-radius: 20px; font-size: 13px; color: var(--primary-color); font-weight: 500; }
+function Stars() {
+    return (
+        <span className={styles.stars} aria-label="5 out of 5 stars">
+            ★★★★★
+        </span>
+    );
+}
 
-    h2.accordion-header{margin: 0; border: 0; padding-bottom: 0; }
-
-    /* TRUST BOXES */
-    .trust-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 16px 0 28px; }
-    .trust-box { text-align: center; padding: 18px 12px; background: #ebf6ff; border: 1px solid #cbe5fb; border-radius: 8px; }
-    .trust-box .icon { font-size: 34px; margin-bottom: 8px; }
-    .trust-box strong { display: block; font-size: 18px; font-weight: 700; color: #111; }
-    .trust-box span { font-size: 14px; color: #777; }
-
-    .cat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 16px 0 28px; }
-    .cat-card { padding: 22px 18px; background: var(--card-style1-bg); border: 1px solid var(--card-style1-border); border-radius: 12px; }
-    .cat-card .tag { display: inline-block; font-size: 11px; font-family: sans-serif; font-weight: 700; padding: 2px 8px; border-radius: 20px; background: var(--primary-color); color: #fff; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.04em; }
-    .cat-card h3 { font-size: 16px; font-family: sans-serif; margin: 0 0 8px; color: #111; font-weight: 700; }
-    .cat-card ul { margin: 0; padding: 0 0 0 18px; }
-    .cat-card ul li { font-size: 13px; color: #555; margin-bottom: 4px; line-height: 1.5; }
-
-
-    /* CTA BANNER */
-    .cta-banner { background: var(--primary-color); color: #fff; padding: 28px 32px; border-radius: 10px; margin: 36px 0; text-align: center; }
-    .cta-banner h2 { color: #fff; border: none; font-size: 22px; margin: 0 0 8px; }
-    .cta-banner p { color: rgba(255,255,255,0.88); margin: 0 0 18px; font-size: 15px; }
-    .cta-btn { display: inline-block; background: #fff; color: var(--primary-color); padding: 12px 28px; border-radius: 6px; font-weight: 700; font-size: 15px; text-decoration: none; }
-
-    /* NEARBY CITIES */
-    .nearby { background: #f9f9f9; border: 1px solid #e8e8e8; border-radius: 8px; padding: 20px 24px; margin: 24px 0; }
-    .nearby h3 { margin: 0 0 10px; font-size: 16px; }
-    .nearby p { margin: 0; font-size: 14px; color: #555; }
-
-    .tip { background: #f0f7f0; border-left: 4px solid #2e7d32; padding: 14px 18px; border-radius: 0 8px 8px 0; margin: 20px 0; font-size: 14px; color: #1b4d1e; font-family: sans-serif; line-height: 1.6; }
-    .note { background: #fffbf0; border-left: 4px solid #f59e0b; padding: 14px 18px; border-radius: 0 8px 8px 0; margin: 20px 0; font-size: 14px; color: #7a4f00; font-family: sans-serif; line-height: 1.6; }
-
-    .highlight { background: #ebf6ff; border-left: 4px solid var(--primary-color); padding: 16px 20px; border-radius: 0 8px 8px 0; margin: 20px 0; }
-    .highlight p { margin: 0; font-size: 15px; color: var(--primary-color); }
-
-    .danger-note { background: #fff0f0; border-left: 4px solid #dc2626; padding: 14px 18px; border-radius: 0 8px 8px 0; margin: 20px 0; font-size: 14px; color: #7f1d1d; font-family: sans-serif; line-height: 1.6; }
-    .rec { font-size: 10px; font-weight: 700; background: var(--primary-color); color: #fff; padding: 1px 6px; border-radius: 10px; margin-left: 4px; vertical-align: middle; white-space: nowrap; }
-    ul{list-style-type: disc;}
-
-    .highlight { background: #ebf6ff; border-left: 4px solid var(--primary-color); padding: 16px 20px; border-radius: 0 8px 8px 0; margin: 20px 0; }
-    .highlight p { margin: 0; font-size: 15px; color: var(--primary-color); }
-
-    .add-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 16px 0 28px; }
-    .add-card { padding: 22px 18px; background: #ebf6ff; border: 1px solid #cbe5fb; border-radius: 12px; }
-    .add-card .tag { display: inline-block; font-size: 11px; font-family: sans-serif; font-weight: 700; padding: 2px 8px; border-radius: 20px; background: var(--primary-color); color: #fff; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.04em; }
-    .add-card h3 { font-size: 16px; font-family: sans-serif; margin: 0 0 8px; color: #111; font-weight: 700; }
-    .add-card p { font-size: 13px; color: #555; margin: 0 0 10px; line-height: 1.6; }
-    .add-card .meta { display: flex; flex-direction: column; gap: 4px; }
-    .add-card .meta span { font-size: 12px; font-family: sans-serif; color: #777; }
-    .add-card .meta strong { color: var(--primary-color); }
-
-    .roi-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 16px 0 24px; }
-    .roi-box { padding: 18px 16px; background: #f0f7f0; border: 1px solid #b8ddb8; border-radius: 10px; }
-    .roi-box h3 { font-size: 14px; font-family: sans-serif; font-weight: 700; color: var(--primary-color); margin: 0 0 6px; }
-    .roi-box p { font-size: 13px; color: #555; margin: 0; line-height: 1.6; }
-
-    .team-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; margin: 16px 0 28px; }
-    .team-box { text-align: center; padding: 18px 12px; background: #ebf6ff; border: 1px solid #cbe5fb; border-radius: 8px; }
-    .team-box .icon { font-size: 34px; margin-bottom: 8px; }
-    .team-box strong { display: block; font-size: 16px; font-family: sans-serif; font-weight: 700; color: #111; margin-bottom: 4px; }
-    .team-box span { font-size: 14px; color: #777; font-family: sans-serif; line-height: 1.5; display: block; }
-
-
-    .material-table tbody tr > td:nth-child(1) {min-width: 350px}
-    .best { font-size: 10px; font-weight: 700; background: var(--primary-color); color: #fff; padding: 1px 6px; border-radius: 10px; margin-left: 4px; vertical-align: middle; }
-
-
-    @media (max-width: 600px) {
-        h1 { font-size: 26px; }
-        .service-grid { grid-template-columns: 1fr; }
-        .trust-grid { grid-template-columns: 1fr; }
-        .cat-grid { grid-template-columns: 1fr; }
-        .add-grid { grid-template-columns: 1fr;}
-        .roi-grid {grid-template-columns: 1fr;}
-        .team-grid {grid-template-columns: 1fr;}
-
-        .main-image{height: 250px;}
-        .cta-btn {  padding: 12px 12px; font-size: 14px; }
-    }
-`;
-
-export default function HomeAdditions({ data }) {
-
-    useEffect(() => {
-        window.scrollTo({ top: 0, behavior: "smooth" });
-    }, []);
-
-    const faqData = [
-        {
-            question: "How much does a home addition cost in Bethesda, MD?",
-            answer:
-            `Home addition costs in Bethesda range from $40,000–$120,000 for a small bump-out to $250,000–$450,000+ for a full second-story addition. A single room addition typically runs $120,000–$220,000. A master suite addition costs $150,000–$300,000+. All DMV General Contracting Group addition costs include in-house architectural design, structural engineering, all Montgomery County permits, and complete construction through final finishes. We provide free, detailed estimates during our in-home consultation.`
-        },
-        {
-            question: "Do I need a permit for a home addition in Bethesda, MD?",
-            answer:
-            `Yes — all home additions in Montgomery County require building permits, zoning approval, architectural drawings, and trade permits for electrical, plumbing, and HVAC work. DMV General Contracting Group's in-house permit team handles the entire Montgomery County approval process from submission to final inspection. You do not need to contact the county, manage any paperwork, or coordinate between different permit types — we handle it all under one contract.`
-        },
-        {
-            question: "How long does a home addition take in Bethesda?",
-            answer:
-            `Home addition timelines depend on type and size. A bump-out takes 2–4 months total. A single room addition takes 4–7 months. A master suite addition takes 5–8 months. A full second-story addition typically takes 8–12 months. These timelines include design, permit processing (6–10 weeks in Montgomery County), and construction. DMV General Contracting Group manages all phases in-house to minimize delays between stages.`
-        },
-        {
-            question: "Does DMV General Contracting Group handle architectural design for home additions in Bethesda?",
-            answer:
-            `Yes. DMV General Contracting Group has a full in-house architectural and structural engineering team based in North Bethesda. We design your addition from initial concept through permit-ready construction documents — you do not need to hire a separate architect. Our design-build approach means the same firm that designs your Bethesda addition also builds it, giving you a single point of contact and complete accountability throughout the entire project.`
-        },
-        {
-            question: "What is the ROI on a home addition in Bethesda, MD?",
-            answer:
-            `Home additions in Bethesda typically return 50–75% of their cost in added property value, depending on addition type and current market conditions. Master suite additions and family room additions tend to have the highest ROI in Bethesda's upscale market. Beyond the financial return, adding onto your home eliminates moving costs (typically $150,000–$300,000+ in Bethesda's market), lets you keep your location and schools, and avoids today's elevated mortgage rates on a larger purchase.`
-        },
-        {
-            question: "Can DMV General Contracting Group match the addition to my existing home's architecture?",
-            answer:
-            `Yes — seamless architectural integration is a core part of every home addition DMV General Contracting Group builds in Bethesda. Our architects design additions to continue your existing roofline, match your exterior materials, mirror your window style, and connect naturally to your interior layout and finishes. We source matching brick, siding, shingles, and trim to ensure visual continuity so the addition looks like it was always part of the original home — not an afterthought attached to the back.`
-        }
-    ];
+export default function HomeAdditions(_props: { data?: AdditionService }) {
+    // The hub uses its own hero copy; data.image stays for the services listing.
+    const heroImage = additionHeroImage.src;
+    const heroAlt = additionHeroImage.alt;
 
     return (
-        <main className="page-wrapper">
+        <main className={`page-wrapper ${styles.page}`}>
             <NavitemActive nav="service" />
-            <StyledCom className="service-detail-page">
-                <div className="container">
-                    {/* start */}
-                    
-                    <nav className="breadcrumb">
-                        <Link href="/">Home</Link><span>›</span>
-                        <Link href="/services">Services</Link><span>›</span>
-                        Home Additions Bethesda, MD
+
+            <section className={styles.hero}>
+                <Container>
+                    <nav className={styles.breadcrumbs} aria-label="Breadcrumb">
+                        <Link href="/">Home</Link>
+                        <span aria-hidden="true">/</span>
+                        <Link href="/services">Services</Link>
+                        <span aria-hidden="true">/</span>
+                        <span aria-current="page">Home Additions</span>
                     </nav>
 
-                    <div className="hero">
-                        <h1>Home Addition Contractor in Bethesda, MD</h1>
-                        <div className="hero-meta">
-                        <span className="hero-badge">⭐ 4.9 Rating · 97+ Reviews</span>
-                        <span className="hero-badge">✓ MHIC Licensed & Insured</span>
-                        <span className="hero-badge">✓ DLCP Licensed</span>
-                        <span className="hero-badge">✓ In-House Architects & Engineers</span>
-                        <span className="hero-badge">✓ Free In-Home Consultation</span>
+                    <div className={styles.heroGrid}>
+                        <div className={styles.heroContent}>
+                            <h1 className={styles.heroTitle}>
+                                Maryland Home Additions: <span>More Space Without Moving</span>
+                            </h1>
+
+                            <p className={styles.heroText}>
+                                Growing households gain room without moving when DMV General Contracting Group builds their <strong>home additions in Maryland</strong>, across <strong>Montgomery County</strong>, <strong>Laurel</strong> and <strong>DC</strong>. One contract covers the <strong>zoning check</strong>, <strong>structural engineering</strong>, <strong>permits</strong> and <strong>construction</strong>. Most additions cost $200 to $400 per square foot finished.
+                            </p>
+
+
+                            <div className={styles.heroActions}>
+                                <Button href="#estimate" icon={<ArrowIcon />}>
+                                    Get a free addition estimate
+                                </Button>
+                                <Button href="tel:+12407301292" variant="secondary">
+                                    +1 240-730-1292
+                                </Button>
+                            </div>
+
+                            <div className={styles.trustRow}>
+                                <div className={styles.trustItem}>
+                                    <Stars />
+                                    <span>
+                                        <strong>4.9</strong> on Google
+                                    </span>
+                                </div>
+                                <div className={styles.trustItem}>
+                                    <CheckIcon className={styles.trustIcon} />
+                                    <span>MHIC #156178</span>
+                                </div>
+                                <div className={styles.trustItem}>
+                                    <CheckIcon className={styles.trustIcon} />
+                                    <span>DLCP #410526000209</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div className={styles.heroMedia}>
+                            <div className={styles.heroImageWrap}>
+                                <Image
+                                    src={heroImage}
+                                    alt={heroAlt}
+                                    fill
+                                    priority
+                                    sizes="(max-width: 1024px) 100vw, 699px"
+                                    className={styles.image}
+                                />
+                                <div className={styles.mediaOverlay} />
+                                <div className={styles.heroFeatured}>
+                                    <Badge variant="accent" className="nostars">
+                                        Featured project
+                                    </Badge>
+                                    <p className={styles.heroFeaturedTitle}>Screened porch addition above a garage in Chevy Chase</p>
+                                    <p className={styles.heroFeaturedMeta}>
+                                        Framing, concrete, roofing and electrical, from permits to final inspection.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <aside className={styles.heroReview} aria-label="Google review rating">
+                                <div className={styles.heroReviewTop}>
+                                    <strong>4.9</strong>
+                                    <Stars />
+                                </div>
+                                <p className={styles.heroReviewText}>
+                                    Google reviewers give us 4.9 stars out of 5.
+                                </p>
+                            </aside>
                         </div>
                     </div>
 
-                    <div className="image-holder main-image">
-                        <img src={`.${data.image}`} alt={data.title}/>
+                    <div className={styles.heroGlance}>
+                        <div className={styles.glanceItem}>
+                            <span>Typical cost</span>
+                            <strong>$200–$400 per sq ft</strong>
+                        </div>
+                        <div className={styles.glanceItem}>
+                            <span>Timeline</span>
+                            <strong>4–12 months</strong>
+                        </div>
+                        <div className={styles.glanceItem}>
+                            <span>Warranty</span>
+                            <strong>1 year</strong>
+                        </div>
+                        <Link href="#pricing" className={styles.glanceLink}>
+                            How Much Does a Home Addition Cost in Maryland?
+                            <ArrowIcon />
+                        </Link>
+                    </div>
+                </Container>
+            </section>
+
+            <section className={`${styles.section} ${styles.sectionSoft}`} aria-labelledby="addition-facts-title">
+                <Container>
+                    <div className={styles.sectionHeader}>
+                        <SectionHeading
+                            id="addition-facts-title"
+                            align="center"
+                            eyebrow={<Badge>At a glance</Badge>}
+                            title="Home Additions at a Glance"
+                            text="These five facts frame most Maryland and DC addition projects:"
+                        />
+                    </div>
+                    <div className={styles.contentTableWrap}>
+                        <table className={styles.contentTable}>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Item</th>
+                                    <th scope="col">Detail</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <th scope="row">Typical cost</th>
+                                    <td>$200–$400 per sq ft finished</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Timeline</th>
+                                    <td>4–12 months from design to final walkthrough</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Zoning and permits</th>
+                                    <td>Checked, drawn to and filed by our team</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Warranty</th>
+                                    <td>1 year on workmanship</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Service area</th>
+                                    <td>Montgomery County, Laurel and DC</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </Container>
+            </section>
+
+            <InHomeConsultation
+                id="addition-estimate-cta"
+                headingId="addition-estimate-cta-title"
+                titleAs="strong"
+                title="Get a free addition estimate, and we will walk your lot and tell you what zoning allows."
+                text=""
+                ctaLabel="Get a free addition estimate"
+            />
+
+            <section className={styles.section} aria-labelledby="addition-services-title">
+                <Container>
+                    <div className={styles.sectionHeader}>
+                        <SectionHeading
+                            id="addition-services-title"
+                            align="center"
+                            eyebrow={<Badge>Services</Badge>}
+                            title="Types of Home Additions We Build"
+                            text={
+                                <>
+                                    Eight addition types come from our team, a licensed <strong>room addition contractor</strong> in <strong>Maryland</strong>. <strong>Lot shape</strong>, <strong>budget</strong> and <strong>daily routine</strong> point to the right one:
+                                </>
+                            }
+                        />
                     </div>
 
-                    <div className="intro">
-                        Need more space in your Bethesda home? DMV General Contracting Group is a fully licensed, design-build home addition contractor serving Bethesda and Montgomery County, MD. We design and build all types of residential additions — room additions, second-story additions, bump-outs, master suite additions, sunrooms, and family room expansions — entirely in-house. Our team of architects, structural engineers, permit specialists, and licensed construction crews handles every stage of your project under one contract, from concept drawings to final inspection. No separate architect. No coordination headaches. Just one team, one contract, and a finished addition that looks like it was always part of your home.
-                    </div>
-
-                    <h2>Home Addition Services We Offer in Bethesda, MD</h2>
-                    <p>
-                        DMV General Contracting Group handles the full range of <strong>home addition types in Bethesda</strong>. Whether you need one new room or a complete second floor, our design-build team manages every discipline required to complete your project correctly and on time.
-                    </p>
-
-                    <div className="service-grid">
-                        <div className="service-item">Single Room Addition</div>
-                        <div className="service-item">Second-Story Addition (Full & Partial)</div>
-                        <div className="service-item">Bump-Out / Micro-Addition</div>
-                        <div className="service-item">Master Suite Addition</div>
-                        <div className="service-item">Family Room Addition</div>
-                        <div className="service-item">Kitchen Expansion Addition</div>
-                        <div className="service-item">Sunroom & Four-Season Room Addition</div>
-                        <div className="service-item">In-Law Suite Addition (Attached)</div>
-                        <div className="service-item">Mudroom Addition</div>
-                        <div className="service-item">Garage Addition</div>
-                        <div className="service-item">Home Office Addition</div>
-                        <div className="service-item">Architectural Design & 3D Renderings</div>
-                        <div className="service-item">Structural Engineering</div>
-                        <div className="service-item">Montgomery County Permit Processing</div>
-                        <div className="service-item">Foundation Work & Framing</div>
-                        <div className="service-item">All Interior Finishes (Electrical, Plumbing, HVAC)</div>
-                    </div>
-
-                    <h2>Types of Home Additions We Build in Bethesda, MD</h2>
-                    <p>
-                        Every Bethesda home is different — lot size, zoning setbacks, existing structure, and family needs all determine which addition type makes the most sense. Here are the most common <strong>home addition types</strong> DMV General Contracting Group builds throughout Bethesda and Montgomery County:
-                    </p>
-
-                    <div className="add-grid">
-                        <div className="add-card">
-                        <span className="tag">Most Common</span>
-                        <h3>Single Room Addition</h3>
-                        <p>A new room built onto the side or rear of your existing home — fully integrated with the existing structure, roofline, and interior layout. Can be used as a bedroom, family room, home office, or any space your household needs. Foundation, framing, roofing, electrical, HVAC, and all finishes included.</p>
-                        <div className="meta">
-                            <span><strong>Size:</strong> 200–600 sq ft typical</span>
-                            <span><strong>Cost:</strong> $120,000 – $220,000</span>
-                            <span><strong>Timeline:</strong> 4–7 months</span>
-                        </div>
-                        </div>
-                        <div className="add-card">
-                        <span className="tag">Most Value</span>
-                        <h3>Second-Story Addition</h3>
-                        <p>Add a complete second floor — or a partial second-story addition above one wing of your home — without expanding your footprint. Ideal for Bethesda lots with limited yard space or setback restrictions. Adds the most square footage per dollar of lot used. Requires full structural engineering to verify the existing foundation and walls can support the new load.</p>
-                        <div className="meta">
-                            <span><strong>Size:</strong> 600–2,000+ sq ft</span>
-                            <span><strong>Cost:</strong> $200,000 – $450,000+</span>
-                            <span><strong>Timeline:</strong> 6–12 months</span>
-                        </div>
-                        </div>
-                        <div className="add-card">
-                        <span className="tag">Lowest Cost</span>
-                        <h3>Bump-Out Addition</h3>
-                        <p>A small but impactful extension of an existing room — typically 2–10 feet out from an exterior wall. A bump-out can expand a kitchen to add an island, widen a master bath, or create a breakfast nook without the cost of a full addition. Often built on a cantilevered or shallow foundation — making it faster and more affordable than a full room addition.</p>
-                        <div className="meta">
-                            <span><strong>Size:</strong> 50–300 sq ft</span>
-                            <span><strong>Cost:</strong> $40,000 – $120,000</span>
-                            <span><strong>Timeline:</strong> 2–4 months</span>
-                        </div>
-                        </div>
-                        <div className="add-card">
-                        <span className="tag">Most Popular</span>
-                        <h3>Master Suite Addition</h3>
-                        <p>A dedicated primary bedroom and bathroom addition — one of the most sought-after home additions among Bethesda homeowners. Typically includes a spacious bedroom, walk-in closet, and a luxury bathroom with walk-in shower, soaking tub, and double vanity. Adds significant value to Bethesda's upscale real estate market.</p>
-                        <div className="meta">
-                            <span><strong>Size:</strong> 400–800 sq ft</span>
-                            <span><strong>Cost:</strong> $150,000 – $300,000+</span>
-                            <span><strong>Timeline:</strong> 5–8 months</span>
-                        </div>
-                        </div>
-                        <div className="add-card">
-                        <span className="tag">Family Favorite</span>
-                        <h3>Family Room Addition</h3>
-                        <p>Expand your living space with a dedicated family room, great room, or open-plan living addition off the back of your Bethesda home. Often combined with a kitchen expansion or mudroom addition for a complete rear-of-home transformation. Vaulted ceilings, large windows, and open connection to the kitchen are the most popular design choices.</p>
-                        <div className="meta">
-                            <span><strong>Size:</strong> 300–700 sq ft</span>
-                            <span><strong>Cost:</strong> $130,000 – $250,000</span>
-                            <span><strong>Timeline:</strong> 4–7 months</span>
-                        </div>
-                        </div>
-                        <div className="add-card">
-                        <span className="tag">Year-Round Living</span>
-                        <h3>Sunroom & Four-Season Room</h3>
-                        <p>A light-filled addition with expansive windows and glass — designed to bring the outdoors in year-round. A three-season sunroom is the most affordable option; a four-season room is fully insulated and HVAC-connected for year-round use. Perfect for Bethesda homes with wooded or garden-facing rear yards.</p>
-                        <div className="meta">
-                            <span><strong>Size:</strong> 150–400 sq ft</span>
-                            <span><strong>Cost:</strong> $60,000 – $150,000</span>
-                            <span><strong>Timeline:</strong> 3–5 months</span>
-                        </div>
-                        </div>
-                    </div>
-
-                    <h2>Addition vs. Moving — Why Bethesda Homeowners Choose to Add On</h2>
-                    <p>
-                        One of the most common conversations we have with Bethesda homeowners is whether to add onto their existing home or sell and buy a larger one. Here's the honest financial and practical comparison:
-                    </p>
-
-                    <div className="roi-grid">
-                        <div className="roi-box">
-                        <h3>Cost of Moving in Bethesda</h3>
-                        <p>The average Bethesda home sells for $900,000–$1.5M+. Agent commissions, closing costs, moving expenses, and the premium you pay for a larger home in the same neighborhood typically total $150,000–$300,000+ — before you've gained a single square foot. You also lose your established neighborhood, school district, and the specific location you chose.</p>
-                        </div>
-                        <div className="roi-box">
-                        <h3>Cost of Adding On in Bethesda</h3>
-                        <p>A well-executed home addition in Bethesda typically costs $120,000–$300,000 for a significant space increase — and adds directly to your home's appraised value. You keep your location, your neighbors, your children's school, and your mortgage rate. An addition is often the financially superior choice for Bethesda homeowners who love where they live.</p>
-                        </div>
-                        <div className="roi-box">
-                        <h3>Property Value Impact</h3>
-                        <p>Home additions in Bethesda typically return 50–75% of their cost in immediate property value — and that return compounds over time as the local market appreciates. A master suite addition or family room addition on a Bethesda home can add $100,000–$200,000+ to appraised value, depending on the current market and comparable sales.</p>
-                        </div>
-                        <div className="roi-box">
-                        <h3>Avoiding Today's Market</h3>
-                        <p>In Bethesda's competitive housing market, inventory is consistently tight and prices remain elevated. Financing a $200,000 addition at your existing mortgage rate is often significantly more cost-effective than purchasing a larger home at today's rates. Many Bethesda homeowners are choosing to invest in their current home rather than trade up in a challenging buy environment.</p>
-                        </div>
-                    </div>
-
-                    <h2>Home Addition Cost in Bethesda, MD</h2>
-                    <p>
-                        Here is a detailed cost guide for <strong>home additions in Bethesda, Maryland</strong>. These ranges reflect current design, permit, and construction costs in the Montgomery County market — all-in, including architectural design and permits:
-                    </p>
-                    <div className="table-responsive">
-                        <div className="table-holder">
-                            <table className="cost-table">
-                                <tr>
-                                <th>Addition Type</th>
-                                <th>Typical Cost Range</th>
-                                <th>Size</th>
-                                <th>Timeline</th>
-                                </tr>
-                                <tr>
-                                <td>Bump-Out Addition</td>
-                                <td>$40,000 – $120,000</td>
-                                <td>50–300 sq ft</td>
-                                <td>2–4 months</td>
-                                </tr>
-                                <tr>
-                                <td>Sunroom / 3-Season Room</td>
-                                <td>$60,000 – $100,000</td>
-                                <td>150–350 sq ft</td>
-                                <td>3–4 months</td>
-                                </tr>
-                                <tr>
-                                <td>Four-Season / Conditioned Sunroom</td>
-                                <td>$90,000 – $150,000</td>
-                                <td>200–400 sq ft</td>
-                                <td>4–5 months</td>
-                                </tr>
-                                <tr>
-                                <td>Single Room Addition</td>
-                                <td>$120,000 – $220,000</td>
-                                <td>200–600 sq ft</td>
-                                <td>4–7 months</td>
-                                </tr>
-                                <tr>
-                                <td>Family Room Addition</td>
-                                <td>$130,000 – $250,000</td>
-                                <td>300–700 sq ft</td>
-                                <td>4–7 months</td>
-                                </tr>
-                                <tr>
-                                <td>Master Suite Addition</td>
-                                <td>$150,000 – $300,000+</td>
-                                <td>400–800 sq ft</td>
-                                <td>5–8 months</td>
-                                </tr>
-                                <tr>
-                                <td>In-Law Suite Addition</td>
-                                <td>$150,000 – $280,000</td>
-                                <td>400–800 sq ft</td>
-                                <td>5–8 months</td>
-                                </tr>
-                                <tr>
-                                <td>Second-Story Addition (Full)</td>
-                                <td>$250,000 – $450,000+</td>
-                                <td>800–2,000+ sq ft</td>
-                                <td>8–12 months</td>
-                                </tr>
-                            </table>
-                        </div>
-                    </div>
-
-                    <p>
-                        All cost estimates above include in-house architectural design, structural engineering, Montgomery County permit fees, complete construction, and all interior finishes. Contact DMV General Contracting Group for a free, detailed estimate tailored to your specific Bethesda property and addition goals.
-                    </p>
-
-                    <h2>Permits & Zoning for Home Additions in Bethesda, MD</h2>
-                    <p>
-                        Every home addition in Bethesda requires Montgomery County approval — and navigating the county's permitting process is one of the most complex aspects of any addition project. Here's what's involved:
-                    </p>
-
-                    <div className="table-responsive">
-                        <div className="table-holder">
-                            <table className="cost-table comp-table">
-                                <tr>
-                                <th>Approval Type</th>
-                                <th>Required For</th>
-                                <th>Who Handles It</th>
-                                </tr>
-                                <tr>
-                                <td><strong>Zoning / Setback Review</strong></td>
-                                <td>All additions — must confirm minimum setbacks from property lines are met</td>
-                                <td>DMV General Contracting Group in-house permit team</td>
-                                </tr>
-                                <tr>
-                                <td><strong>Building Permit</strong></td>
-                                <td>All additions — required for any structural construction</td>
-                                <td>DMV General Contracting Group in-house permit team</td>
-                                </tr>
-                                <tr>
-                                <td><strong>Architectural Drawings</strong></td>
-                                <td>All additions — permit-ready floor plans and elevations required</td>
-                                <td>DMV General Contracting Group in-house architects</td>
-                                </tr>
-                                <tr>
-                                <td><strong>Structural Engineering</strong></td>
-                                <td>Second-story additions, load-bearing wall changes, large additions</td>
-                                <td>DMV General Contracting Group in-house engineers</td>
-                                </tr>
-                                <tr>
-                                <td><strong>Electrical Permit</strong></td>
-                                <td>All additions with new electrical circuits or panels</td>
-                                <td>DMV General Contracting Group in-house electricians</td>
-                                </tr>
-                                <tr>
-                                <td><strong>Plumbing Permit</strong></td>
-                                <td>Additions with bathrooms, kitchens, or wet bars</td>
-                                <td>DMV General Contracting Group in-house plumbers</td>
-                                </tr>
-                                <tr>
-                                <td><strong>HVAC Permit</strong></td>
-                                <td>All conditioned additions requiring heating and cooling</td>
-                                <td>DMV General Contracting Group in-house HVAC team</td>
-                                </tr>
-                            </table>
-                        </div>
-                    </div>
-
-                    <div className="note">
-                        ⚠️ <strong>Bethesda Setback Rules:</strong> Most residential zones in Bethesda require minimum setbacks of 5–25 feet from side and rear property lines depending on your specific zoning classification. These setbacks directly determine how large your addition can be and where it can be placed. DMV General Contracting Group performs a full zoning and setback review for every addition project during our free consultation — at no charge to you.
-                    </div>
-
-                    <div className="cta-banner">
-                        <h2>Find Out What Addition Is Possible on Your Bethesda Property</h2>
-                        <p>Our architects and permit specialists will review your lot, zoning, and setbacks — and tell you exactly what is buildable. Free, no-obligation consultation.</p>
-                        <Link href="/contact-us" className="cta-btn">Schedule Free Addition Consultation →</Link>
-                    </div>
-
-                    <h2>Why Choose DMV General Contracting Group for Your Bethesda Home Addition</h2>
-                    <p>
-                        A home addition is one of the largest construction investments a Bethesda homeowner will ever make. Choosing the right contractor — one with true in-house design, engineering, and construction capability — is the single most important decision in the process. Here's what sets DMV General Contracting Group apart:
-                    </p>
-
-                    <div className="team-grid">
-                        <div className="team-box">
-                        <div className="icon">📐</div>
-                        <strong>In-House Architects</strong>
-                        <span>Full architectural design & 3D renderings — no outside architect needed</span>
-                        </div>
-                        <div className="team-box">
-                        <div className="icon">🧱</div>
-                        <strong>Structural Engineers On Staff</strong>
-                        <span>Load calculations, beam sizing, foundation review — all in-house</span>
-                        </div>
-                        <div className="team-box">
-                        <div className="icon">📋</div>
-                        <strong>Permit Team Included</strong>
-                        <span>We manage the entire Montgomery County approval process for you</span>
-                        </div>
-                        <div className="team-box">
-                        <div className="icon">⚡</div>
-                        <strong>All Trades In-House</strong>
-                        <span>Electrical, plumbing, HVAC — licensed crews, no subcontracting</span>
-                        </div>
-                        <div className="team-box">
-                        <div className="icon">🏠</div>
-                        <strong>Seamless Integration</strong>
-                        <span>Additions designed to match your home's existing style and materials</span>
-                        </div>
-                        <div className="team-box">
-                        <div className="icon">🛡️</div>
-                        <strong>MHIC Licensed & Warrantied</strong>
-                        <span>Fully licensed, insured, and 1-year workmanship warranty</span>
-                        </div>
-                    </div>
-
-                    <div className="highlight">
-                        <p>⭐ <strong>4.9-star rated with 97+ verified reviews.</strong> DMV General Contracting Group is one of the only true design-build addition contractors in the Bethesda area — our architects, engineers, and builders work as one team from your first consultation to your final walkthrough.</p>
-                    </div>
-
-                    <h2>Our Home Addition Process in Bethesda</h2>
-                    <p>
-                        Here is exactly how DMV General Contracting Group manages your <strong>home addition project in Bethesda</strong> — from first conversation to the day you move into your new space:
-                    </p>
-
-                    <div className="steps">
-                        <div className="step">
-                        <div className="step-num">1</div>
-                        <div className="step-content">
-                            <h3>Free In-Home Consultation & Feasibility Review</h3>
-                            <p>We visit your Bethesda home, walk the property, review your zoning and setback requirements, assess the existing structure, and discuss which addition types are feasible on your specific lot — at no cost. We also walk you through a realistic budget range before any design work begins.</p>
-                        </div>
-                        </div>
-                        <div className="step">
-                        <div className="step-num">2</div>
-                        <div className="step-content">
-                            <h3>Architectural Design & 3D Renderings</h3>
-                            <p>Our in-house architects develop concept plans, floor layouts, and detailed 3D renderings of your addition — inside and out. You review and refine the design until it perfectly reflects your vision. Critically, our construction team reviews every design choice in parallel to ensure it is buildable within your budget.</p>
-                        </div>
-                        </div>
-                        <div className="step">
-                        <div className="step-num">3</div>
-                        <div className="step-content">
-                            <h3>Structural Engineering</h3>
-                            <p>Our in-house structural engineers review the existing foundation and wall structure, perform load calculations for the new addition, and specify all beams, headers, and connections required. For second-story additions, this step also includes a foundation adequacy assessment.</p>
-                        </div>
-                        </div>
-                        <div className="step">
-                        <div className="step-num">4</div>
-                        <div className="step-content">
-                            <h3>Montgomery County Permit Submission & Approval</h3>
-                            <p>We prepare and submit a complete permit package to Montgomery County — including architectural drawings, structural calculations, and all trade permit applications. We manage all county correspondence, respond to reviewer comments, and track approval status. Montgomery County permit processing typically takes 6–10 weeks for addition projects.</p>
-                        </div>
-                        </div>
-                        <div className="step">
-                        <div className="step-num">5</div>
-                        <div className="step-content">
-                            <h3>Site Prep, Foundation & Framing</h3>
-                            <p>Once permits are approved, our crews begin site preparation — excavation, new footings and foundation, waterproofing, and structural framing of the addition. All framing is inspected by Montgomery County before the next phase begins. We protect your existing home and landscaping throughout the process.</p>
-                        </div>
-                        </div>
-                        <div className="step">
-                        <div className="step-num">6</div>
-                        <div className="step-content">
-                            <h3>Roofing, Exterior & Weatherproofing</h3>
-                            <p>New roof structure is framed and shingled to match your existing roof. Exterior walls are sheathed, house-wrapped, and sided with materials that match your home's existing exterior — so the addition blends seamlessly with the original structure from the street and the yard.</p>
-                        </div>
-                        </div>
-                        <div className="step">
-                        <div className="step-num">7</div>
-                        <div className="step-content">
-                            <h3>Mechanical Rough-In (Electrical, Plumbing, HVAC)</h3>
-                            <p>Our licensed electricians, plumbers, and HVAC technicians rough in all systems — extending your home's existing electrical panel, plumbing supply and drain lines, and HVAC ductwork into the new addition. All rough-in work is inspected by Montgomery County before walls are closed.</p>
-                        </div>
-                        </div>
-                        <div className="step">
-                        <div className="step-num">8</div>
-                        <div className="step-content">
-                            <h3>Insulation, Drywall & Interior Finishes</h3>
-                            <p>Insulation, drywall, painting, trim, flooring, cabinetry, tile, fixtures, and all interior finishes are installed — matched to your existing home's style or upgraded to a new standard throughout. We also open up and connect the addition to the existing home, repairing any disturbance to adjacent rooms.</p>
-                        </div>
-                        </div>
-                        <div className="step">
-                        <div className="step-num">9</div>
-                        <div className="step-content">
-                            <h3>Final Inspections, Punch List & Walkthrough</h3>
-                            <p>We schedule and manage all required Montgomery County final inspections — structural, electrical, plumbing, and HVAC. Upon passing all inspections, we do a thorough punch list walkthrough with you, addressing every detail before we hand over your completed addition.</p>
-                        </div>
-                        </div>
-                    </div>
-
-                    <h2>Architectural Integration — Making Your Addition Look Like It Was Always There</h2>
-                    <p>
-                        The biggest mistake homeowners make with home additions is choosing a contractor who treats the new construction as a separate structure — resulting in an addition that is obviously bolted onto the original home. Mismatched rooflines, different siding profiles, different window styles, and abrupt interior transitions are all signs of poor integration.
-                    </p>
-                    <p>
-                        At DMV General Contracting Group, <strong>seamless architectural integration</strong> is a non-negotiable part of every home addition we build in Bethesda. Our architects design the addition's roofline to continue the pitch and profile of the existing roof. We source matching brick, siding, shingles, trim, and window styles to ensure visual continuity from every angle. Interior transitions — flooring, ceiling height, trim profile, and paint — are carefully managed so walking into the addition feels natural and connected, not like entering a different building.
-                    </p>
-                    <p>
-                        The goal of every addition DMV General Contracting Group builds in Bethesda is simple: a neighbor walking past your home should not be able to tell where the original house ends and the addition begins.
-                    </p>
-
-                    <h2>Serving Bethesda and Surrounding Areas for Home Additions</h2>
-                    <p>
-                        In addition to <strong>home addition construction in Bethesda, MD</strong>, our licensed design-build team serves homeowners throughout Montgomery County and the greater DMV area:
-                    </p>
-
-                    <div className="areas-grid">
-                        <span className="area-pill">Bethesda, MD</span>
-                        <span className="area-pill">North Bethesda</span>
-                        <span className="area-pill">Potomac</span>
-                        <span className="area-pill">Chevy Chase</span>
-                        <span className="area-pill">Rockville</span>
-                        <span className="area-pill">Kensington</span>
-                        <span className="area-pill">Silver Spring</span>
-                        <span className="area-pill">Wheaton</span>
-                        <span className="area-pill">Gaithersburg</span>
-                        <span className="area-pill">Garrett Park</span>
-                        <span className="area-pill">Cabin John</span>
-                        <span className="area-pill">Washington DC</span>
-                        <span className="area-pill">Laurel</span>
-                    </div>
-
-                    <div className="nearby">
-                        <h3>Home additions in Chevy Chase & Potomac, MD</h3>
-                        <p>Chevy Chase and Potomac are two of the most active markets for home additions near Bethesda — large lots, high home values, and strong community ties mean many homeowners prefer to build onto their existing home rather than move. DMV General Contracting Group has completed room additions, master suite additions, and second-story additions throughout both communities. We are fully familiar with the specific setback requirements and architectural review processes in each area, including HOA guidelines common in planned communities.</p>
-                    </div>
-
-                    <div className="nearby">
-                        <h3>Home additions in Cabin John & Garrett Park, MD</h3>
-                        <p>Cabin John and Garrett Park homeowners often have unique wooded lots and older home stock that require careful architectural sensitivity in addition design. Our team is experienced building additions on challenging terrain and integrating new construction seamlessly with the craftsman, colonial, and cape cod styles common throughout these communities.</p>
-                    </div>
-
-                    <h2>Frequently Asked Questions — Home Additions in Bethesda, MD</h2>
-                    
-                    <Accordion defaultActiveKey="0" flush>
-                        {faqData.map((faq, index) => (
-                            <Accordion.Item eventKey={index.toString()} key={index}>
-                                <Accordion.Header>
-                                {faq.question}
-                                </Accordion.Header>
-                
-                                <Accordion.Body>
-                                    <div className="blog-html-content" dangerouslySetInnerHTML={{ __html: faq.answer }}/>
-                                </Accordion.Body>
-                            </Accordion.Item>
+                    <div className={styles.servicesGrid}>
+                        {additionServices.map((service) => (
+                            <article className={styles.serviceCard} key={service.title}>
+                                <span className={styles.serviceIcon}>
+                                    <ServiceIcon name={service.icon} />
+                                </span>
+                                <div className={styles.serviceBody}>
+                                    <h3 className={styles.serviceTitle}>{service.title}</h3>
+                                    <p className={styles.serviceText}>{service.text}</p>
+                                </div>
+                            </article>
                         ))}
-                    </Accordion>
-
-                    <h2>Explore Our Related Services in Bethesda</h2>
-                    <p>DMV General Contracting Group handles complete home additions and the interior renovations that often accompany them:</p>
-                    <ul style={{margin: '12px 0 24px 20px', color: '#1a6b9a', fontSize: '15px', lineHeight: 2}}>
-                        <li><Link href="/service/design-build" style={{color: '#1a6b9a'}}>Design-Build Services in Bethesda, MD</Link></li>
-                        <li><Link href="/service/adu" style={{color: '#1a6b9a'}}>ADU Construction in Bethesda, MD</Link></li>
-                        <li><Link href="/service/kitchen-remodeling" style={{color: '#1a6b9a'}}>Kitchen Remodeling in Bethesda, MD</Link></li>
-                        <li><Link href="/service/bathroom-remodeling" style={{color: '#1a6b9a'}}>Bathroom Remodeling in Bethesda, MD</Link></li>
-                        <li><Link href="/service/basement-remodeling" style={{color: '#1a6b9a'}}>Basement Finishing & Remodeling in Bethesda, MD</Link></li>
-                    </ul>
-
-                    <div className="cta-banner">
-                        <h2>Ready to Add On to Your Bethesda Home?</h2>
-                        <p>Call us at <strong>+1 240-730-1292</strong> or schedule your free consultation online. Our architects and permit specialists are ready to review your property and tell you exactly what's possible — 7 days a week across Bethesda and the DMV area.</p>
-                        <Link href="/contact-us" className="cta-btn">Get Free Addition Consultation →</Link>
                     </div>
-                    
-                    {/* end */}
-                </div>
-            </StyledCom>
+                    <p className="mt-4 text-center fw-bold">We price both options during one site visit when two types fit.</p>
+                </Container>
+            </section>
+
+            <section className={`${styles.section} ${styles.sectionSoft}`} aria-labelledby="build-up-out-title">
+                <Container>
+                    <div className={styles.sectionHeader}>
+                        <SectionHeading
+                            id="build-up-out-title"
+                            align="center"
+                            title="Should You Build Up or Build Out?"
+                            text="Build out when your lot has room, because it usually costs less per square foot. Building up keeps the yard but needs a structural check, a new roof and protection for the rooms below. The trade-offs for a Maryland or DC house compare this way:"
+                        />
+                    </div>
+                    <div className={styles.contentTableWrap}>
+                        <table className={styles.contentTable}>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Factor</th>
+                                    <th scope="col">Build up (second story)</th>
+                                    <th scope="col">Build out (ground floor)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {buildComparison.map((row) => (
+                                    <tr key={row.factor}>
+                                        <th scope="row">{row.factor}</th>
+                                        <td>{row.up}</td>
+                                        <td>{row.out}</td>
+                                    </tr>
+                                ))}
+                            </tbody>
+                        </table>
+                    </div>
+                    <p className={styles.costNote}>
+                        On a typical R-60 lot, coverage settles the question. A house already near the 35% limit can only gain space by going up.
+                    </p>
+                </Container>
+            </section>
+
+            <section id="pricing" className={styles.section} aria-labelledby="addition-pricing-title">
+                <Container>
+                    <div className={styles.sectionHeader}>
+                        <SectionHeading
+                            id="addition-pricing-title"
+                            align="center"
+                            eyebrow={<Badge>Cost and Pricing</Badge>}
+                            title="How Much Does a Home Addition Cost in Maryland?"
+                            text="Most home additions in Maryland cost $200 to $400 per square foot finished. The type and size of the addition set the Maryland total:"
+                        />
+                    </div>
+
+                    <div className={styles.contentTableWrap}>
+                        <table className={styles.contentTable}>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Addition type</th>
+                                    <th scope="col">Typical size</th>
+                                    <th scope="col">Typical cost</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {additionCosts.map((row) => (
+                                    <tr key={row.type}>
+                                        <th scope="row">{row.type}</th>
+                                        <td>{row.size}</td>
+                                        <td>{row.cost}</td>
+                                    </tr>
+                                ))}
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <p className={styles.costNote}>
+                        A new bathroom or kitchen, structural steel, a complex roof tie-in and high-end finishes push a project to the top of the range. A plain room on a level lot sits near the bottom.
+                    </p>
+
+                    <div className={styles.driversBlock}>
+                        <div className={styles.driversHead}>
+                            <h3>How Much Does a 12x12 or 20x20 Addition Cost?</h3>
+                            <p>
+                                A 12x12 addition (144 sq ft) costs about $29,000 to $58,000. A 20x20 addition (400 sq ft) costs about $80,000 to $160,000. Small additions often cost more per square foot, because foundation, roof tie-in, permits and design are fixed costs.
+                            </p>
+                        </div>
+                        <div className={styles.driversHead}>
+                            <h3>How Much Does It Cost to Add 1,000 sq ft?</h3>
+                            <p>
+                                About $200,000 to $400,000. At that size, most Maryland owners build up. A 1,000 square foot footprint rarely fits setback and coverage limits.
+                            </p>
+                        </div>
+                        <div className={styles.driversHead}>
+                            <h3>Are Home Additions Worth It?</h3>
+                            <p>Yes, when zoning allows the space you need and building costs less than the price gap to a bigger house nearby. Moving has costs of its own:</p>
+                        </div>
+                        <div className={styles.contentTableWrap}>
+                            <table className={styles.contentTable}>
+                                <thead>
+                                    <tr>
+                                        <th scope="col">Cost</th>
+                                        <th scope="col">Adding on</th>
+                                        <th scope="col">Moving to a bigger house</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    {movingCosts.map((row) => (
+                                        <tr key={row.cost}>
+                                            <th scope="row">{row.cost}</th>
+                                            <td>{row.adding}</td>
+                                            <td>{row.moving}</td>
+                                        </tr>
+                                    ))}
+                                </tbody>
+                            </table>
+                        </div>
+                        <p className={styles.costNote}>
+                            Additions rarely pay back their full cost at resale. The 2025 Cost vs. Value Report puts a midrange primary suite addition at $170,517, with about 32% recouped. The real return is staying in a home and neighborhood you like, with the room you need.
+                        </p>
+                    </div>
+                </Container>
+            </section>
+
+            <Permits variant="home-additions" />
+
+            <section className={`${styles.section} ${styles.sectionSoft}`} aria-labelledby="addition-systems-title">
+                <Container>
+                    <div className={styles.sectionHeader}>
+                        <SectionHeading
+                            id="addition-systems-title"
+                            align="center"
+                            title="Structure, Roof and Systems"
+                            text="An addition must tie into the house so the seams disappear inside and out. We plan four connections:"
+                        />
+                    </div>
+                    <div className={styles.driversGrid}>
+                        {systemConnections.map((item) => (
+                            <article className={styles.driverCard} key={item.title}>
+                                <h4>{item.title}</h4>
+                                <p>{item.text}</p>
+                            </article>
+                        ))}
+                    </div>
+                    <p className="mt-4 text-center fw-bold">These four details keep an addition from looking added on.</p>
+                </Container>
+            </section>
+
+            <section className={styles.section} aria-labelledby="addition-process-title">
+                <Container>
+                    <div className={styles.sectionHeader}>
+                        <SectionHeading
+                            id="addition-process-title"
+                            align="center"
+                            eyebrow={<Badge>Process</Badge>}
+                            title="Our Home Addition Process and Timeline"
+                            text="Every addition moves through six stages, and you know the price before construction starts:"
+                        />
+                    </div>
+
+                    <div className={styles.processTimeline}>
+                        {processSteps.map((step, index) => {
+                            const isRight = index % 2 === 1;
+                            const marker = (
+                                <span className={styles.processMarker} aria-hidden="true">
+                                    {step.number}
+                                </span>
+                            );
+                            const card = (
+                                <article className={styles.processCard}>
+                                    <h3 className={styles.processCardTitle}>{step.title}</h3>
+                                    <p className={styles.processCardText}>{step.text}</p>
+                                </article>
+                            );
+
+                            return (
+                                <div
+                                    key={step.number}
+                                    className={`${styles.processRow} ${isRight ? styles.processRowRight : ""}`}
+                                >
+                                    {isRight ? (
+                                        <>
+                                            {marker}
+                                            {card}
+                                        </>
+                                    ) : (
+                                        <>
+                                            {card}
+                                            {marker}
+                                        </>
+                                    )}
+                                </div>
+                            );
+                        })}
+                    </div>
+
+                    <p className={styles.includedLabel}>
+                        Most additions take 4 to 12 months from the first design meeting to the final walkthrough in Maryland or DC:
+                    </p>
+                    <div className={styles.contentTableWrap}>
+                        <table className={styles.contentTable}>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Phase</th>
+                                    <th scope="col">Typical duration</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {timelineRows.map((row) => (
+                                    <tr key={row.phase}>
+                                        <th scope="row">{row.phase}</th>
+                                        <td>{row.duration}</td>
+                                    </tr>
+                                ))}
+                            </tbody>
+                        </table>
+                    </div>
+                    <p className={styles.costNote}>
+                        Permit review is the stage we control least, so we submit complete drawings to avoid extra comment rounds.
+                    </p>
+                </Container>
+            </section>
+
+            <ClientReviews id="home-reviews" />
+
+            <LicensedInsured variant="home-additions" />
+
+            <RecentProjects
+                projects={additionProjects}
+                eyebrow="Case Studies & Projects"
+                title="Home Addition Projects"
+                text="Finished rooms we have added to existing homes appear in our remodeling projects gallery."
+                limit={3}
+            />
+
+            <section id="reviews" className={`${styles.section} ${styles.sectionSoft}`} aria-labelledby="addition-reviews-title">
+                <Container>
+                    <div className={styles.sectionHeader}>
+                        <SectionHeading
+                            id="addition-reviews-title"
+                            align="center"
+                            eyebrow={<Badge>Testimonials</Badge>}
+                            title="What Homeowners Say"
+                        />
+                    </div>
+                    <p className={styles.relatedWorkNote}>
+                        Google reviewers give us 4.9 stars out of 5. Read fuller client stories on our{" "}
+                        <Link href="/testimonials">client reviews page</Link> before you pick anyone to build your addition.
+                    </p>
+                </Container>
+            </section>
+
+            <section className={styles.section} aria-labelledby="related-work-title">
+                <Container>
+                        <div className={styles.relatedWorkHeader}>
+                            <h2 id="related-work-title">What Else Changes When You Add On?</h2>
+                        <p>An addition often brings five related jobs, and we handle each in the same contract:</p>
+                    </div>
+                    <div className={styles.relatedWorkGrid}>
+                        {relatedWorkItems.map((item, index) => (
+                            <article className={styles.relatedWorkCard} key={item.title}>
+                                <span className={styles.relatedWorkNumber}>
+                                    {String(index + 1).padStart(2, "0")}
+                                </span>
+                                <h3>{item.title}</h3>
+                                <p>{item.text}</p>
+                            </article>
+                        ))}
+                    </div>
+                    <p className={styles.relatedWorkNote}>
+                        Bundling them puts everything under one permit set and one crew.
+                    </p>
+                </Container>
+            </section>
+
+            <section className={`${styles.section} ${styles.sectionSoft}`} aria-labelledby="areas-title">
+                <Container>
+                    <div className={styles.areasLayout}>
+                        <div className={styles.areasHeader}>
+                            <Badge>Areas We Serve</Badge>
+                            <h2 id="areas-title">
+                                Home Additions in Montgomery County, MD
+                            </h2>
+                            <p>
+                                Our <strong>home additions in Montgomery County</strong> cover{" "}
+                                <strong>11 communities</strong>, plus <strong>Laurel</strong> and <strong>DC</strong>,
+                                from our <strong>North Bethesda</strong> office. DC rowhouse additions face a 35-foot
+                                height limit and historic review in many neighborhoods. All 13 areas are listed with
+                                their zip codes:
+                            </p>
+                            <span className={styles.areasCount}>13 service areas</span>
+                        </div>
+
+                        <div className={styles.areasGrid}>
+                            {areaLinks.map((area, index) => {
+                                const number = (
+                                    <span className={styles.areaNumber}>
+                                        {String(index + 1).padStart(2, "0")}
+                                    </span>
+                                );
+                                const text = (
+                                    <span className={styles.areaText}>
+                                        <span className={styles.areaLabel}>{area.label}</span>
+                                        <strong className={styles.areaZips}>{area.zips}</strong>
+                                    </span>
+                                );
+                                const wide = area.wide ? ` ${styles.areaCardWide}` : "";
+
+                                return area.href ? (
+                                    <Link href={area.href} className={`${styles.areaCard}${wide}`} key={area.label}>
+                                        {number}
+                                        {text}
+                                        <ArrowIcon className={styles.areaArrow} />
+                                    </Link>
+                                ) : (
+                                    <div className={`${styles.areaCard} ${styles.areaCardStatic}${wide}`} key={area.label}>
+                                        {number}
+                                        {text}
+                                    </div>
+                                );
+                            })}
+                        </div>
+                    </div>
+
+                    <div className={styles.areasNote}>
+                        <p>
+                            Each area page covers its <strong>permit office</strong>, <strong>lot sizes</strong> and typical addition types.
+                        </p>
+                    </div>
+
+                    <div className={styles.areasMap}>
+                        <iframe
+                            src={SERVICE_AREA_MAP_EMBED_URL}
+                            title="DMV General Contracting Group LLC | Home Additions in Montgomery County, Maryland"
+                            className={styles.areasMapFrame}
+                            loading="lazy"
+                            referrerPolicy="no-referrer-when-downgrade"
+                            allowFullScreen
+                        />
+                        <div className={styles.areasNap}>
+                            <h3>Our North Bethesda Office</h3>
+                            <Link href={GOOGLE_BUSINESS_PROFILE_URL} target="_blank" rel="noopener noreferrer">
+                                <strong>DMV General Contracting Group LLC</strong>
+                            </Link>
+                            <address>
+                                <Link href={GOOGLE_BUSINESS_PROFILE_URL} target="_blank" rel="noopener noreferrer">
+                                    11810 Grand Park Ave #500, North Bethesda, MD 20852
+                                </Link>
+                            </address>
+                            <span><strong>Phone: </strong><a href="tel:+12407301292">+1 240-730-1292</a></span>
+                            <span>Open 7 days a week</span>
+                            <Button href="#estimate" icon={<ArrowIcon />}>
+                                Get a Free Addition Estimate
+                            </Button>
+                        </div>
+                    </div>
+                </Container>
+            </section>
+
+            <HomeFaq variant="home" eyebrow="FAQs" title="Frequently Asked Questions" text="" faqs={additionFaqs} />
+
+            <Estimate variant="home-additions" />
         </main>
     );
 }

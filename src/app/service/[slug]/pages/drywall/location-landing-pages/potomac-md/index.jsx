@@ -68,7 +68,7 @@ const PotomacMD = () => {
                     <div className="banner">
                         <div className="icon">🏡</div>
                         <div>
-                            <h3>Drywall Expertise for Potomac's Estate Homes, Renovations & Design-Build Projects</h3>
+                            <h2 className="h3">Drywall Expertise for Potomac's Estate Homes, Renovations & Design-Build Projects</h2>
                             <p>Potomac properties include larger homes, established residences and extensive remodeling projects where drywall has to integrate cleanly with framing, plumbing, electrical, HVAC, tile, cabinetry and painting. DMV General Contracting Group provides standalone drywall work and coordinates drywall as part of larger design-build renovations.</p>
                         </div>
                     </div>

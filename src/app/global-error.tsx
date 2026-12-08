@@ -27,9 +27,9 @@ export default function GlobalError({
             padding: "2rem",
           }}
         >
-          <h2 style={{ marginBottom: "1rem" }}>
+          <h1 className="h2" style={{ marginBottom: "1rem" }}>
             Something went wrong
-          </h2>
+          </h1>
           <p style={{ color: "#666", marginBottom: "1.5rem" }}>
             A critical error occurred. Please refresh the page.
           </p>

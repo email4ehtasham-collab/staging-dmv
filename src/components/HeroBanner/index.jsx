@@ -10,7 +10,7 @@ function HeroBanner() {
             <div className="container">
                 <div className={`${styles['image-holder']} ${styles['background-image']}`}>
                     <Image 
-                        src="/images/banner.webp" 
+                        src="/images/banner---.webp" 
                         alt="banner" 
                         fill 
                         priority 

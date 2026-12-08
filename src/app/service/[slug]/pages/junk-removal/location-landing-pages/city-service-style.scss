@@ -34,14 +34,14 @@
     .patio-banner strong { color: var(--patio-primary); }
 
     /* SECTIONS */
-    h2 { font-size: 24px; font-weight: 700; color: var(--patio-primary); margin: 40px 0 14px; border-bottom: 2px solid var(--patio-border); padding-bottom: 8px; }
-    h3 { font-size: 18px; font-weight: 700; color: var(--patio-text); margin: 24px 0 10px; }
+    h2, .h2 { font-size: 24px; font-weight: 700; color: var(--patio-primary); margin: 40px 0 14px; border-bottom: 2px solid var(--patio-border); padding-bottom: 8px; }
+    h3, .h3 { font-size: 18px; font-weight: 700; color: var(--patio-text); margin: 24px 0 10px; }
     p { margin-bottom: 16px; color: #333; }
 
     /* CARD GRID */
     .card-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin: 16px 0 28px; }
     .card { background: #fff; border: 1px solid var(--patio-border); border-radius: 12px; padding: 24px 22px; }
-    .card h3 { margin-top: 0; font-size: 17px; }
+    .card h3, .card .h3 { margin-top: 0; font-size: 17px; }
     .card p { margin: 0; font-size: 14px; line-height: 1.65; color: #444; }
 
     /* SERVICE LIST */
@@ -54,7 +54,7 @@
     .step { display: flex; gap: 16px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid #f0f0f0; }
     .step:last-child { border-bottom: none; }
     .step-num { width: 36px; height: 36px; background: var(--patio-primary); color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; flex-shrink: 0; }
-    .step-content h3 { margin: 0 0 4px; font-size: 16px; }
+    .step-content h3, .step-content .h3 { margin: 0 0 4px; font-size: 16px; }
     .step-content p { margin: 0; font-size: 14px; color: #555; }
 
     /* COST TABLE */
@@ -81,8 +81,8 @@
     .areas-grid { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 24px; }
     .area-pill { padding: 6px 14px; background: var(--patio-bg-soft); border: 1px solid var(--patio-border); border-radius: 20px; font-size: 13px; color: var(--patio-primary); font-weight: 500; }
 
-    h2.accordion-header{margin: 0; border: 0; padding-bottom: 0; }
-    h3.accordion-header{margin: 0; border: 0; padding-bottom: 0; }
+    h2.accordion-header, .h2.accordion-header{margin: 0; border: 0; padding-bottom: 0; }
+    h3.accordion-header, .h3.accordion-header{margin: 0; border: 0; padding-bottom: 0; }
 
     /* TRUST BOXES */
     .trust-bar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 16px 0 28px; }
@@ -101,7 +101,7 @@
         border-radius: 50%; display: flex; align-items: center;
         justify-content: center; font-size: 22px; flex-shrink: 0;
     }
-    .author-info h4 { font-size: 15px; font-family: sans-serif; font-weight: 700; color: #111; margin: 0 0 4px; }
+    .author-info h4, .author-info .h4 { font-size: 15px; font-family: sans-serif; font-weight: 700; color: #111; margin: 0 0 4px; }
     .author-info p { font-size: 13px; color: #555; margin: 0; line-height: 1.6; font-family: sans-serif; }
     .author-creds {
         display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px;
@@ -115,7 +115,7 @@
     .cat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 16px 0 28px; }
     .cat-card { padding: 22px 18px; background: var(--card-style1-bg); border: 1px solid var(--card-style1-border); border-radius: 12px; }
     .cat-card .tag { display: inline-block; font-size: 11px; font-family: sans-serif; font-weight: 700; padding: 2px 8px; border-radius: 20px; background: var(--patio-primary); color: #fff; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.04em; }
-    .cat-card h3 { font-size: 16px; font-family: sans-serif; margin: 0 0 8px; color: #111; font-weight: 700; }
+    .cat-card h3, .cat-card .h3 { font-size: 16px; font-family: sans-serif; margin: 0 0 8px; color: #111; font-weight: 700; }
     .cat-card ul { margin: 0; padding: 0 0 0 18px; }
     .cat-card ul li { font-size: 13px; color: #555; margin-bottom: 4px; line-height: 1.5; }
 
@@ -136,12 +136,12 @@
 
     /* WARN BOX (pre-1978 lead paint) */
     .warn-box { background: #fff8f0; border: 1px solid #d4a574; border-radius: 10px; padding: 20px; margin: 25px 0; }
-    .warn-box h3 { color: #7a3f00; margin-top: 0; font-size: 15px; }
+    .warn-box h3, .warn-box .h3 { color: #7a3f00; margin-top: 0; font-size: 15px; }
     .warn-box p { font-size: 14px; color: #555; margin: 0; line-height: 1.7; }
 
     /* CTA BANNER */
     .cta-banner { background: var(--patio-primary); color: #fff; padding: 28px 32px; border-radius: 10px; margin: 36px 0; text-align: center; }
-    .cta-banner h2 { color: #fff; border: none; font-size: 22px; margin: 0 0 8px; }
+    .cta-banner h2, .cta-banner .h2 { color: #fff; border: none; font-size: 22px; margin: 0 0 8px; }
     .cta-banner p { color: rgba(255,255,255,0.88); margin: 0 0 18px; font-size: 15px; }
     .cta-btn { display: inline-block; background: #fff; color: var(--patio-primary); padding: 12px 28px; border-radius: 6px; font-weight: 700; font-size: 15px; text-decoration: none; margin: 4px;}
     .cta-btn.outline {
@@ -153,13 +153,13 @@
         background: #f9f9f9; border: 1px solid #e8e8e8;
         border-radius: 8px; padding: 18px 22px; margin: 18px 0;
     }
-    .nearby-box h3 { margin: 0 0 8px; font-size: 16px; }
+    .nearby-box h3, .nearby-box .h3 { margin: 0 0 8px; font-size: 16px; }
     .nearby-box p { margin: 0; font-size: 14px; color: #555; }
 
     /* JURISDICTION GRID */
     .juris-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 20px 0; }
     .juris-card { padding: 20px; border-radius: 10px; background: #eef5fb; border: 2px solid var(--patio-secondary); }
-    .juris-card h3 { font-size: 14px; font-weight: 700; color: var(--patio-primary); margin: 0 0 10px; font-family: Arial, sans-serif; }
+    .juris-card h3, .juris-card .h3 { font-size: 14px; font-weight: 700; color: var(--patio-primary); margin: 0 0 10px; font-family: Arial, sans-serif; }
     .juris-card ul { margin: 0; padding: 0 0 0 16px; }
     .juris-card ul li { font-size: 13px; color: #333; margin-bottom: 6px; line-height: 1.65; }
 

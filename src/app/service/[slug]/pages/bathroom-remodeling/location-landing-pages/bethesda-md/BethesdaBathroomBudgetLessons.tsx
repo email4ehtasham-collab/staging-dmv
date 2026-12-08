@@ -104,7 +104,7 @@ export default function BethesdaBathroomBudgetLessons() {
                 <span className={styles.iconBox}>{lesson.icon}</span>
                 <span className={styles.step}>{String(index + 1).padStart(2, "0")}</span>
               </div>
-              <h3 className={styles.cardTitle}>{lesson.title}</h3>
+              <h3 className={`${styles.cardTitle} h3`}>{lesson.title}</h3>
               <p className={styles.cardText}>{lesson.text}</p>
             </article>
           ))}

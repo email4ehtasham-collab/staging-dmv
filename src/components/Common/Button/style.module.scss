@@ -37,6 +37,27 @@
   border-color: var(--dmv-color-heading, #0f172a);
   color: var(--dmv-color-inverse, #fff);
 }
+.primary_red {
+  background: var(--dmv-color-brand_red, #c63940);
+  color: var(--dmv-color-inverse, #ffffff);
+}
+
+.primary_red:hover {
+  background: var(--dmv-color-brand-dark, #c5221f);
+  color: var(--dmv-color-inverse, #ffffff);
+}
+
+
+.accent {
+  background: var(--dmv-color-accent, #d4af37);
+  border: 0;
+  color: var(--dmv-color-inverse, #fff);
+}
+
+.accent:hover {
+  background: var(--dmv-color-heading, #000000);
+  color: var(--dmv-color-inverse, #fff);
+}
 
 .white {
   background: var(--dmv-color-inverse, white);

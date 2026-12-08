@@ -33,12 +33,12 @@
     /* BANNER */
     .banner { background: linear-gradient(135deg, var(--primary-color), var(--primary-dark)); color: #fff; padding: 20px 26px; border-radius: 10px; margin-bottom: 32px;}
     .banner .icon { font-size: 32px; flex-shrink: 0; margin-top: 2px; }
-    .banner h3 { font-size: 16px; font-family: inherit; font-weight: 700; margin: 0 0 6px; color: #fff; }
+    .banner h3, .banner .h3 { font-size: 16px; font-family: inherit; font-weight: 700; margin: 0 0 6px; color: #fff; }
     .banner p { font-size: 13px; color: rgba(255,255,255,0.92); margin: 0; font-family: inherit; line-height: 1.65; }
 
     /* SECTIONS */
-    h2 { font-size: 26px; font-weight: 700; color: #111; margin: 44px 0 14px; padding-bottom: 10px; border-bottom: 2px solid var(--primary-border); }
-    h3 { font-size: 19px; font-weight: 700; color: #222; margin: 24px 0 10px; }
+    h2, .h2 { font-size: 26px; font-weight: 700; color: #111; margin: 44px 0 14px; padding-bottom: 10px; border-bottom: 2px solid var(--primary-border); }
+    h3, .h3 { font-size: 19px; font-weight: 700; color: #222; margin: 24px 0 10px; }
     p { margin-bottom: 16px; color: #333; }
 
     /* TRUST BAR */
@@ -50,14 +50,14 @@
 
     /* PERMIT BOX */
     .permit-box { background: var(--primary-tint); border: 2px solid var(--primary-color); border-radius: 10px; padding: 20px 22px; margin: 20px 0; }
-    .permit-box h3 { font-size: 16px; font-family: inherit; font-weight: 700; color: var(--primary-deep); margin: 0 0 10px; }
+    .permit-box h3, .permit-box .h3 { font-size: 16px; font-family: inherit; font-weight: 700; color: var(--primary-deep); margin: 0 0 10px; }
     .permit-box p { font-size: 14px; color: #333; margin: 0; }
     .permit-box ul { margin: 12px 0 0; padding: 0 0 0 20px; }
     .permit-box ul li { font-size: 13px; color: #333; margin-bottom: 10px; line-height: 1.75; }
 
     /* LOCAL BOX (North Bethesda) */
     .local-box { background: var(--primary-tint); border: 2px solid var(--primary-color); border-radius: 10px; padding: 20px 22px; margin: 20px 0; }
-    .local-box h3 { font-size: 16px; font-family: inherit; font-weight: 700; color: var(--primary-deep); margin: 0 0 10px; }
+    .local-box h3, .local-box .h3 { font-size: 16px; font-family: inherit; font-weight: 700; color: var(--primary-deep); margin: 0 0 10px; }
     .local-box ul { margin: 12px 0 0; padding: 0 0 0 20px; }
     .local-box ul li { font-size: 13px; color: #333; margin-bottom: 10px; line-height: 1.75; }
 
@@ -66,7 +66,7 @@
     .addition-card { padding: 20px 18px; background: var(--primary-tint); border: 1px solid var(--primary-border); border-radius: 10px; border-top: 3px solid var(--primary-color); position: relative; }
     .addition-card .a-tag { position: absolute; top: 14px; right: 14px; font-size: 10px; font-family: inherit; font-weight: 700; padding: 2px 8px; border-radius: 10px; background: var(--primary-color); color: #fff; }
     .addition-card .a-icon { font-size: 26px; margin-bottom: 8px; }
-    .addition-card h3 { font-size: 15px; font-family: inherit; font-weight: 700; color: #111; margin: 0 0 6px; }
+    .addition-card h3, .addition-card .h3 { font-size: 15px; font-family: inherit; font-weight: 700; color: #111; margin: 0 0 6px; }
     .addition-card p { font-size: 13px; color: #555; margin: 0 0 10px; line-height: 1.6; }
     .addition-meta { display: flex; gap: 16px; font-size: 12px; font-family: inherit; color: #888; }
     .addition-meta span strong { color: #333; }
@@ -74,7 +74,7 @@
     /* ERA GRID (North Bethesda) */
     .era-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 16px 0 28px; }
     .era-card { padding: 20px 18px; background: var(--primary-tint); border: 1px solid var(--primary-border); border-radius: 10px; border-top: 3px solid var(--primary-color); }
-    .era-card h3 { font-size: 15px; font-family: inherit; font-weight: 700; color: #111; margin: 0 0 8px; }
+    .era-card h3, .era-card .h3 { font-size: 15px; font-family: inherit; font-weight: 700; color: #111; margin: 0 0 8px; }
     .era-card ul { margin: 0; padding: 0 0 0 18px; }
     .era-card ul li { font-size: 13px; color: #444; margin-bottom: 6px; line-height: 1.65; }
 
@@ -92,7 +92,7 @@
     .step { display: flex; gap: 16px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid var(--primary-soft); }
     .step:last-child { border-bottom: none; }
     .step-num { width: 38px; height: 38px; background: var(--primary-color); color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 16px; font-family: inherit; flex-shrink: 0; }
-    .step-content h3 { margin: 0 0 4px; font-size: 16px; }
+    .step-content h3, .step-content .h3 { margin: 0 0 4px; font-size: 16px; }
     .step-content p { margin: 0; font-size: 14px; color: #666; }
 
     /* REVIEWS */
@@ -130,11 +130,11 @@
     .accordion-button:not(.collapsed) { background: var(--primary-soft); color: var(--primary-deep); }
     .accordion-button::after { filter: none; }
     .accordion-body { font-size: 14px; color: #444; line-height: 1.75; padding: 14px 18px; }
-    h2.accordion-header, h3.accordion-header { margin: 0; border: 0; padding-bottom: 0; }
+    h2.accordion-header, .h2.accordion-header, h3.accordion-header, .h3.accordion-header { margin: 0; border: 0; padding-bottom: 0; }
 
     /* CTA */
     .cta-banner { background: var(--primary-color); color: #fff; padding: 28px 32px; border-radius: 10px; margin: 36px 0; text-align: center; }
-    .cta-banner h2 { color: #fff; border: none; font-size: 22px; margin: 0 0 8px; padding: 0; }
+    .cta-banner h2, .cta-banner .h2 { color: #fff; border: none; font-size: 22px; margin: 0 0 8px; padding: 0; }
     .cta-banner p { color: rgba(255,255,255,0.88); margin: 0 0 18px; font-size: 15px; }
     .cta-btn { display: inline-block; background: #fff; color: var(--primary-color); padding: 13px 30px; border-radius: 6px; font-weight: 700; font-family: inherit; font-size: 15px; text-decoration: none; margin: 4px; }
     .cta-btn.outline { background: transparent; color: #fff; border: 2px solid #fff; }
@@ -154,7 +154,7 @@
 
     /* HOA BOX */
     .hoa-box { background: var(--primary-tint); border: 2px solid var(--primary-color); border-radius: 10px; padding: 20px 22px; margin: 20px 0; }
-    .hoa-box h3 { font-size: 16px; font-family: inherit; font-weight: 700; color: var(--primary-deep); margin: 0 0 10px; }
+    .hoa-box h3, .hoa-box .h3 { font-size: 16px; font-family: inherit; font-weight: 700; color: var(--primary-deep); margin: 0 0 10px; }
     .hoa-box p { font-size: 14px; color: #333; margin: 0; line-height: 1.75; }
 
     @media (max-width: 1024px) {

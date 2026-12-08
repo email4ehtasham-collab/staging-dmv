@@ -72,7 +72,7 @@ const NorthBethesdaMD = () => {
                     <div className="banner">
                         <div className="icon">🏡</div>
                         <div>
-                            <h3>Plumbing Expertise for North Bethesda's Established Homes, Renovations & High-Value Residential Properties</h3>
+                            <h2 className="h3">Plumbing Expertise for North Bethesda's Established Homes, Renovations & High-Value Residential Properties</h2>
                             <p>North Bethesda homeowners may encounter aging supply piping, water-heater replacement needs, basement drainage issues and complex plumbing requirements during kitchen and bathroom renovations. DMV General Contracting Group combines residential plumbing expertise with design-build coordination, so plumbing can be handled as a standalone project or integrated with remodeling, electrical, tile and other trades.</p>
                         </div>
                     </div>

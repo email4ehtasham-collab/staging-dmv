@@ -18,18 +18,18 @@ const PotomacMD = () => {
     const faqData = [
         {
             question: "How does a design-build approach benefit high-value Potomac homes?",
-            answer: "Potomac's luxury market demands precision execution — a $300,000+ addition or whole-home renovation on a $2M–$4M property leaves no margin for error. Design-build eliminates the coordination gap between architect and GC that causes budget overruns and schedule delays in high-value projects. DMV-GC Group's in-house architects and engineers design within your renovation budget from day one, and our construction team prices design in real time — so the budget you approve is the budget you build to. MoCo DPS permit filings are handled entirely in-house, and structural modifications are engineered in-house with no outsourced structural engineer creating coordination friction."
+            answer: "Potomac's luxury market demands precision execution — a $300,000+ addition or whole-home renovation on a $2M–$4M property leaves no margin for error. Design-build eliminates the coordination gap between architect and GC that causes budget overruns and schedule delays in high-value projects. DMV General Contracting Group's in-house architects and engineers design within your renovation budget from day one, and our construction team prices design in real time — so the budget you approve is the budget you build to. MoCo DPS permit filings are handled entirely in-house, and structural modifications are engineered in-house with no outsourced structural engineer creating coordination friction."
         },
         {
-            question: "How does DMV-GC Group handle MoCo DPS permits for Potomac projects?",
-            answer: "Potomac is unincorporated Montgomery County — all building permits go through MoCo DPS at 2425 Reedie Drive, Wheaton. DMV-GC Group's in-house permit team handles all MoCo DPS filings, structural plan reviews, zoning submissions, and inspection scheduling for every Potomac project. We file complete packages that do not require supplemental submissions. Potomac homeowners never contact MoCo DPS during their project."
+            question: "How does DMV General Contracting Group handle MoCo DPS permits for Potomac projects?",
+            answer: "Potomac is unincorporated Montgomery County — all building permits go through MoCo DPS at 2425 Reedie Drive, Wheaton. DMV General Contracting Group's in-house permit team handles all MoCo DPS filings, structural plan reviews, zoning submissions, and inspection scheduling for every Potomac project. We file complete packages that do not require supplemental submissions. Potomac homeowners never contact MoCo DPS during their project."
         },
         {
             question: "Can Potomac estate properties support additions and ADU construction?",
             answer: "Potomac's large lot sizes (often 0.5–2+ acres) in MoCo's R-200 and R-90 zoning districts provide substantial addition and ADU potential within the setback, lot coverage, and height limits that our architects assess for each specific parcel. Many Potomac properties have detached garages, guest houses, or outbuildings that are ideal candidates for ADU conversion. Our architects design additions and ADUs that complement the existing estate architecture, and our structural engineers ensure additions are seamlessly integrated into the original construction."
         },
         {
-            question: "Is DMV-GC Group licensed for design-build work in Potomac, MD?",
+            question: "Is DMV General Contracting Group licensed for design-build work in Potomac, MD?",
             answer: "Yes. DMV General Contracting Group holds Maryland MHIC license #156178 — required for all home improvement and construction work in Potomac, which is unincorporated Montgomery County. Fully bonded, comprehensive general liability and workers' compensation coverage, and a 1-year workmanship warranty on every Potomac design-build project."
         }
     ];
@@ -59,7 +59,7 @@ const PotomacMD = () => {
                 <div className="banner">
                     <div className="icon">📈</div>
                     <div>
-                        <h3>Potomac's Estate Properties Are Among the Highest-Value Renovation Projects in Montgomery County — And Design-Build Is the Execution Model That Protects the Budget Accuracy and Craftsmanship Standards These Projects Require</h3>
+                        <h2 className="h3">Potomac's Estate Properties Are Among the Highest-Value Renovation Projects in Montgomery County — And Design-Build Is the Execution Model That Protects the Budget Accuracy and Craftsmanship Standards These Projects Require</h2>
                         <p>Potomac is Montgomery County's premier residential community — large estate lots, mature landscaping, established neighborhoods bordering the Potomac River and Great Falls Park. Potomac properties are among the highest-value residential real estate in the Washington DC metro area, and renovations on these properties — whether additions, whole-home transformations, or luxury kitchen and bathroom remodels — require a level of design precision, structural engineering, and construction quality that cannot be compromised by coordination failures between separate architects and general contractors. DMV General Contracting Group brings licensed architects, structural engineers, permit specialists, and all licensed trades in-house to Potomac renovation projects — handling everything from concept design through final inspection under one contract, one team, and one point of accountability. MoCo DPS at 2425 Reedie Drive is the permit jurisdiction for all Potomac projects — our permit team files complete packages there regularly, ensuring Potomac renovations proceed without permit-related delays that can be particularly costly on high-value projects.</p>
                     </div>
                 </div>
@@ -91,12 +91,14 @@ const PotomacMD = () => {
                 <p>The design-build method places architectural design and construction under one contract and one firm. For Potomac homeowners whose renovation expectations are high and whose budget accuracy is critical, this matters directly:</p>
 
                 <table className="compare-table">
+                    <tbody>
                     <tr><th>Factor</th><th>Design-Build (DMV-GC Group)</th><th>Traditional (Separate Architect + GC)</th></tr>
                     <tr><td><strong>Budget accuracy</strong></td><td>Construction team prices design in real time — no bid shock</td><td>Architect designs, GC bids higher — redesign costs time and money</td></tr>
                     <tr><td><strong>Structural assessment</strong></td><td>Engineer walks home before design — no mid-demo surprises</td><td>GC discovers structural issue mid-demolition — change order</td></tr>
                     <tr><td><strong>Architectural integration</strong></td><td>Architect and builder collaborate from concept — seamless match</td><td>Architect designs without builder input — integration gaps</td></tr>
                     <tr><td><strong>Permit filing</strong></td><td>In-house team files complete MoCo DPS package first try</td><td>Incomplete package requires resubmission — weeks of delay</td></tr>
                     <tr><td><strong>Accountability</strong></td><td>One firm responsible — no blame gap</td><td>Architect and GC blame each other for overruns and delays</td></tr>
+                    </tbody>
                 </table>
 
                 <h2>Our In-House Design-Build Team for Potomac Projects</h2>
@@ -169,6 +171,7 @@ const PotomacMD = () => {
                 <h2>Design-Build Project Costs in Potomac, MD</h2>
 
                 <table className="cost-table">
+                    <tbody>
                     <tr><th>Project Type</th><th>Typical Design-Build Cost</th><th>Typical Value Added</th></tr>
                     <tr><td>Open-Concept Conversion</td><td>$20,000 – $55,000+</td><td>$30,000 – $65,000</td></tr>
                     <tr><td>Luxury Kitchen Remodel</td><td>$45,000 – $150,000+</td><td>$50,000 – $120,000</td></tr>
@@ -177,6 +180,7 @@ const PotomacMD = () => {
                     <tr><td>Estate Addition</td><td>$120,000 – $400,000+</td><td>$180,000 – $350,000</td></tr>
                     <tr><td>ADU / Guest House</td><td>$80,000 – $250,000+</td><td>$2,000–$3,500/month rental</td></tr>
                     <tr><td>Whole-Home Renovation</td><td>$180,000 – $500,000+</td><td>Significant equity capture</td></tr>
+                    </tbody>
                 </table>
 
                 <h2>What Potomac Homeowners Say About DMV-GC Group</h2>
@@ -214,7 +218,7 @@ const PotomacMD = () => {
 
                 <div className="nearby-box">
                     <h3>Also serving Bethesda, MD — directly east of Potomac along the River Road corridor</h3>
-                    <p>Bethesda's luxury homes share Potomac's high-value renovation requirements. DMV-GC Group brings the same design-build execution capability to Bethesda estate properties. <Link href="/service/design-build/bethesda-md">View our Bethesda design-build page →</Link></p>
+                    <p>Bethesda's luxury homes share Potomac's high-value renovation requirements. DMV-GC Group brings the same design-build execution capability to Bethesda estate properties.</p>
                 </div>
 
                 <h2>Frequently Asked Questions — Design-Build in Potomac, MD</h2>

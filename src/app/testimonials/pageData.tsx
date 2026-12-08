@@ -1,4 +1,5 @@
 "use client";
+import ResponsiveImage from "@/components/Common/ResponsiveImage";
 
 import { useEffect, useState } from "react";
 import styled from "styled-components";
@@ -108,7 +109,7 @@ export default function PageData() {
                         <div className="review-video-holder" key={index}>
                             <div className="video-thumbnail" onClick={()=>
                                 router.push( `/testimonials?video=${video.slug}`, { scroll: false } ) } >
-                                <img src={video.thumbnail} alt="" />
+                                <ResponsiveImage src={video.thumbnail} alt="" />
                                 <div className="play-button">
                                     <svg viewBox="0 0 64 64">
                                         <polygon points="24,16 24,48 48,32" />
@@ -121,7 +122,7 @@ export default function PageData() {
 
                             <div className="mt-4">
                                 <div className="h-list align-items-center mb-3 gap-3">
-                                    <h4>{video.title}</h4>
+                                    <h2 className="h4">{video.title}</h2>
 
                                     <Link href={ video.projectLink || "#" } className="d-flex align-items-center fw-bold font-size-16 text-primary"> {video.projectLink ? "View Project" : ""}
                                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -134,19 +135,19 @@ export default function PageData() {
                             </div>
 
                             {video.bottom_title ? (
-                            <h3 className="section-title mt-5">
+                            <h2 className="section-title mt-5 h3">
                                 <div className={'stars-icon'}>
                                     <StarsIcon />
                                 </div>    
                                 Our Recent Projects
-                            </h3>
+                            </h2>
                         ) : null}
                         </div>
                         ) : (
                         <div className="project-video-holder" key={index}>
                             <div className="video-thumbnail" onClick={()=>
                                 router.push( `/testimonials?video=${video.slug}`, { scroll: false } ) } >
-                                <img src={video.thumbnail} alt="" />
+                                <ResponsiveImage src={video.thumbnail} alt="" />
                                 <div className="play-button">
                                     <svg viewBox="0 0 64 64">
                                         <polygon points="24,16 24,48 48,32" />

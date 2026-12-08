@@ -15,7 +15,7 @@
   top: calc(var(--dmv-space-12) + var(--dmv-space-6));
 }
 
-.header h2 {
+.header h2, .header :global(.h2) {
   margin-top: var(--dmv-space-5);
   color: var(--dmv-color-heading);
   font-size: clamp(30px, 3.4vw, 42px);
@@ -191,7 +191,7 @@
 }
 
 @media (max-width: 560px) {
-  .header h2 {
+  .header h2, .header :global(.h2) {
     font-size: var(--dmv-font-size-2xl);
   }
 

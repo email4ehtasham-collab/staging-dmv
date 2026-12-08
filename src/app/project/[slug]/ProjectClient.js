@@ -1,4 +1,5 @@
 "use client";
+import ResponsiveImage from "@/components/Common/ResponsiveImage";
 
 import { useState, useEffect } from "react";
 import ReactBeforeSliderComponent from "react-before-after-slider-component";
@@ -44,12 +45,12 @@ export default function ProjectClient({ project }) {
                 </div>
 
                 <div className="container">
-                    <h3 className={`mb-3 section-title ${styles["section-title"]}`}>
+                    <h2 className={`${`mb-3 section-title ${styles["section-title"]}`} h3`}>
                         <div className={'stars-icon'}>
                             <StarsIcon />
                         </div>
                         {project.client}
-                    </h3>
+                    </h2>
 
                     <p>{project.description}</p>
 
@@ -96,9 +97,9 @@ export default function ProjectClient({ project }) {
                         <>
                             <p>{project.topdesc}</p>
 
-                            <h4 className="mb-2">
+                            <h3 className="mb-2 h4">
                                 <strong>{project.detail_title} :</strong>
-                            </h4>
+                            </h3>
 
                             {project.titles.map((_, index) => (
                                 <div key={index}>
@@ -123,7 +124,7 @@ export default function ProjectClient({ project }) {
                             <div className={`images-holder ${styles['images-holder']} ${styles['galary']}`}>
                                 {project.images.map((img, i) => (
                                     <div key={i} className={`image-holder ${styles['image-holder']} ${styles['image-item']}`} onClick={() => { setClickedIndex(i); setOpen(true); }}>
-                                        <img src={img.image} alt="" />
+                                        <ResponsiveImage src={img.image} alt="" />
                                     </div>
                                 ))}
                             </div>

@@ -1,6 +1,8 @@
 "use client";
+import ResponsiveImage from "@/components/Common/ResponsiveImage";
 
 import NavitemActive from "@/components/Common/NavitemActive";
+import ClientReviews from "@/components/Home/ClientReviews/ClientReviews";
 import Link from "next/link";
 import { useEffect } from "react";
 import { Accordion } from "react-bootstrap";
@@ -204,7 +206,7 @@ export default function Decks({ data }) {
                     </div>
 
                     <div className="image-holder main-image">
-                        <img src={`.${data.image}`} alt={data.title}/>
+                        <ResponsiveImage src={`.${data.image}`} alt={data.title}/>
                     </div>
 
                     <div className="intro">
@@ -274,6 +276,7 @@ export default function Decks({ data }) {
                     <div className="table-responsive">
                         <div className="table-holder">
                             <table className="cost-table material-table">
+                                <tbody>
                                 <tr>
                                 <th>Material</th>
                                 <th>Lifespan</th>
@@ -281,8 +284,6 @@ export default function Decks({ data }) {
                                 <th>Cost (Installed)</th>
                                 <th>Best For</th>
                                 </tr>
-                                <tbody>
-
                                     <tr>
                                     <td><strong>Composite (Trex / TimberTech)</strong> <span className="best">Most Popular</span></td>
                                     <td>25–30 years</td>
@@ -389,6 +390,7 @@ export default function Decks({ data }) {
                     </p>
 
                     <table className="cost-table">
+                        <tbody>
                         <tr>
                         <th>Deck Type</th>
                         <th>Typical Cost Range</th>
@@ -424,6 +426,7 @@ export default function Decks({ data }) {
                         <td>$18,000 – $50,000</td>
                         <td>Depends on size & new material choice</td>
                         </tr>
+                        </tbody>
                     </table>
 
                     <p>
@@ -435,6 +438,8 @@ export default function Decks({ data }) {
                         <p>Tell us what you're envisioning — we'll visit your property, assess your yard and home, and provide a detailed estimate at no cost and with no obligation.</p>
                         <Link href="/contact-us" className="cta-btn">Schedule Free Consultation →</Link>
                     </div>
+
+                    <ClientReviews id="home-reviews" />
 
                     <h2>Why Bethesda Homeowners Choose DMV General Contracting Group for Deck Building</h2>
                     <p>
@@ -577,7 +582,7 @@ export default function Decks({ data }) {
                     <p>DMV General Contracting Group offers a full range of outdoor and home remodeling services across Bethesda and the DMV area:</p>
                     <ul style={{margin: '12px 0 24px 20px', color: '#1a6b9a', fontSize: '15px', lineHeight: 2}}>
                         <li><Link href="/service/patios" style={{color: '#1a6b9a'}}>Patio Installation in Bethesda, MD</Link></li>
-                        <li><Link href="/service/fencing" style={{color: '#1a6b9a'}}>Fence Installation in Bethesda, MD</Link></li>
+                        <li><Link href="/service/fence-installation" style={{color: '#1a6b9a'}}>Fence Installation in Bethesda, MD</Link></li>
                         <li><Link href="/service/home-additions" style={{color: '#1a6b9a'}}>Home Additions in Bethesda, MD</Link></li>
                         <li><Link href="/service/basement-remodeling" style={{color: '#1a6b9a'}}>Basement Remodeling in Bethesda, MD</Link></li>
                         <li><Link href="/service/kitchen-remodeling" style={{color: '#1a6b9a'}}>Kitchen Remodeling in Bethesda, MD</Link></li>

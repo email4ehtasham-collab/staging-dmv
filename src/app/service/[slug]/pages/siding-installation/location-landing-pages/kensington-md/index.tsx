@@ -64,7 +64,7 @@ const KensingtonMD = () => {
                 <div className="banner">
                     <div className="icon">🏠</div>
                     <div>
-                        <h3>Kensington Is a Town Proud of Its Older Homes — and That Shows up in Its Permit Desks, Its Housing Stock, and Its Siding Projects</h3>
+                        <h2 className="h3">Kensington Is a Town Proud of Its Older Homes — and That Shows up in Its Permit Desks, Its Housing Stock, and Its Siding Projects</h2>
                         <p>Kensington is an independent incorporated town with its own building codes, its own permit office, and its own inspection calendar. Siding permits are pulled through the Town of Kensington's office at 3710 Mitchell Street — not Montgomery County DPS. That distinction matters because Town permitting is a smaller, hands-on process that runs on its own review timeline, and because a project that would be a simple walk-through under the County can hit different thresholds under the Town's codes, which reference a modified version of Montgomery County's building code. Kensington is also one of the oldest communities in Montgomery County, with its housing stock anchored by craftsman bungalows and foursquares from the town's post-1891 railroad boom, mid-century annex and colonial homes from the post-World War II era, and a hand-built quality that carries real crafting challenges — original wood sheathing, add-on layers of old siding, and steep gable transitions that all show up in the removal phase.</p>
                     </div>
                 </div>
@@ -326,7 +326,7 @@ const KensingtonMD = () => {
                     <h2>Explore Our Other Services in Kensington, MD</h2>
                     <ul>
                         <li><Link href="/service/kitchen-remodeling/kensington-md">Kitchen Remodeling in Kensington, MD</Link></li>
-                        <li><Link href="/service/bathroom-remodeling/kensington-md">Bathroom Remodeling in Kensington, MD</Link></li>
+                        <li>Bathroom Remodeling in Kensington, MD</li>
                         <li><Link href="/service/basement-remodeling/kensington-md">Basement Remodeling in Kensington, MD</Link></li>
                         <li><Link href="/service/adu/kensington-md">ADU Construction in Kensington, MD</Link></li>
                         <li><Link href="/service/decks/kensington-md">Deck Building in Kensington, MD</Link></li>

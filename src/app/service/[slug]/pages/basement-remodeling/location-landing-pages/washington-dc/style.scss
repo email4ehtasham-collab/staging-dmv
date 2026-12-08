@@ -41,7 +41,7 @@
     gap: 16px;
 
     .icon { font-size: 32px; flex-shrink: 0; margin-top: 2px; }
-    h3 { font-size: 16px; font-family: sans-serif; font-weight: 700; margin: 0 0 6px; color: #fff; }
+    h3, .h3 { font-size: 16px; font-family: sans-serif; font-weight: 700; margin: 0 0 6px; color: #fff; }
     p { font-size: 13px; color: rgba(255,255,255,0.92); margin: 0; font-family: sans-serif; line-height: 1.65; }
   }
 
@@ -58,7 +58,7 @@
     border: 1px solid #c0ccdf;
     border-radius: 10px;
 
-    h3 { font-size: 15px; font-family: sans-serif; margin: 0 0 6px; color: #00205b; font-weight: 700; }
+    h3, .h3 { font-size: 15px; font-family: sans-serif; margin: 0 0 6px; color: #00205b; font-weight: 700; }
     p { font-size: 13px; color: #555; margin: 0; line-height: 1.6; }
   }
 
@@ -139,7 +139,7 @@
     background: #fff8f0;
     border-color: #f0cfa0;
 
-    h3 {
+    h3, .h3 {
       color: #8B4513;
     }
   }

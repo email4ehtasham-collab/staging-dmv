@@ -1,6 +1,8 @@
 "use client";
+import ResponsiveImage from "@/components/Common/ResponsiveImage";
 
 import NavitemActive from "@/components/Common/NavitemActive";
+import ClientReviews from "@/components/Home/ClientReviews/ClientReviews";
 import Link from "next/link";
 import { useEffect } from "react";
 import { Accordion } from "react-bootstrap";
@@ -200,7 +202,7 @@ export default function CarpetInstallation({ data }) {
                     </div>
 
                     <div className="image-holder main-image">
-                        <img src={`.${data.image}`} alt={data.title}/>
+                        <ResponsiveImage src={`.${data.image}`} alt={data.title}/>
                     </div>
 
                     <div className="intro">
@@ -279,6 +281,7 @@ export default function CarpetInstallation({ data }) {
                     <div className="table-responsive">
                         <div className="table-holder">
                             <table className="cost-table fiber-table">
+                                <tbody>
                                 <tr>
                                 <th>Fiber Type</th>
                                 <th>Durability</th>
@@ -327,6 +330,7 @@ export default function CarpetInstallation({ data }) {
                                 <td className="poor">$$$$</td>
                                 <td>Luxury bedrooms, formal rooms</td>
                                 </tr>
+                                </tbody>
                             </table>
                         </div>
                     </div>
@@ -384,6 +388,7 @@ export default function CarpetInstallation({ data }) {
                     <div className="table-responsive">
                         <div className="table-holder">
                             <table className="cost-table room-table">
+                                <tbody>
                                 <tr>
                                 <th>Room</th>
                                 <th>Carpet?</th>
@@ -438,6 +443,7 @@ export default function CarpetInstallation({ data }) {
                                 <td>—</td>
                                 <td>Moisture environment — tile or LVP only</td>
                                 </tr>
+                                </tbody>
                             </table>
                         </div>
                     </div>
@@ -450,6 +456,7 @@ export default function CarpetInstallation({ data }) {
                     <div className="table-responsive">
                         <div className="table-holder">
                             <table className="cost-table">
+                                <tbody>
                                 <tr>
                                 <th>Project</th>
                                 <th>Typical Cost Range</th>
@@ -490,6 +497,7 @@ export default function CarpetInstallation({ data }) {
                                 <td>$1 – $2 per sq ft</td>
                                 <td>Included free when installing new carpet with us</td>
                                 </tr>
+                                </tbody>
                             </table>
                         </div>
                     </div>
@@ -501,8 +509,10 @@ export default function CarpetInstallation({ data }) {
                     <div className="cta-banner">
                         <h2>Get a Free Carpet Estimate for Your Bethesda Home</h2>
                         <p>We'll visit your home, measure every room, help you choose the right carpet and padding, and provide an exact quote — at no cost and no obligation.</p>
-                        <Link href="/contact" className="cta-btn">Schedule Free Carpet Consultation →</Link>
+                        <Link href="/contact-us" className="cta-btn">Schedule Free Carpet Consultation →</Link>
                     </div>
+
+                    <ClientReviews id="home-reviews" />
 
                     <h2>Why Bethesda Homeowners Choose DMV General Contracting Group for Carpet Installation</h2>
                     <p>

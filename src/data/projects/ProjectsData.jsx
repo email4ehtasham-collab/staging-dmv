@@ -31,28 +31,28 @@ export default [
         ],
         images: [
             {
-                image : '/images/projects-galary/jennifer-atkins/updated/6.png',
+                image : '/images/projects-galary/jennifer-atkins/updated/6.webp',
             },
             {
-                image : '/images/projects-galary/jennifer-atkins/updated/1.png',
+                image : '/images/projects-galary/jennifer-atkins/updated/1.webp',
             },
             {
-                image : '/images/projects-galary/jennifer-atkins/updated/5.png',
+                image : '/images/projects-galary/jennifer-atkins/updated/5.webp',
             },
             {
-                image : '/images/projects-galary/jennifer-atkins/updated/2.png',
+                image : '/images/projects-galary/jennifer-atkins/updated/2.webp',
             },
             {
-                image : '/images/projects-galary/jennifer-atkins/updated/3.png',
+                image : '/images/projects-galary/jennifer-atkins/updated/3.webp',
             },
             {
-                image : '/images/projects-galary/jennifer-atkins/updated/4.jpg',
+                image : '/images/projects-galary/jennifer-atkins/updated/4.webp',
             },
             {
-                image : '/images/projects-galary/jennifer-atkins/updated/7.png',
+                image : '/images/projects-galary/jennifer-atkins/updated/7.webp',
             },
             {
-                image : '/images/projects-galary/jennifer-atkins/updated/8.png',
+                image : '/images/projects-galary/jennifer-atkins/updated/8.webp',
             },
         ],
     },
@@ -84,34 +84,34 @@ export default [
         ],
         images: [
             {
-                image : '/images/projects-galary/ronnie-ryder/updated/1.jpg',
+                image : '/images/projects-galary/ronnie-ryder/updated/1.webp',
             },
             {
-                image : '/images/projects-galary/ronnie-ryder/updated/5.jpg',
+                image : '/images/projects-galary/ronnie-ryder/updated/5.webp',
             },
             {
-                image : '/images/projects-galary/ronnie-ryder/updated/2.jpg',
+                image : '/images/projects-galary/ronnie-ryder/updated/2.webp',
             },
             {
-                image : '/images/projects-galary/ronnie-ryder/updated/3.jpg',
+                image : '/images/projects-galary/ronnie-ryder/updated/3.webp',
             },
             {
-                image : '/images/projects-galary/ronnie-ryder/updated/4.jpg',
+                image : '/images/projects-galary/ronnie-ryder/updated/4.webp',
             },
             {
-                image : '/images/projects-galary/ronnie-ryder/updated/6.jpg',
+                image : '/images/projects-galary/ronnie-ryder/updated/6.webp',
             },
             {
-                image : '/images/projects-galary/ronnie-ryder/updated/7.jpg',
+                image : '/images/projects-galary/ronnie-ryder/updated/7.webp',
             },
             {
-                image : '/images/projects-galary/ronnie-ryder/updated/8.jpg',
+                image : '/images/projects-galary/ronnie-ryder/updated/8.webp',
             },
             {
-                image : '/images/projects-galary/ronnie-ryder/updated/9.jpg',
+                image : '/images/projects-galary/ronnie-ryder/updated/9.webp',
             },
             {
-                image : '/images/projects-galary/ronnie-ryder/updated/10.jpg',
+                image : '/images/projects-galary/ronnie-ryder/updated/10.webp',
             },
         ],
     },
@@ -144,37 +144,37 @@ export default [
         ],
         images: [
             {
-                image : '/images/projects-galary/kevin-wang/updated/3.jpg',
+                image : '/images/projects-galary/kevin-wang/updated/3.webp',
             },
             {
-                image : '/images/projects-galary/kevin-wang/updated/2.jpg',
+                image : '/images/projects-galary/kevin-wang/updated/2.webp',
             },
             {
-                image : '/images/projects-galary/kevin-wang/updated/4.jpg',
+                image : '/images/projects-galary/kevin-wang/updated/4.webp',
             },
             {
-                image : '/images/projects-galary/kevin-wang/updated/5.jpg',
+                image : '/images/projects-galary/kevin-wang/updated/5.webp',
             },
             {
-                image : '/images/projects-galary/kevin-wang/updated/1.jpg',
+                image : '/images/projects-galary/kevin-wang/updated/1.webp',
             },
             {
-                image : '/images/projects-galary/kevin-wang/updated/6.jpg',
+                image : '/images/projects-galary/kevin-wang/updated/6.webp',
             },
             {
-                image : '/images/projects-galary/kevin-wang/updated/7.jpg',
+                image : '/images/projects-galary/kevin-wang/updated/7.webp',
             },
             {
-                image : '/images/projects-galary/kevin-wang/updated/8.jpg',
+                image : '/images/projects-galary/kevin-wang/updated/8.webp',
             },
             {
-                image : '/images/projects-galary/kevin-wang/updated/9.jpg',
+                image : '/images/projects-galary/kevin-wang/updated/9.webp',
             },
             {
-                image : '/images/projects-galary/kevin-wang/updated/10.jpg',
+                image : '/images/projects-galary/kevin-wang/updated/10.webp',
             },
             {
-                image : '/images/projects-galary/kevin-wang/updated/11.jpg',
+                image : '/images/projects-galary/kevin-wang/updated/11.webp',
             },
         ],
     },
@@ -219,61 +219,61 @@ export default [
         ],
         images: [
             // {
-            //     image : '/images/projects-galary/gabriella-werner/updated/2.jpg',
+            //     image : '/images/projects-galary/gabriella-werner/updated/2.webp',
             // },
             {
-                image : '/images/projects-galary/gabriella-werner/updated/3.jpg',
+                image : '/images/projects-galary/gabriella-werner/updated/3.webp',
             },
             {
-                image : '/images/projects-galary/gabriella-werner/updated/4.jpg',
+                image : '/images/projects-galary/gabriella-werner/updated/4.webp',
             },
             // {
-            //     image : '/images/projects-galary/gabriella-werner/updated/5.jpg',
+            //     image : '/images/projects-galary/gabriella-werner/updated/5.webp',
             // },
             {
-                image : '/images/projects-galary/gabriella-werner/updated/1.jpg',
+                image : '/images/projects-galary/gabriella-werner/updated/1.webp',
             },
             {
-                image : '/images/projects-galary/gabriella-werner/updated/6.jpg',
+                image : '/images/projects-galary/gabriella-werner/updated/6.webp',
             },
             // {
-            //     image : '/images/projects-galary/gabriella-werner/updated/7.jpg',
+            //     image : '/images/projects-galary/gabriella-werner/updated/7.webp',
             // },
             {
-                image : '/images/projects-galary/gabriella-werner/updated/8.jpg',
+                image : '/images/projects-galary/gabriella-werner/updated/8.webp',
             },
             {
-                image : '/images/projects-galary/gabriella-werner/updated/9.jpg',
+                image : '/images/projects-galary/gabriella-werner/updated/9.webp',
             },
             {
-                image : '/images/projects-galary/gabriella-werner/updated/10.jpg',
+                image : '/images/projects-galary/gabriella-werner/updated/10.webp',
             },
             {
-                image : '/images/projects-galary/gabriella-werner/updated/11.jpg',
+                image : '/images/projects-galary/gabriella-werner/updated/11.webp',
             },
             {
-                image : '/images/projects-galary/gabriella-werner/updated/19.jpg',
+                image : '/images/projects-galary/gabriella-werner/updated/19.webp',
             },
             // {
-            //     image : '/images/projects-galary/gabriella-werner/updated/12.jpg',
+            //     image : '/images/projects-galary/gabriella-werner/updated/12.webp',
             // },
             {
-                image : '/images/projects-galary/gabriella-werner/updated/13.jpg',
+                image : '/images/projects-galary/gabriella-werner/updated/13.webp',
             },
             // {
-            //     image : '/images/projects-galary/gabriella-werner/updated/14.jpg',
+            //     image : '/images/projects-galary/gabriella-werner/updated/14.webp',
             // },
             // {
-            //     image : '/images/projects-galary/gabriella-werner/updated/15.jpg',
+            //     image : '/images/projects-galary/gabriella-werner/updated/15.webp',
             // },
             // {
-            //     image : '/images/projects-galary/gabriella-werner/updated/16.jpg',
+            //     image : '/images/projects-galary/gabriella-werner/updated/16.webp',
             // },
             // {
-            //     image : '/images/projects-galary/gabriella-werner/updated/17.jpg',
+            //     image : '/images/projects-galary/gabriella-werner/updated/17.webp',
             // },
             // {
-            //     image : '/images/projects-galary/gabriella-werner/updated/18.jpg',
+            //     image : '/images/projects-galary/gabriella-werner/updated/18.webp',
             // },
         ],
     },
@@ -330,40 +330,40 @@ export default [
         ],
         images: [
             {
-                image : '/images/projects-galary/dave-rardin/updated/2.jpg',
+                image : '/images/projects-galary/dave-rardin/updated/2.webp',
             },
             {
-                image : '/images/projects-galary/dave-rardin/updated/3.jpg',
+                image : '/images/projects-galary/dave-rardin/updated/3.webp',
             },
             {
-                image : '/images/projects-galary/dave-rardin/updated/4.jpg',
+                image : '/images/projects-galary/dave-rardin/updated/4.webp',
             },
             {
-                image : '/images/projects-galary/dave-rardin/updated/5.jpg',
+                image : '/images/projects-galary/dave-rardin/updated/5.webp',
             },
             {
-                image : '/images/projects-galary/dave-rardin/updated/1.jpg',
+                image : '/images/projects-galary/dave-rardin/updated/1.webp',
             },
             {
-                image : '/images/projects-galary/dave-rardin/updated/6.jpg',
+                image : '/images/projects-galary/dave-rardin/updated/6.webp',
             },
             {
-                image : '/images/projects-galary/dave-rardin/updated/7.jpg',
+                image : '/images/projects-galary/dave-rardin/updated/7.webp',
             },
             {
-                image : '/images/projects-galary/dave-rardin/updated/8.jpg',
+                image : '/images/projects-galary/dave-rardin/updated/8.webp',
             },
             {
-                image : '/images/projects-galary/dave-rardin/updated/9.jpg',
+                image : '/images/projects-galary/dave-rardin/updated/9.webp',
             },
             // {
-            //     image : '/images/projects-galary/dave-rardin/updated/10.jpg',
+            //     image : '/images/projects-galary/dave-rardin/updated/10.webp',
             // },
             {
-                image : '/images/projects-galary/dave-rardin/updated/11.jpg',
+                image : '/images/projects-galary/dave-rardin/updated/11.webp',
             },
             // {
-            //     image : '/images/projects-galary/dave-rardin/updated/12.jpg',
+            //     image : '/images/projects-galary/dave-rardin/updated/12.webp',
             // },
         ],
     },
@@ -406,16 +406,16 @@ export default [
         ],
         images: [
             {
-                image : '/images/projects-galary/teresa-faria/1.jpg',
+                image : '/images/projects-galary/teresa-faria/1.webp',
             },
             {
-                image : '/images/projects-galary/teresa-faria/2.jpg',
+                image : '/images/projects-galary/teresa-faria/2.webp',
             },
             {
-                image : '/images/projects-galary/teresa-faria/3.jpg',
+                image : '/images/projects-galary/teresa-faria/3.webp',
             },
             {
-                image : '/images/projects-galary/teresa-faria/4.jpg',
+                image : '/images/projects-galary/teresa-faria/4.webp',
             },
         ],
     },
@@ -462,31 +462,31 @@ export default [
         ],
         images: [
             {
-                image : '/images/projects-galary/michelle-rieff/8.jpg',
+                image : '/images/projects-galary/michelle-rieff/8.webp',
             },
             {
-                image : '/images/projects-galary/michelle-rieff/1.jpg',
+                image : '/images/projects-galary/michelle-rieff/1.webp',
             },
             {
-                image : '/images/projects-galary/michelle-rieff/7.jpg',
+                image : '/images/projects-galary/michelle-rieff/7.webp',
             },
             {
-                image : '/images/projects-galary/michelle-rieff/9.jpg',
+                image : '/images/projects-galary/michelle-rieff/9.webp',
             },
             {
-                image : '/images/projects-galary/michelle-rieff/2.jpg',
+                image : '/images/projects-galary/michelle-rieff/2.webp',
             },
             {
-                image : '/images/projects-galary/michelle-rieff/3.jpg',
+                image : '/images/projects-galary/michelle-rieff/3.webp',
             },
             {
-                image : '/images/projects-galary/michelle-rieff/4.jpg',
+                image : '/images/projects-galary/michelle-rieff/4.webp',
             },
             {
-                image : '/images/projects-galary/michelle-rieff/5.jpg',
+                image : '/images/projects-galary/michelle-rieff/5.webp',
             },
             {
-                image : '/images/projects-galary/michelle-rieff/6.jpg',
+                image : '/images/projects-galary/michelle-rieff/6.webp',
             },
         ],
     },
@@ -533,31 +533,31 @@ export default [
         ],
         images: [
             {
-                image : '/images/projects-galary/robert-bean/9.jpg',
+                image : '/images/projects-galary/robert-bean/9.webp',
             },
             {
-                image : '/images/projects-galary/robert-bean/7.jpg',
+                image : '/images/projects-galary/robert-bean/7.webp',
             },
             {
-                image : '/images/projects-galary/robert-bean/2.jpg',
+                image : '/images/projects-galary/robert-bean/2.webp',
             },
             {
-                image : '/images/projects-galary/robert-bean/3.jpg',
+                image : '/images/projects-galary/robert-bean/3.webp',
             },
             {
-                image : '/images/projects-galary/robert-bean/4.jpg',
+                image : '/images/projects-galary/robert-bean/4.webp',
             },
             {
-                image : '/images/projects-galary/robert-bean/5.jpg',
+                image : '/images/projects-galary/robert-bean/5.webp',
             },
             {
-                image : '/images/projects-galary/robert-bean/1.jpg',
+                image : '/images/projects-galary/robert-bean/1.webp',
             },
             {
-                image : '/images/projects-galary/robert-bean/6.jpg',
+                image : '/images/projects-galary/robert-bean/6.webp',
             },
             {
-                image : '/images/projects-galary/robert-bean/8.jpg',
+                image : '/images/projects-galary/robert-bean/8.webp',
             },
         ],
     },
@@ -597,25 +597,25 @@ export default [
     //         ],
     //     ],
     //     images: [
-    //         { image: '/images/projects-galary/global-park/1.jpg' },
-    //         { image: '/images/projects-galary/global-park/2.jpg' },
-    //         { image: '/images/projects-galary/global-park/3.jpg' },
-    //         { image: '/images/projects-galary/global-park/4.jpg' },
-    //         { image: '/images/projects-galary/global-park/5.jpg' },
-    //         { image: '/images/projects-galary/global-park/6.jpg' },
-    //         { image: '/images/projects-galary/global-park/7.jpg' },
-    //         { image: '/images/projects-galary/global-park/8.jpg' },
-    //         { image: '/images/projects-galary/global-park/8.jpg' },
-    //         { image: '/images/projects-galary/global-park/10.jpg' },
-    //         { image: '/images/projects-galary/global-park/11.jpg' },
-    //         { image: '/images/projects-galary/global-park/12.jpg' },
-    //         { image: '/images/projects-galary/global-park/13.jpg' },
-    //         { image: '/images/projects-galary/global-park/14.jpg' },
-    //         { image: '/images/projects-galary/global-park/15.jpg' },
-    //         { image: '/images/projects-galary/global-park/16.jpg' },
-    //         { image: '/images/projects-galary/global-park/17.jpg' },
-    //         { image: '/images/projects-galary/global-park/18.jpg' },
-    //         { image: '/images/projects-galary/global-park/19.jpg' },
+    //         { image: '/images/projects-galary/global-park/1.webp' },
+    //         { image: '/images/projects-galary/global-park/2.webp' },
+    //         { image: '/images/projects-galary/global-park/3.webp' },
+    //         { image: '/images/projects-galary/global-park/4.webp' },
+    //         { image: '/images/projects-galary/global-park/5.webp' },
+    //         { image: '/images/projects-galary/global-park/6.webp' },
+    //         { image: '/images/projects-galary/global-park/7.webp' },
+    //         { image: '/images/projects-galary/global-park/8.webp' },
+    //         { image: '/images/projects-galary/global-park/8.webp' },
+    //         { image: '/images/projects-galary/global-park/10.webp' },
+    //         { image: '/images/projects-galary/global-park/11.webp' },
+    //         { image: '/images/projects-galary/global-park/12.webp' },
+    //         { image: '/images/projects-galary/global-park/13.webp' },
+    //         { image: '/images/projects-galary/global-park/14.webp' },
+    //         { image: '/images/projects-galary/global-park/15.webp' },
+    //         { image: '/images/projects-galary/global-park/16.webp' },
+    //         { image: '/images/projects-galary/global-park/17.webp' },
+    //         { image: '/images/projects-galary/global-park/18.webp' },
+    //         { image: '/images/projects-galary/global-park/19.webp' },
             
     //     ],
     // },
@@ -658,37 +658,37 @@ export default [
         ],
         images: [
             {
-                image: '/images/projects-galary/dc-200002/after-1.jpg',
+                image: '/images/projects-galary/dc-200002/after-1.webp',
             },
             {
-                image: '/images/projects-galary/dc-200002/after-2.jpg',
+                image: '/images/projects-galary/dc-200002/after-2.webp',
             },
             {
-                image: '/images/projects-galary/dc-200002/after-3.jpg',
+                image: '/images/projects-galary/dc-200002/after-3.webp',
             },
             {
-                image: '/images/projects-galary/dc-200002/after-4.jpg',
+                image: '/images/projects-galary/dc-200002/after-4.webp',
             },
             {
-                image: '/images/projects-galary/dc-200002/after-5.jpg',
+                image: '/images/projects-galary/dc-200002/after-5.webp',
             },
             {
-                image: '/images/projects-galary/dc-200002/after-6.jpg',
+                image: '/images/projects-galary/dc-200002/after-6.webp',
             },
             {
-                image: '/images/projects-galary/dc-200002/after-7.jpg',
+                image: '/images/projects-galary/dc-200002/after-7.webp',
             },
             {
-                image: '/images/projects-galary/dc-200002/after-8.jpg',
+                image: '/images/projects-galary/dc-200002/after-8.webp',
             },
             {
-                image: '/images/projects-galary/dc-200002/after-9.jpg',
+                image: '/images/projects-galary/dc-200002/after-9.webp',
             },
             {
-                image: '/images/projects-galary/dc-200002/after-10.jpg',
+                image: '/images/projects-galary/dc-200002/after-10.webp',
             },
             {
-                image: '/images/projects-galary/dc-200002/after-11.jpg',
+                image: '/images/projects-galary/dc-200002/after-11.webp',
             },            
         ],
     },
@@ -745,21 +745,21 @@ export default [
         ],
         
         images: [
-            { image: '/images/projects-galary/condo-renovation-in-bethesda/3.jpg' },
-            { image: '/images/projects-galary/condo-renovation-in-bethesda/main.jpg' },
-            { image: '/images/projects-galary/condo-renovation-in-bethesda/1.jpg' },
-            { image: '/images/projects-galary/condo-renovation-in-bethesda/2.jpg' },
-            { image: '/images/projects-galary/condo-renovation-in-bethesda/4.jpg' },
-            { image: '/images/projects-galary/condo-renovation-in-bethesda/5.jpg' },
-            { image: '/images/projects-galary/condo-renovation-in-bethesda/6.jpg' },
-            { image: '/images/projects-galary/condo-renovation-in-bethesda/7.jpg' },
-            { image: '/images/projects-galary/condo-renovation-in-bethesda/8.jpg' },
-            { image: '/images/projects-galary/condo-renovation-in-bethesda/9.jpg' },
-            { image: '/images/projects-galary/condo-renovation-in-bethesda/10.jpg' },
-            { image: '/images/projects-galary/condo-renovation-in-bethesda/11.jpg' },
-            { image: '/images/projects-galary/condo-renovation-in-bethesda/12.jpg' },
-            { image: '/images/projects-galary/condo-renovation-in-bethesda/13.jpg' },
-            { image: '/images/projects-galary/condo-renovation-in-bethesda/14.jpg' }
+            { image: '/images/projects-galary/condo-renovation-in-bethesda/3.webp' },
+            { image: '/images/projects-galary/condo-renovation-in-bethesda/main.webp' },
+            { image: '/images/projects-galary/condo-renovation-in-bethesda/1.webp' },
+            { image: '/images/projects-galary/condo-renovation-in-bethesda/2.webp' },
+            { image: '/images/projects-galary/condo-renovation-in-bethesda/4.webp' },
+            { image: '/images/projects-galary/condo-renovation-in-bethesda/5.webp' },
+            { image: '/images/projects-galary/condo-renovation-in-bethesda/6.webp' },
+            { image: '/images/projects-galary/condo-renovation-in-bethesda/7.webp' },
+            { image: '/images/projects-galary/condo-renovation-in-bethesda/8.webp' },
+            { image: '/images/projects-galary/condo-renovation-in-bethesda/9.webp' },
+            { image: '/images/projects-galary/condo-renovation-in-bethesda/10.webp' },
+            { image: '/images/projects-galary/condo-renovation-in-bethesda/11.webp' },
+            { image: '/images/projects-galary/condo-renovation-in-bethesda/12.webp' },
+            { image: '/images/projects-galary/condo-renovation-in-bethesda/13.webp' },
+            { image: '/images/projects-galary/condo-renovation-in-bethesda/14.webp' }
         ],
     },
     {
@@ -801,40 +801,40 @@ export default [
         ],
         images: [
             {
-                image : '/images/projects-galary/julia-mike/1.jpg',
+                image : '/images/projects-galary/julia-mike/1.webp',
             },
             {
-                image : '/images/projects-galary/julia-mike/2.jpg',
+                image : '/images/projects-galary/julia-mike/2.webp',
             },
             {
-                image : '/images/projects-galary/julia-mike/4.jpg',
+                image : '/images/projects-galary/julia-mike/4.webp',
             },
             {
-                image : '/images/projects-galary/julia-mike/5.jpg',
+                image : '/images/projects-galary/julia-mike/5.webp',
             },
             {
-                image : '/images/projects-galary/julia-mike/6.jpg',
+                image : '/images/projects-galary/julia-mike/6.webp',
             },
             {
-                image : '/images/projects-galary/julia-mike/7.jpg',
+                image : '/images/projects-galary/julia-mike/7.webp',
             },
             {
-                image : '/images/projects-galary/julia-mike/8.jpg',
+                image : '/images/projects-galary/julia-mike/8.webp',
             },
             {
-                image : '/images/projects-galary/julia-mike/9.jpg',
+                image : '/images/projects-galary/julia-mike/9.webp',
             },
             {
-                image : '/images/projects-galary/julia-mike/10.jpg',
+                image : '/images/projects-galary/julia-mike/10.webp',
             },
             {
-                image : '/images/projects-galary/julia-mike/11.jpg',
+                image : '/images/projects-galary/julia-mike/11.webp',
             },
             {
-                image : '/images/projects-galary/julia-mike/12.jpg',
+                image : '/images/projects-galary/julia-mike/12.webp',
             },
             {
-                image : '/images/projects-galary/julia-mike/13.jpg',
+                image : '/images/projects-galary/julia-mike/13.webp',
             },
         ],
     },
@@ -877,31 +877,31 @@ export default [
         ],
         images: [
             {
-                image : '/images/projects-galary/chaplain-st-nw/1.jpg',
+                image : '/images/projects-galary/chaplain-st-nw/1.webp',
             },
             {
-                image : '/images/projects-galary/chaplain-st-nw/2.jpg',
+                image : '/images/projects-galary/chaplain-st-nw/2.webp',
             },
             {
-                image : '/images/projects-galary/chaplain-st-nw/3.jpg',
+                image : '/images/projects-galary/chaplain-st-nw/3.webp',
             },
             {
-                image : '/images/projects-galary/chaplain-st-nw/4.jpg',
+                image : '/images/projects-galary/chaplain-st-nw/4.webp',
             },
             {
-                image : '/images/projects-galary/chaplain-st-nw/5.jpg',
+                image : '/images/projects-galary/chaplain-st-nw/5.webp',
             },
             {
-                image : '/images/projects-galary/chaplain-st-nw/6.jpg',
+                image : '/images/projects-galary/chaplain-st-nw/6.webp',
             },
             {
-                image : '/images/projects-galary/chaplain-st-nw/7.jpg',
+                image : '/images/projects-galary/chaplain-st-nw/7.webp',
             },
             {
-                image : '/images/projects-galary/chaplain-st-nw/8.jpg',
+                image : '/images/projects-galary/chaplain-st-nw/8.webp',
             },
             {
-                image : '/images/projects-galary/chaplain-st-nw/9.jpg',
+                image : '/images/projects-galary/chaplain-st-nw/9.webp',
             },
             
         ],
@@ -951,25 +951,25 @@ export default [
         
         images: [
             {
-                image : '/images/projects-galary/calvert-st-kitchen/1.jpg',
+                image : '/images/projects-galary/calvert-st-kitchen/1.webp',
             },
             {
-                image : '/images/projects-galary/calvert-st-kitchen/2.jpg',
+                image : '/images/projects-galary/calvert-st-kitchen/2.webp',
             },
             {
-                image : '/images/projects-galary/calvert-st-kitchen/3.jpg',
+                image : '/images/projects-galary/calvert-st-kitchen/3.webp',
             },
             {
-                image : '/images/projects-galary/calvert-st-kitchen/4.jpg',
+                image : '/images/projects-galary/calvert-st-kitchen/4.webp',
             },
             {
-                image : '/images/projects-galary/calvert-st-kitchen/5.jpg',
+                image : '/images/projects-galary/calvert-st-kitchen/5.webp',
             },
             {
-                image : '/images/projects-galary/calvert-st-kitchen/6.jpg',
+                image : '/images/projects-galary/calvert-st-kitchen/6.webp',
             },
             {
-                image : '/images/projects-galary/calvert-st-kitchen/7.jpg',
+                image : '/images/projects-galary/calvert-st-kitchen/7.webp',
             }
         ],
     },
@@ -1018,48 +1018,48 @@ export default [
         
         images: [
             {
-                image : '/images/projects-galary/luray-ct-deck/1.jpg',
+                image : '/images/projects-galary/luray-ct-deck/1.webp',
             },
             {
-                image : '/images/projects-galary/luray-ct-deck/2.jpg',
+                image : '/images/projects-galary/luray-ct-deck/2.webp',
             },
             {
-                image : '/images/projects-galary/luray-ct-deck/3.jpg',
+                image : '/images/projects-galary/luray-ct-deck/3.webp',
             },
             {
-                image : '/images/projects-galary/luray-ct-deck/4.jpg',
+                image : '/images/projects-galary/luray-ct-deck/4.webp',
             },
             {
-                image : '/images/projects-galary/luray-ct-deck/5.jpg',
+                image : '/images/projects-galary/luray-ct-deck/5.webp',
             },
             {
-                image : '/images/projects-galary/luray-ct-deck/6.jpg',
+                image : '/images/projects-galary/luray-ct-deck/6.webp',
             },
             {
-                image : '/images/projects-galary/luray-ct-deck/7.jpg',
+                image : '/images/projects-galary/luray-ct-deck/7.webp',
             },
             {
-                image : '/images/projects-galary/luray-ct-deck/8.jpg',
+                image : '/images/projects-galary/luray-ct-deck/8.webp',
             },
             {
-                image : '/images/projects-galary/luray-ct-deck/9.jpg',
+                image : '/images/projects-galary/luray-ct-deck/9.webp',
             },
             {
-                image : '/images/projects-galary/luray-ct-deck/11.jpg',
+                image : '/images/projects-galary/luray-ct-deck/11.webp',
             }
         ],
     },
     {
         id: '12',
-        titles: ['ADU Construction & Full Property Upgrade'],
-        category: 'ADU Construction | Northwest Washington, DC',
+        titles: ['Northwest Washington, DC: ADU Construction'],
+        category: 'Northwest Washington, DC: ADU Construction | Northwest Washington, DC',
         slug: 'nw-dc-adu-construction',
         serviceTypes: ['adu'],
             imageAlt: '',
-        client: 'ADU Construction | Northwest Washington, DC',
+        client: 'Northwest Washington, DC: ADU Construction',
         topdesc: 'We transformed a small, outdated one-car garage into a fully functional accessory dwelling unit (ADU) with a focus on modern design, efficient space planning, and high-quality construction. Our professional team handled every step from foundation to final finishes, creating a bright, versatile living space that adds both functionality and long-term value to the property.\n\nWe completed a full ADU construction project in Northwest Washington, DC, converting an underutilized garage into a modern, livable space designed for comfort and flexibility. The project included new concrete flooring, full structural build-out, hardwood flooring, skylights, recessed lighting, and a complete kitchen and bathroom installation. The bathroom was designed with a space-saving pocket door, modern finishes, and a glass shower enclosure, while custom storage solutions were added throughout to maximize usability. The upper level features a bright living area with access to a custom rod iron balcony, bringing in natural light and outdoor functionality. At DMV General Contracting Group, we specialize in ADU construction and full property transformations in Washington, DC, helping homeowners create additional living spaces with thoughtful design and durable materials. Our client wanted a space that could serve as a rental unit, guest suite, or private office. Working closely with the homeowner, our team optimized every inch of the layout while ensuring long-term durability and efficiency. Every stage of the project—from demolition and structural work to final finishes—was carefully managed to deliver a seamless and high-quality result.',
         
-        description: 'We built a fully functional ADU from the ground up, including kitchen, bathroom, living space, and storage areas. The project also included hardwood flooring, skylights, recessed lighting, and a custom rod iron balcony. Our team optimized the layout for maximum usability and integrated durable, high-quality finishes throughout.',
+        description: 'We built an accessory dwelling unit on a residential lot in Northwest DC, from DOB permitting through final inspection.',
         
         lastDescription: 'The final result is a beautifully constructed ADU in Northwest Washington, DC that combines smart design with high-quality craftsmanship. The space is bright, functional, and versatile—perfect for rental income, guest accommodations, or personal use. With a fully upgraded interior and a thoughtfully designed outdoor area, this project significantly enhances both the usability and value of the property. At DMV General Contracting Group, every project reflects our commitment to precision, durability, and attention to detail, and this ADU transformation is a perfect example of turning a small space into a highly valuable living environment.',
         
@@ -1107,22 +1107,20 @@ export default [
         ],
         
         images: [
-            { image: '/images/projects-galary/57-washignton-garage/main.jpg' },
-            { image: '/images/projects-galary/57-washignton-garage/1.jpg' },
-            // { image: '/images/projects-galary/57-washignton-garage/2.jpg' },
-            { image: '/images/projects-galary/57-washignton-garage/3.jpg' },
-            // { image: '/images/projects-galary/57-washignton-garage/04.jpg' },
-            { image: '/images/projects-galary/57-washignton-garage/4.jpg' },
-            { image: '/images/projects-galary/57-washignton-garage/5.jpg' },
-            { image: '/images/projects-galary/57-washignton-garage/6.jpg' },
-            { image: '/images/projects-galary/57-washignton-garage/7.jpg' },
-            { image: '/images/projects-galary/57-washignton-garage/8.jpg' },
-            { image: '/images/projects-galary/57-washignton-garage/9.jpg' },
-            { image: '/images/projects-galary/57-washignton-garage/10.jpg' },
-            { image: '/images/projects-galary/57-washignton-garage/11.jpg' },
-            { image: '/images/projects-galary/57-washignton-garage/12.jpg' },
-            { image: '/images/projects-galary/57-washignton-garage/13.jpg' },
-            // { image: '/images/projects-galary/57-washignton-garage/14.jpg' }
+            { image: '/images/projects-galary/57-washignton-garage/main.webp' },
+            { image: '/images/projects-galary/57-washignton-garage/1.webp' },
+            // { image: '/images/projects-galary/57-washignton-garage/2.webp' },
+            { image: '/images/projects-galary/57-washignton-garage/3.webp' },
+            { image: '/images/projects-galary/57-washignton-garage/4.webp' },
+            { image: '/images/projects-galary/57-washignton-garage/5.webp' },
+            { image: '/images/projects-galary/57-washignton-garage/6.webp' },
+            { image: '/images/projects-galary/57-washignton-garage/7.webp' },
+            { image: '/images/projects-galary/57-washignton-garage/8.webp' },
+            { image: '/images/projects-galary/57-washignton-garage/9.webp' },
+            { image: '/images/projects-galary/57-washignton-garage/10.webp' },
+            { image: '/images/projects-galary/57-washignton-garage/11.webp' },
+            { image: '/images/projects-galary/57-washignton-garage/12.webp' },
+            { image: '/images/projects-galary/57-washignton-garage/13.webp' },
         ],
     },
     {
@@ -1197,21 +1195,21 @@ export default [
         ],
 
         images: [
-            { image: '/images/projects-galary/townhouse-renovation-silver-spring/1.jpg' },
-            { image: '/images/projects-galary/townhouse-renovation-silver-spring/2.jpg' },
-            { image: '/images/projects-galary/townhouse-renovation-silver-spring/3.jpg' },
-            { image: '/images/projects-galary/townhouse-renovation-silver-spring/4.jpg' },
-            { image: '/images/projects-galary/townhouse-renovation-silver-spring/5.jpg' },
-            { image: '/images/projects-galary/townhouse-renovation-silver-spring/6.jpg' },
-            { image: '/images/projects-galary/townhouse-renovation-silver-spring/7.jpg' },
-            { image: '/images/projects-galary/townhouse-renovation-silver-spring/8.jpg' },
-            { image: '/images/projects-galary/townhouse-renovation-silver-spring/9.jpg' },
-            { image: '/images/projects-galary/townhouse-renovation-silver-spring/10.jpg' },
-            { image: '/images/projects-galary/townhouse-renovation-silver-spring/11.jpg' },
-            { image: '/images/projects-galary/townhouse-renovation-silver-spring/12.jpg' },
-            { image: '/images/projects-galary/townhouse-renovation-silver-spring/13.jpg' },
-            { image: '/images/projects-galary/townhouse-renovation-silver-spring/14.jpg' },
-            { image: '/images/projects-galary/townhouse-renovation-silver-spring/15.jpg' },
+            { image: '/images/projects-galary/townhouse-renovation-silver-spring/1.webp' },
+            { image: '/images/projects-galary/townhouse-renovation-silver-spring/2.webp' },
+            { image: '/images/projects-galary/townhouse-renovation-silver-spring/3.webp' },
+            { image: '/images/projects-galary/townhouse-renovation-silver-spring/4.webp' },
+            { image: '/images/projects-galary/townhouse-renovation-silver-spring/5.webp' },
+            { image: '/images/projects-galary/townhouse-renovation-silver-spring/6.webp' },
+            { image: '/images/projects-galary/townhouse-renovation-silver-spring/7.webp' },
+            { image: '/images/projects-galary/townhouse-renovation-silver-spring/8.webp' },
+            { image: '/images/projects-galary/townhouse-renovation-silver-spring/9.webp' },
+            { image: '/images/projects-galary/townhouse-renovation-silver-spring/10.webp' },
+            { image: '/images/projects-galary/townhouse-renovation-silver-spring/11.webp' },
+            { image: '/images/projects-galary/townhouse-renovation-silver-spring/12.webp' },
+            { image: '/images/projects-galary/townhouse-renovation-silver-spring/13.webp' },
+            { image: '/images/projects-galary/townhouse-renovation-silver-spring/14.webp' },
+            { image: '/images/projects-galary/townhouse-renovation-silver-spring/15.webp' },
         ],
     },
     {
@@ -1259,20 +1257,20 @@ export default [
         ],
 
         images: [
-            { image: '/images/projects-galary/primary-bathroom-entry-powder-room/1.jpg' },
-            { image: '/images/projects-galary/primary-bathroom-entry-powder-room/2.jpg' },
-            { image: '/images/projects-galary/primary-bathroom-entry-powder-room/3.jpg' },
-            { image: '/images/projects-galary/primary-bathroom-entry-powder-room/4.jpg' },
-            { image: '/images/projects-galary/primary-bathroom-entry-powder-room/5.jpg' },
-            { image: '/images/projects-galary/primary-bathroom-entry-powder-room/6.jpg' },
-            { image: '/images/projects-galary/primary-bathroom-entry-powder-room/7.jpg' },
-            { image: '/images/projects-galary/primary-bathroom-entry-powder-room/8.jpg' },
-            { image: '/images/projects-galary/primary-bathroom-entry-powder-room/9.jpg' },
-            { image: '/images/projects-galary/primary-bathroom-entry-powder-room/10.jpg' },
-            { image: '/images/projects-galary/primary-bathroom-entry-powder-room/11.jpg' },
-            { image: '/images/projects-galary/primary-bathroom-entry-powder-room/12.jpg' },
-            { image: '/images/projects-galary/primary-bathroom-entry-powder-room/13.jpg' },
-            { image: '/images/projects-galary/primary-bathroom-entry-powder-room/14.jpg' }
+            { image: '/images/projects-galary/primary-bathroom-entry-powder-room/1.webp' },
+            { image: '/images/projects-galary/primary-bathroom-entry-powder-room/2.webp' },
+            { image: '/images/projects-galary/primary-bathroom-entry-powder-room/3.webp' },
+            { image: '/images/projects-galary/primary-bathroom-entry-powder-room/4.webp' },
+            { image: '/images/projects-galary/primary-bathroom-entry-powder-room/5.webp' },
+            { image: '/images/projects-galary/primary-bathroom-entry-powder-room/6.webp' },
+            { image: '/images/projects-galary/primary-bathroom-entry-powder-room/7.webp' },
+            { image: '/images/projects-galary/primary-bathroom-entry-powder-room/8.webp' },
+            { image: '/images/projects-galary/primary-bathroom-entry-powder-room/9.webp' },
+            { image: '/images/projects-galary/primary-bathroom-entry-powder-room/10.webp' },
+            { image: '/images/projects-galary/primary-bathroom-entry-powder-room/11.webp' },
+            { image: '/images/projects-galary/primary-bathroom-entry-powder-room/12.webp' },
+            { image: '/images/projects-galary/primary-bathroom-entry-powder-room/13.webp' },
+            { image: '/images/projects-galary/primary-bathroom-entry-powder-room/14.webp' }
             
         ],
     },

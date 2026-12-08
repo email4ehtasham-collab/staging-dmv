@@ -69,7 +69,7 @@ const GarrettParkMD = () => {
                     <div className="banner">
                         <div className="icon">🛡️</div>
                         <div>
-                            <h3>Fence Installation Built for Garrett Park's Larger Lots & Estate Properties</h3>
+                            <h2 className="h3">Fence Installation Built for Garrett Park's Larger Lots & Estate Properties</h2>
                             <p>Garrett Park is known for larger residential properties, mature landscaping, wooded lots, pools and custom homes where fence installation often involves significantly more planning than a simple backyard perimeter. DMV General Contracting Group installs fencing for privacy, security, pets, pool safety and property definition — with solutions selected around the home's architecture, lot conditions, terrain and neighborhood requirements.</p>
                         </div>
                     </div>
@@ -269,7 +269,7 @@ const GarrettParkMD = () => {
                             <li><Link href="/service/kitchen-remodeling/garrett-park-md">Kitchen Remodeling in Garrett Park, MD</Link></li>
                             <li><Link href="/service/bathroom-remodeling/garrett-park-md">Bathroom Remodeling in Garrett Park, MD</Link></li>
                             <li><Link href="/service/basement-remodeling/garrett-park-md">Basement Remodeling in Garrett Park, MD</Link></li>
-                            <li><Link href="/service/design-build/garrett-park-md">Design-Build Contractor in Garrett Park, MD</Link></li>
+                            <li>Design-Build Contractor in Garrett Park, MD</li>
                             <li><Link href="/service/decks/garrett-park-md">Decks & Porches in Garrett Park, MD</Link></li>
                             <li><Link href="/service/concrete/garrett-park-md">Concrete Services in Garrett Park, MD</Link></li>
                             <li><Link href="/service/siding-installation/garrett-park-md">Siding Installation in Garrett Park, MD</Link></li>

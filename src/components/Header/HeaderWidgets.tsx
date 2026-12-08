@@ -31,7 +31,9 @@ export default function HeaderWidgets() {
       <GoogleCalendarButton />
 
       <div className={styles.chatHolder}>
-        <SupportChatPopup isActive={isChatModuleActive} onClose={() => setIsChatModuleActive(false)} />
+        {isChatModuleActive && (
+          <SupportChatPopup isActive onClose={() => setIsChatModuleActive(false)} />
+        )}
 
         <button
           type="button"

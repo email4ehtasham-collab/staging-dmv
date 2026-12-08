@@ -3,11 +3,11 @@
 
     h1.section-title{margin: 30px 0; display: block;}
     
-    h2{font-size: 24px; font-weight: 700; margin: 20px 0 10px;}
-    h3{font-size: 22px; font-weight: 700; margin: 20px 0 10px;}
-    h4{font-size: 20px; font-weight: 700; margin: 20px 0 10px;}
+    h2, .h2{font-size: 24px; font-weight: 700; margin: 20px 0 10px;}
+    h3, .h3{font-size: 22px; font-weight: 700; margin: 20px 0 10px;}
+    h4, .h4{font-size: 20px; font-weight: 700; margin: 20px 0 10px;}
 
-    .accordion-item h2{font-size: 16px; margin: 0}
+    .accordion-item h2, .accordion-item .h2{font-size: 16px; margin: 0}
     
     .image-holder.main-image{max-width: 100%}
     .image-holder{max-width: 800px}

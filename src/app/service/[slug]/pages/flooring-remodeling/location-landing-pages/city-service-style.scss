@@ -27,8 +27,8 @@
     .intro-box { font-size: 17px; line-height: 1.85; color: #333; background: var(--card-bg); border-radius: 10px; border: 1px solid var(--card-border); padding: 22px 26px; margin-bottom: 36px; }
 
     /* SECTIONS */
-    h2 { font-size: 26px; font-weight: 700; color: #111; margin: 44px 0 14px; padding-bottom: 10px; border-bottom: 2px solid var(--card-border); }
-    h3 { font-size: 19px; font-weight: 700; color: #222; margin: 24px 0 10px; }
+    h2, .h2 { font-size: 26px; font-weight: 700; color: #111; margin: 44px 0 14px; padding-bottom: 10px; border-bottom: 2px solid var(--card-border); }
+    h3, .h3 { font-size: 19px; font-weight: 700; color: #222; margin: 24px 0 10px; }
     p { margin-bottom: 16px; color: #333; }
 
     /* TRUST BAR */
@@ -47,7 +47,7 @@
     .floor-type-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 20px 0 28px; }
     .floor-card { padding: 22px 20px; background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 10px; border-top: 4px solid var(--primary-color); }
     .floor-label { display: inline-block; font-size: 11px; font-family: sans-serif; font-weight: 700; padding: 3px 10px; border-radius: 20px; background: var(--primary-color); color: #fff; margin-bottom: 10px; }
-    .floor-card h3 { font-size: 16px; margin: 0 0 8px; color: #111; }
+    .floor-card h3, .floor-card .h3 { font-size: 16px; margin: 0 0 8px; color: #111; }
     .floor-card p { font-size: 13px; color: #555; margin: 0 0 12px; line-height: 1.6; }
     .floor-meta { font-size: 12px; font-family: sans-serif; color: #888; margin-top: 6px; }
     .floor-meta strong { color: var(--primary-color); }
@@ -55,7 +55,7 @@
     /* AUTHOR BOX */
     .author-box { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 10px; padding: 20px 22px; margin: 32px 0; display: flex; gap: 18px; align-items: flex-start; }
     .author-avatar { width: 60px; height: 60px; background: var(--primary-color); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; }
-    .author-info h4 { font-size: 15px; font-family: sans-serif; font-weight: 700; color: #111; margin: 0 0 4px; }
+    .author-info h4, .author-info .h4 { font-size: 15px; font-family: sans-serif; font-weight: 700; color: #111; margin: 0 0 4px; }
     .author-info p { font-size: 13px; color: #555; margin: 0; line-height: 1.6; font-family: sans-serif; }
     .author-creds { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
     .cred { font-size: 11px; font-family: sans-serif; font-weight: 600; padding: 2px 8px; border-radius: 20px; background: var(--tag-border); color: var(--primary-color); }
@@ -75,7 +75,7 @@
     .step { display: flex; gap: 16px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid var(--tag-bg); }
     .step:last-child { border-bottom: none; }
     .step-num { width: 38px; height: 38px; background: var(--primary-color); color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 16px; font-family: sans-serif; flex-shrink: 0; }
-    .step-content h3 { margin: 0 0 4px; font-size: 16px; }
+    .step-content h3, .step-content .h3 { margin: 0 0 4px; font-size: 16px; }
     .step-content p { margin: 0; font-size: 14px; color: #666; }
 
     /* REVIEWS */
@@ -107,24 +107,24 @@
     /* NEIGHBORHOOD GRID */
     .neighborhood-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 16px 0 24px; }
     .neighborhood-card { padding: 18px 16px; background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 10px; }
-    .neighborhood-card h3 { font-size: 15px; font-family: sans-serif; margin: 0 0 4px; color: var(--primary-color); font-weight: 700; }
+    .neighborhood-card h3, .neighborhood-card .h3 { font-size: 15px; font-family: sans-serif; margin: 0 0 4px; color: var(--primary-color); font-weight: 700; }
     .neighborhood-card .hood-tag { font-size: 11px; font-family: sans-serif; color: #888; margin-bottom: 6px; display: block; }
     .neighborhood-card p { font-size: 13px; color: #555; margin: 0; line-height: 1.6; }
 
     /* ACCORDION */
-    h2.accordion-header { margin: 0; border: 0; padding-bottom: 0; }
-    h3.accordion-header { margin: 0; border: 0; padding-bottom: 0; }
+    h2.accordion-header, .h2.accordion-header { margin: 0; border: 0; padding-bottom: 0; }
+    h3.accordion-header, .h3.accordion-header { margin: 0; border: 0; padding-bottom: 0; }
 
     /* CTA BANNER */
     .cta-banner { background: var(--primary-color); color: #fff; padding: 28px 32px; border-radius: 10px; margin: 36px 0; text-align: center; }
-    .cta-banner h2 { color: #fff; border: none; font-size: 22px; margin: 0 0 8px; padding: 0; }
+    .cta-banner h2, .cta-banner .h2 { color: #fff; border: none; font-size: 22px; margin: 0 0 8px; padding: 0; }
     .cta-banner p { color: rgba(255,255,255,0.88); margin: 0 0 18px; font-size: 15px; }
     .cta-btn { display: inline-block; background: #fff; color: var(--primary-color); padding: 13px 30px; border-radius: 6px; font-weight: 700; font-family: sans-serif; font-size: 15px; text-decoration: none; margin: 4px; }
     .cta-btn.outline { background: transparent; color: #fff; border: 2px solid #fff; }
 
     /* NEARBY */
     .nearby-box { background: #f9f9f9; border: 1px solid #e8e8e8; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
-    .nearby-box h3 { margin: 0 0 8px; font-size: 16px; }
+    .nearby-box h3, .nearby-box .h3 { margin: 0 0 8px; font-size: 16px; }
     .nearby-box p { margin: 0; font-size: 14px; color: #555; }
 
     /* INTERNAL LINKS */

@@ -60,7 +60,7 @@ const WashingtonDC = () => {
                 <div className="banner">
                     <div className="icon">🏛️</div>
                     <div>
-                        <h3>Washington DC's Rowhouses, Capitol Hill Townhomes, and Georgetown Colonials Were Built When Hardwood Was the Floor Standard — and DC Condos and Co-ops Have Building Requirements That a Contractor Needs to Know Before Scheduling Installation Day</h3>
+                        <h2 className="h3">Washington DC's Rowhouses, Capitol Hill Townhomes, and Georgetown Colonials Were Built When Hardwood Was the Floor Standard — and DC Condos and Co-ops Have Building Requirements That a Contractor Needs to Know Before Scheduling Installation Day</h2>
                         <p>Washington DC's residential housing stock spans two very different carpet project contexts. The first is DC's historic rowhouse stock — Capitol Hill Victorians, Georgetown Federals and colonials, Cleveland Park tudors, Petworth foursquares, and Bloomingdale and Columbia Heights rowhomes — many built in the late 1800s through 1940s when hardwood was the standard floor material. Old carpet in these homes may be covering original pine, oak, or heart pine in refinishable condition that has never been assessed. DMV General Contracting Group checks what is under old carpet at every DC rowhouse estimate before recommending recarpeting as the default path. The second context is DC's condo and co-op building stock — where carpet installation itself typically requires no board approval, but where the contractor working in the building may need to meet the building's insurance requirements, register with the front desk, and reserve the freight elevator for material delivery. DMV General Contracting Group is DLCP licensed for DC work (#410526000209), carries the insurance levels required by DC condo buildings, and navigates building contractor registration in-house before scheduling any installation day. No DC DOB permit required for carpet in either context.</p>
                     </div>
                 </div>
@@ -329,7 +329,7 @@ const WashingtonDC = () => {
                         <li><Link href="/service/siding-installation/washington-dc">Siding Installation in Washington DC</Link></li>
                         <li><Link href="/service/adu/washington-dc">ADU Construction in Washington DC</Link></li>
                         <li><Link href="/service/decks/washington-dc">Deck Building in Washington DC</Link></li>
-                        <li><Link href="/service/design-build/washington-dc">Design-Build Contractor in Washington DC</Link></li>
+                        <li>Design-Build Contractor in Washington DC</li>
                     </ul>
                 </div>
 

@@ -64,7 +64,7 @@ const ChevyChaseMD = () => {
                     <div className="banner">
                         <div className="icon">🏡</div>
                         <div>
-                            <h3>Drywall Services Designed for Chevy Chase Homes & Remodeling Projects</h3>
+                            <h2 className="h3">Drywall Services Designed for Chevy Chase Homes & Remodeling Projects</h2>
                             <p>Chevy Chase has a mix of established homes, additions, remodels and renovation projects. DMV General Contracting Group provides drywall work that can stand alone or be coordinated with larger remodeling projects, including kitchens, bathrooms, basements, additions and whole-home renovations.</p>
                         </div>
                     </div>
@@ -283,7 +283,7 @@ const ChevyChaseMD = () => {
                             <li><Link href="/service/basement-remodeling/chevy-chase-md">Basement Remodeling in Chevy Chase, MD</Link></li>
                             <li><Link href="/service/home-additions/chevy-chase-md">Home Additions in Chevy Chase, MD</Link></li>
                             <li><Link href="/service/design-build/chevy-chase-md">Design-Build Contractor in Chevy Chase, MD</Link></li>
-                            <li><Link href="/service/plumbing-services/chevy-chase-md">Plumbing & Electrical Services in Chevy Chase, MD</Link></li>
+                            <li>Plumbing & Electrical Services in Chevy Chase, MD</li>
                         </ul>
                     </div>
 

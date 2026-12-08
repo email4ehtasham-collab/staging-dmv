@@ -18,10 +18,10 @@ const ChevyChaseMD = () => {
     const faqData = [
         {
             question: "How many permit jurisdictions does Chevy Chase have, and which one governs my property?",
-            answer: "Chevy Chase has six permit jurisdictions: the Village of Chevy Chase, Chevy Chase Section 3, Chevy Chase Section 5, the Village of Somerset, the Village of Friendship Heights, and unincorporated Montgomery County (MoCo DPS). Every incorporated village has its own permit office independent of MoCo DPS. The correct jurisdiction for your property cannot be reliably determined from the street address or ZIP code alone — neighboring houses on the same street can be in different jurisdictions. DMV-GC Group determines the correct permit authority for every Chevy Chase project by parcel address lookup at the free consultation, before any permit-required scope begins."
+            answer: "Chevy Chase has six permit jurisdictions: the Village of Chevy Chase, Chevy Chase Section 3, Chevy Chase Section 5, the Village of Somerset, the Village of Friendship Heights, and unincorporated Montgomery County (MoCo DPS). Every incorporated village has its own permit office independent of MoCo DPS. The correct jurisdiction for your property cannot be reliably determined from the street address or ZIP code alone — neighboring houses on the same street can be in different jurisdictions. DMV General Contracting Group determines the correct permit authority for every Chevy Chase project by parcel address lookup at the free consultation, before any permit-required scope begins."
         },
         {
-            question: "Does DMV-GC Group preserve original hardwood floors in Chevy Chase renovations?",
+            question: "Does DMV General Contracting Group preserve original hardwood floors in Chevy Chase renovations?",
             answer: "Preservation is always our default. Chevy Chase's original old-growth heart pine, Douglas fir, and wide-plank white oak floors — species that are no longer available in the densities present in pre-1950 homes — are assessed for remaining sanding cycles, board stability, and finish condition at the consultation. In most cases, refinishing to natural or period-appropriate finish restores the original floors to better-than-new condition. Replacement is recommended only when damage, moisture, or structural modification makes refinishing impossible. When replacement is required in a specific area, we source period-compatible species and profiles to maintain visual continuity with the preserved original sections throughout the home."
         },
         {
@@ -29,7 +29,7 @@ const ChevyChaseMD = () => {
             answer: "Chevy Chase design-build costs reflect the estate-level quality and historic construction complexity these homes present. Kitchen remodels run $55,000–$175,000+. Primary bathroom expansions run $45,000–$130,000+. Open-concept conversions run $25,000–$70,000+. Rear or second-story additions range from $200,000–$700,000+. ADU or carriage house construction runs $100,000–$350,000+. Whole-home renovations range from $250,000–$900,000+. All costs include architectural design, structural engineering, historic detail preservation planning, and permit filing with the correct village jurisdiction. No separate architect billing rate."
         },
         {
-            question: "Is DMV-GC Group licensed for design-build in Chevy Chase, MD?",
+            question: "Is DMV General Contracting Group licensed for design-build in Chevy Chase, MD?",
             answer: "Yes. DMV General Contracting Group holds Maryland MHIC license #156178 — required for all home improvement and construction work in Chevy Chase across all six permit jurisdictions. Fully bonded, comprehensive general liability and workers' compensation coverage, and a 1-year workmanship warranty on every Chevy Chase design-build project."
         }
     ];
@@ -60,7 +60,7 @@ const ChevyChaseMD = () => {
                 <div className="banner">
                     <div className="icon">🏛️</div>
                     <div>
-                        <h3>Chevy Chase Has Six Separate Permit Jurisdictions — More Than Any Other Community in Montgomery County — and Every One of Them Is Different from MoCo DPS in Wheaton</h3>
+                        <h2 className="h3">Chevy Chase Has Six Separate Permit Jurisdictions — More Than Any Other Community in Montgomery County — and Every One of Them Is Different from MoCo DPS in Wheaton</h2>
                         <p>The community known as "Chevy Chase, Maryland" is not a single municipality. It is a collection of five incorporated villages — the Village of Chevy Chase, Chevy Chase Section 3, Chevy Chase Section 5, the Village of Somerset, and the Village of Friendship Heights — each with its own municipal government and its own building permit office, plus a surrounding area of unincorporated Montgomery County served by MoCo DPS in Wheaton. Six permit authorities govern a community that most people address with a single ZIP code and a single name. A contractor who assumes that Chevy Chase means "file with MoCo DPS" is wrong for every incorporated village — and a contractor who knows one village's permit process but not another's will get the boundary-area addresses wrong. Beyond the permit complexity: Chevy Chase's 1920s–1950s colonials, tudors, and cape cods are among the most architecturally significant residential homes in Maryland — estates with original old-growth hardwood floors, hand-crafted millwork, and historic details that require architects who understand what to preserve and what to upgrade. DMV General Contracting Group knows all six Chevy Chase permit jurisdictions, confirms the correct one for every project, and designs additions and renovations worthy of the homes — and the community — they are built for.</p>
                     </div>
                 </div>
@@ -151,7 +151,7 @@ const ChevyChaseMD = () => {
                 <div className="author-box">
                     <div className="author-avatar">🏗️</div>
                     <div className="author-info">
-                        <h4>About DMV-GC Group — Chevy Chase's Design-Build Contractor</h4>
+                        <h3 className="h4">About DMV-GC Group — Chevy Chase's Design-Build Contractor</h3>
                         <p>DMV General Contracting Group holds Maryland MHIC license #156178 and operates from North Bethesda — immediately adjacent to Chevy Chase on the I-495 corridor. We have completed kitchen remodels, primary bathroom expansions, rear and second-story additions, ADU constructions, and whole-home renovations throughout Chevy Chase's five incorporated villages and unincorporated county areas. We confirm permit jurisdiction by parcel at the consultation — not by assumption — and file with the correct authority every time. Our architects understand Chevy Chase's architectural vocabulary, and our construction crews treat original old-growth hardwood, historic millwork, and plaster walls with the care these details deserve.</p>
                         <div className="author-creds">
                             <span className="cred">MHIC #156178</span>
@@ -354,7 +354,7 @@ const ChevyChaseMD = () => {
                         <li><Link href="/service/bathroom-remodeling/chevy-chase-md">Bathroom Remodeling in Chevy Chase, MD</Link></li>
                         <li><Link href="/service/basement-remodeling/chevy-chase-md">Basement Remodeling in Chevy Chase, MD</Link></li>
                         <li><Link href="/service/adu/chevy-chase-md">ADU Construction in Chevy Chase, MD</Link></li>
-                        <li><Link href="/service/decks/chevy-chase-md">Deck Building in Chevy Chase, MD</Link></li>
+                        <li>Deck Building in Chevy Chase, MD</li>
                         <li><Link href="/service/flooring-remodeling/chevy-chase-md">Flooring Installation in Chevy Chase, MD</Link></li>
                         <li><Link href="/service/home-additions">Home Additions in Chevy Chase, MD</Link></li>
                     </ul>

@@ -1,6 +1,8 @@
 "use client";
+import ResponsiveImage from "@/components/Common/ResponsiveImage";
 
 import NavitemActive from "@/components/Common/NavitemActive";
+import ClientReviews from "@/components/Home/ClientReviews/ClientReviews";
 import Link from "next/link";
 import { useEffect } from "react";
 import { Accordion } from "react-bootstrap";
@@ -208,7 +210,7 @@ export default function SidingInstallation({ data }) {
                     </div>
 
                     <div className="image-holder main-image">
-                        <img src={`.${data.image}`} alt={data.title}/>
+                        <ResponsiveImage src={`.${data.image}`} alt={data.title}/>
                     </div>
 
                     <div className="intro">
@@ -291,6 +293,7 @@ export default function SidingInstallation({ data }) {
                     <div className="table-responsive">
                         <div className="table-holder">
                             <table className="cost-table comp-table">
+                                <tbody>
                                 <tr>
                                 <th>Material</th>
                                 <th>Durability</th>
@@ -339,6 +342,7 @@ export default function SidingInstallation({ data }) {
                                 <td>$18K – $40K</td>
                                 <td>Mediterranean / stucco-style homes</td>
                                 </tr>
+                                </tbody>
                             </table>
                         </div>
                     </div>
@@ -417,6 +421,7 @@ export default function SidingInstallation({ data }) {
                     <div className="table-responsive">
                         <div className="table-holder">
                             <table className="cost-table">
+                                <tbody>
                                 <tr>
                                 <th>Siding Material</th>
                                 <th>Typical Cost (Full Home)</th>
@@ -457,6 +462,7 @@ export default function SidingInstallation({ data }) {
                                 <td>$2,000 – $6,000</td>
                                 <td>Varies by linear footage</td>
                                 </tr>
+                                </tbody>
                             </table>
                         </div>
                     </div>
@@ -470,6 +476,8 @@ export default function SidingInstallation({ data }) {
                         <p>Our team will visit your home, assess your existing siding, measure your exterior, and provide a detailed material-by-material estimate — at no cost and with no obligation.</p>
                         <Link href="/contact-us" className="cta-btn">Schedule Free Siding Consultation →</Link>
                     </div>
+
+                    <ClientReviews id="home-reviews" />
 
                     <h2>Why Bethesda Homeowners Choose DMV General Contracting Group for Siding</h2>
                     <p>

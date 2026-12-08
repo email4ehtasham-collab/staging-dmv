@@ -64,7 +64,7 @@ const LaurelMD = () => {
                     <div className="banner">
                         <div className="icon">🏡</div>
                         <div>
-                            <h3>Drywall Services Designed for Laurel Homes & Remodeling Projects</h3>
+                            <h2 className="h3">Drywall Services Designed for Laurel Homes & Remodeling Projects</h2>
                             <p>Laurel has a mix of established homes, additions, remodels and renovation projects. DMV General Contracting Group provides drywall work that can stand alone or be coordinated with larger remodeling projects, including kitchens, bathrooms, basements, additions and whole-home renovations.</p>
                         </div>
                     </div>
@@ -278,7 +278,7 @@ const LaurelMD = () => {
                     <div className="internal-links">
                         <h2>Explore Our Other Services in Laurel</h2>
                         <ul>
-                            <li><Link href="/service/kitchen-remodeling/laurel-md">Kitchen Remodeling in Laurel, MD</Link></li>
+                            <li>Kitchen Remodeling in Laurel, MD</li>
                             <li><Link href="/service/bathroom-remodeling/laurel-md">Bathroom Remodeling in Laurel, MD</Link></li>
                             <li><Link href="/service/basement-remodeling/laurel-md">Basement Remodeling in Laurel, MD</Link></li>
                             <li><Link href="/service/home-additions/laurel-md">Home Additions in Laurel, MD</Link></li>

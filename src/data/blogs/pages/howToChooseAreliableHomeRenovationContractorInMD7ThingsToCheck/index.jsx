@@ -1,4 +1,5 @@
 "use client";
+import ResponsiveImage from "@/components/Common/ResponsiveImage";
 import Link from "next/link";
 import { Accordion } from "react-bootstrap";
 
@@ -18,7 +19,7 @@ function HowToChooseAReliableHomeRenovationContractorInMD7ThingsToCheck() {
                 How to Choose a Reliable Home Renovation Contractor in Maryland - 7 Things to Check
             </h1>
             <div className="mb-3 image-holder main-image">
-                <img src="/images/blogs/how-to-choose-a-reliable-home-renovation-contractor-in-md-7-things-to-check/main-image.jpg" alt="Reliable Home Renovation Contractor in Maryland" />
+                <ResponsiveImage src="/images/blogs/how-to-choose-a-reliable-home-renovation-contractor-in-md-7-things-to-check/main-image.webp" alt="Reliable Home Renovation Contractor in Maryland" />
             </div>
 
             <table className="c22 mb-4">
@@ -55,7 +56,7 @@ function HowToChooseAReliableHomeRenovationContractorInMD7ThingsToCheck() {
 
             <h3 className="h4">Check 1: Verify Their MHIC License (This Is Non-Negotiable)</h3>
             <div className="mb-3 image-holder">
-                <img src="/images/blogs/how-to-choose-a-reliable-home-renovation-contractor-in-md-7-things-to-check/image9.png" alt="Verify MHIC License" />
+                <ResponsiveImage src="/images/blogs/how-to-choose-a-reliable-home-renovation-contractor-in-md-7-things-to-check/image9.webp" alt="Verify MHIC License" />
             </div>
             <p>Maryland law requires every contractor doing <strong>home renovation or improvement work in Maryland </strong>to carry an active <Link href="https://labor.maryland.gov/license/mhic/" target="_blank" className="fw-bold text-decoration-underline">Maryland Home Improvement Commission (MHIC) license</Link>. This is not optional. Under the <Link href="https://labor.maryland.gov/license/mhic/mhiclic.shtml" target="_blank" className="fw-bold text-decoration-underline">Maryland Business Regulation Article, Title 8,</Link> work involving the alteration, remodeling, repair, or replacement of a residential property requires a license regardless of the dollar amount.</p>
 
@@ -81,7 +82,7 @@ function HowToChooseAReliableHomeRenovationContractorInMD7ThingsToCheck() {
 
             <h3 className="h4">Check 2: &nbsp;Confirm General Liability and Workers’ Compensation Insurance</h3>
             <div className="mb-3 image-holder">
-                <img src="/images/blogs/how-to-choose-a-reliable-home-renovation-contractor-in-md-7-things-to-check/image10.png" alt="Confirm Insurance" />
+                <ResponsiveImage src="/images/blogs/how-to-choose-a-reliable-home-renovation-contractor-in-md-7-things-to-check/image10.webp" alt="Confirm Insurance" />
             </div>
             <p>The license alone does not cover everything. You need to verify insurance separately, and you need to do it yourself instead of relying on the contractor’s word.</p>
 
@@ -105,7 +106,7 @@ function HowToChooseAReliableHomeRenovationContractorInMD7ThingsToCheck() {
 
             <h3 className="h4">Check 3: Check References From Recent Local Projects</h3>
             <div className="mb-3 image-holder">
-                <img src="/images/blogs/how-to-choose-a-reliable-home-renovation-contractor-in-md-7-things-to-check/image2.png" alt="Check References" />
+                <ResponsiveImage src="/images/blogs/how-to-choose-a-reliable-home-renovation-contractor-in-md-7-things-to-check/image2.webp" alt="Check References" />
             </div>
             <p>References are where a lot of homeowners go wrong. They ask for the list, receive it, and then never actually call. Do not do that. Those calls take fifteen minutes, and they provide information that no portfolio photo could ever convey.</p>
 
@@ -127,7 +128,7 @@ function HowToChooseAReliableHomeRenovationContractorInMD7ThingsToCheck() {
 
             <h3 className="h4">Check 4: Get at Least 3 Detailed Written Quotes</h3>
             <div className="mb-3 image-holder">
-                <img src="/images/blogs/how-to-choose-a-reliable-home-renovation-contractor-in-md-7-things-to-check/image6.png" alt="Get Written Quotes" />
+                <ResponsiveImage src="/images/blogs/how-to-choose-a-reliable-home-renovation-contractor-in-md-7-things-to-check/image6.webp" alt="Get Written Quotes" />
             </div>
             <p>Most homeowners get quotes to compare prices. That is the wrong goal. The goal is to compare the scope, materials, timeline, and how each contractor is thinking about your project. The price is determined by all of those factors. Give every contractor the same detailed description so you are actually comparing equivalent proposals.</p>
 
@@ -156,7 +157,7 @@ function HowToChooseAReliableHomeRenovationContractorInMD7ThingsToCheck() {
 
             <h3 className="h4">Check 5: Review Their Portfolio of Completed Work in Your Area</h3>
             <div className="mb-3 image-holder">
-                <img src="/images/blogs/how-to-choose-a-reliable-home-renovation-contractor-in-md-7-things-to-check/image7.png" alt="Review Portfolio" />
+                <ResponsiveImage src="/images/blogs/how-to-choose-a-reliable-home-renovation-contractor-in-md-7-things-to-check/image7.webp" alt="Review Portfolio" />
             </div>
             <p>Photos are helpful. Walking through an actual finished project is better. Ask to see work that is similar to yours, completed recently, by the same crew. A contractor who does a lot of <Link href="/service/kitchen-remodeling" className="fw-bold text-decoration-underline">kitchen remodels</Link> and <Link href="/service/bathroom-remodeling" className="fw-bold text-decoration-underline">bathroom renovations</Link> in Maryland will be a better fit for that scope than someone whose portfolio is mostly light handyman work.</p>
 
@@ -172,7 +173,7 @@ function HowToChooseAReliableHomeRenovationContractorInMD7ThingsToCheck() {
 
             <h3 className="h4">Check 6: Confirm Their Knowledge of Maryland Permits and Building Codes</h3>
             <div className="mb-3 image-holder">
-                <img src="/images/blogs/how-to-choose-a-reliable-home-renovation-contractor-in-md-7-things-to-check/image1.png" alt="Confirm Permit Knowledge" />
+                <ResponsiveImage src="/images/blogs/how-to-choose-a-reliable-home-renovation-contractor-in-md-7-things-to-check/image1.webp" alt="Confirm Permit Knowledge" />
             </div>
             <p>This check often gets skipped and causes the most damage when it does. In Maryland, nearly every renovation that touches structural work, plumbing, electrical systems, or <Link href="/service/hvac" className="fw-bold text-decoration-underline">HVAC </Link> requires a permit. The specifics vary quite a bit by county.</p>
 
@@ -231,7 +232,7 @@ function HowToChooseAReliableHomeRenovationContractorInMD7ThingsToCheck() {
 
             <h3 className="h4">Check 7: Demand a Detailed Written Contract Before Any Money Changes Hands</h3>
             <div className="mb-3 image-holder">
-                <img src="/images/blogs/how-to-choose-a-reliable-home-renovation-contractor-in-md-7-things-to-check/image4.png" alt="Detailed Written Contract" />
+                <ResponsiveImage src="/images/blogs/how-to-choose-a-reliable-home-renovation-contractor-in-md-7-things-to-check/image4.webp" alt="Detailed Written Contract" />
             </div>
             <p><Link href="https://www.peoples-law.org/home-improvement-contract-tips" target="_blank" className="fw-bold text-decoration-underline">Maryland’s Home Improvement Law</Link> says all <Link href="https://www.peoples-law.org/home-improvement-contract-tips" target="_blank" className="fw-bold text-decoration-underline">renovation contracts must be in writing.</Link> That is the legal floor. A compliant contract and a useful contract are not the same thing. The contract you sign should cover the project in full, not just satisfy the minimum paperwork requirement.</p>
 

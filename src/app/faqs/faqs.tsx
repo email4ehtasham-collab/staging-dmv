@@ -11,12 +11,12 @@ function Faqs() {
 	return (
 		<section className='section'>
 			<div className='container'>
-				<h3 className='section-title mb-5'>
+				<h2 className='section-title mb-5 h3'>
 					<div className={'stars-icon'}>
 						<StarsIcon />
 					</div>
 					FAQs
-				</h3>
+				</h2>
 				<Accordion defaultActiveKey={'0'}>
 					{faq_data.map((item, index) => (
 						<Accordion.Item key={index} eventKey={index.toString()}>

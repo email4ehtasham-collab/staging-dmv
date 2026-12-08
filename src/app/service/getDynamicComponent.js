@@ -23,6 +23,9 @@ const components = {
   "design-build": dynamic(() =>
     import("./[slug]/pages/design-build")
   ),
+  "whole-home-renovation": dynamic(() =>
+    import("./[slug]/pages/whole-home-renovation")
+  ),
   "siding-installation": dynamic(() =>
     import("./[slug]/pages/siding-installation")
   ),

@@ -1,4 +1,5 @@
 "use client";
+import ResponsiveImage from "@/components/Common/ResponsiveImage";
 
 import { useState, useEffect } from "react";
 import { useRouter } from "next/navigation";
@@ -57,7 +58,7 @@ export default function DashboardLogin() {
         <div className="dashboard-login-main">
             <div className="login-brand-panel">
                 <div className="brand-mark">
-                    <img src={'/images/logo.png'} alt={'Dmv-GC logo'} width={"100%"} />
+                    <ResponsiveImage src={'/images/logo.webp'} alt={'Dmv-GC logo'} width={"100%"} />
                 </div>
                 <div>
                     <span className="eyebrow">Admin workspace</span>
@@ -82,7 +83,7 @@ export default function DashboardLogin() {
             <div className="content-holder-main">
                 <div className="form-heading">
                     <span className="eyebrow">Welcome back</span>
-                    <h4>Sign in to dashboard</h4>
+                    <h2 className="h4">Sign in to dashboard</h2>
                     <p>Use your admin credentials to continue.</p>
                 </div>
 

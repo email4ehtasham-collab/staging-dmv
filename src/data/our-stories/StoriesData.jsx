@@ -9,14 +9,14 @@ export default [
             {
                 slug: 'exterior-renovation-part-1',
                 title: 'Phase 1: Retaining Wall Construction',
-                thumbnail: '/images/video-thumbnails/stories/video-2.jpg',
+                thumbnail: '/images/video-thumbnails/stories/video-2.webp',
                 videoUrl: 'https://www.youtube.com/embed/stMTS5k--ZA',
                 imgPosition: 'bottom'
             },
             {
                 slug: 'garage-rebuild-part-2',
                 title: 'Phase 2: Full Garage Rebuild',
-                thumbnail: '/images/video-thumbnails/stories/video-2_2.jpg',
+                thumbnail: '/images/video-thumbnails/stories/video-2_2.webp',
                 videoUrl: 'https://www.youtube.com/embed/I94vuY99H5c',
                 imgPosition: 'initial'
             }
@@ -32,14 +32,14 @@ export default [
             {
                 slug: 'condo-merging-part-1',
                 title: 'Part 1: Structural Walls & Plumbing',
-                thumbnail: '/images/video-thumbnails/stories/video-1.jpg',
+                thumbnail: '/images/video-thumbnails/stories/video-1.webp',
                 videoUrl: 'https://www.youtube.com/embed/1v4ZJS04TRw',
                 imgPosition: 'bottom'
             },
             {
                 slug: 'condo-finishing-part-2',
                 title: 'Part 2: Luxury Finishes & Reveal',
-                thumbnail: '/images/video-thumbnails/stories/video-1_2.jpg',
+                thumbnail: '/images/video-thumbnails/stories/video-1_2.webp',
                 videoUrl: 'https://www.youtube.com/embed/EsBAmN3aWEQ',
                 imgPosition: 'initial'
             }
@@ -55,21 +55,21 @@ export default [
             {
                 slug: 'bethesda-reveal-part-1',
                 title: 'Part 1: Kitchen & Flooring Reveal',
-                thumbnail: '/images/video-thumbnails/stories/video-3.jpg',
+                thumbnail: '/images/video-thumbnails/stories/video-3.webp',
                 videoUrl: 'https://www.youtube.com/embed/1WCM6mCCzes',
                 imgPosition: 'bottom'
             },
             {
                 slug: 'bethesda-progress-part-2',
                 title: 'Part 2: Kitchen & Bath Progress',
-                thumbnail: '/images/video-thumbnails/stories/video-3_2.jpg',
+                thumbnail: '/images/video-thumbnails/stories/video-3_2.webp',
                 videoUrl: 'https://www.youtube.com/embed/XGPBu_I_Lt4',
                 imgPosition: 'bottom'
             },
             {
                 slug: 'bethesda-final-part-3',
                 title: 'Final Part: Walkthrough & Delivery',
-                thumbnail: '/images/video-thumbnails/stories/video-3_3.jpg',
+                thumbnail: '/images/video-thumbnails/stories/video-3_3.webp',
                 videoUrl: 'https://www.youtube.com/embed/0Se9icjJuyQ',
                 imgPosition: 'center'
             }
@@ -85,14 +85,14 @@ export default [
             {
                 slug: 'adu-construction-part-1',
                 title: 'Part 1: Construction & Utilities',
-                thumbnail: '/images/video-thumbnails/stories/video-4.jpg',
+                thumbnail: '/images/video-thumbnails/stories/video-4.webp',
                 videoUrl: 'https://www.youtube.com/embed/l3wrgeDmWGQ',
                 imgPosition: 'center'
             },
             {
                 slug: 'adu-reveal-part-2',
                 title: 'Part 2: Final Reveal & ADU Living',
-                thumbnail: '/images/video-thumbnails/stories/video-7.jpg',
+                thumbnail: '/images/video-thumbnails/stories/video-7.webp',
                 videoUrl: 'https://www.youtube.com/embed/5piyswsIxYI',
                 imgPosition: 'center'
             }
@@ -108,7 +108,7 @@ export default [
             {
                 slug: 'garage-upgrade-full',
                 title: 'Two-Car Garage & Property Upgrade',
-                thumbnail: '/images/video-thumbnails/stories/video-5.jpg',
+                thumbnail: '/images/video-thumbnails/stories/video-5.webp',
                 videoUrl: 'https://www.youtube.com/embed/F8maY5O_MO0',
                 imgPosition: 'bottom'
             }
@@ -124,7 +124,7 @@ export default [
             {
                 slug: 'master-bath-transformation',
                 title: 'Master Bath & Powder Room Transformation',
-                thumbnail: '/images/video-thumbnails/stories/video-6.jpg',
+                thumbnail: '/images/video-thumbnails/stories/video-6.webp',
                 videoUrl: 'https://www.youtube.com/embed/jfsSL4lhCPo',
                 imgPosition: 'center'
             }
@@ -140,7 +140,7 @@ export default [
             {
                 slug: 'townhouse-renovation',
                 title: 'Complete Townhouse Renovation - Silver Spring',
-                thumbnail: '/images/video-thumbnails/stories/townhouse-renovation-.jpg',
+                thumbnail: '/images/video-thumbnails/stories/townhouse-renovation-.webp',
                 videoUrl: 'https://www.youtube.com/embed/dZSGd4QBjxM',
                 imgPosition: 'bottom'
             }

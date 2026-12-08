@@ -1,4 +1,6 @@
+import ResponsiveImage from "@/components/Common/ResponsiveImage";
 import { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo/resolve";
 import NavitemActive from "@/components/Common/NavitemActive";
 import ProjectCard from "@/components/generic/project/Card";
 import projectData from "@/data/projects/ProjectsData";
@@ -7,8 +9,10 @@ import StarsIcon from '@/assets/stars.svg';
 
 import styles from "./style.module.scss";
 import ProjectsVideos from "@/components/ProjectsVideos/ProjectsVideos";
+import PageSchema from "@/components/Schema/PageSchema";
+import { withOgImage } from "@/data/seo/ogImages";
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: "Home Renovation Projects & Portfolio | DMV General Contracting Group Bethesda MD",
   description: "Browse DMV General Contracting Group's completed home renovation projects in Bethesda MD. Before & after photos of kitchen remodels, bathroom renovations, basement finishing & more.",
   
@@ -17,13 +21,18 @@ export const metadata: Metadata = {
   },
 };
 
+export function generateMetadata(): Promise<Metadata> {
+  return pageMetadata("/projects", baseMetadata).then((metadata) => withOgImage(metadata, "/projects"));
+}
+
 export default function ProjectsPage() {
     return (
         <main className="page-wrapper">
+            <PageSchema path="/projects" />
             <NavitemActive nav="project" />
             <div className={styles['banner-holder']}>
                 <div className={`image-holder ${styles["image-holder"]}`}>
-                    <img src="/images/projects-galary/kitchen-after.jpg" alt="banner" />
+                    <ResponsiveImage src="/images/projects-galary/kitchen-after.webp" alt="banner" priority />
                 </div>
                 <div className={styles['content-data']}>
                     <h1>Our Projects</h1>
@@ -33,12 +42,12 @@ export default function ProjectsPage() {
             <section className="section">
                 <div className="container">
 
-                    <h3 className="section-title">
+                    <h2 className="section-title h3">
                         <div className={'stars-icon'}>
                             <StarsIcon />
                         </div>
                         Our Projects
-                    </h3>
+                    </h2>
                     <div className="row">
                         {projectData.slice().reverse().map((project, index) => (
                             <div className="col-12 col-md-6 col-lg-4 gx-4 gy-5" key={index}>

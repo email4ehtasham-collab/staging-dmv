@@ -118,7 +118,7 @@ export default function BethesdaBathroomRelatedWork() {
         <div className={styles.layout}>
           <div className={styles.header}>
             <Badge>Related Work</Badge>
-            <h2 id="related-work-title">What Else Changes When You Remodel a Bethesda Bathroom?</h2>
+            <h2 className="h2" id="related-work-title">What Else Changes When You Remodel a Bethesda Bathroom?</h2>
             <div className={styles.intro}>
               <p>Several related jobs fit naturally into a Bethesda bathroom project:</p>
             </div>

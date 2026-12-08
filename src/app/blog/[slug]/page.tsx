@@ -1,4 +1,6 @@
+import ResponsiveImage from "@/components/Common/ResponsiveImage";
 import { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo/resolve";
 import { notFound } from "next/navigation";
 
 import blogRoutes from "./blogRoutes";
@@ -8,6 +10,8 @@ import NavitemActive from "@/components/Common/NavitemActive";
 import StarsIcon from '@/assets/stars.svg';
 
 import "./style.scss";
+import PageSchema from "@/components/Schema/PageSchema";
+import { withOgImage } from "@/data/seo/ogImages";
 
 export function generateStaticParams() {
   const slugs = new Set<string>([
@@ -26,14 +30,14 @@ export async function generateMetadata(
 
   const blog = blogsData.find((b) => b.slug === slug);
 
-  return {
+  return pageMetadata(`/blog/${slug}`, {
     title: blog?.meta_title || "Blog",
     description: blog?.meta_description || "",
 
     alternates: {
       canonical: `/blog/${slug}`,
     },
-  };
+  }).then((metadata) => withOgImage(metadata, `/blog/${slug}`));
 }
 
 export default async function BlogDetailPage(
@@ -46,6 +50,7 @@ export default async function BlogDetailPage(
     if (BlogComponent) {
         return (
             <>
+                <PageSchema path={`/blog/${slug}`} />
                 <NavitemActive nav="blog" />
                 <BlogComponent />
             </>
@@ -55,6 +60,7 @@ export default async function BlogDetailPage(
     if (tService) {
         return (
             <main className="page-wrapper blog-detail-page" >
+                <PageSchema path={`/blog/${slug}`} />
                 <NavitemActive nav="blog" />
                 <section className="page-content">
                     <div className="container">
@@ -77,9 +83,10 @@ export default async function BlogDetailPage(
 
                         {tService.image && (
                             <div className="image-holder main-image">
-                                <img
+                                <ResponsiveImage
                                     src={`.${tService.image}`}
                                     alt={tService.title}
+                                    priority
                                 />
                             </div>
                         )}
@@ -93,9 +100,9 @@ export default async function BlogDetailPage(
 
                             return (
                                 <div className="desc-item" key={idx}>
-                                    <h4 className="fw-bold mb-3">
+                                    <h2 className="fw-bold mb-3 h4">
                                         {item.point_title}
-                                    </h4>
+                                    </h2>
 
                                     <div className="description-holder mb-4">
                                         {lines.map((line, index) => {
@@ -129,9 +136,9 @@ export default async function BlogDetailPage(
 
                             return (
                                 <div className="desc-item" key={idx}>
-                                    <h5 className="desc-item--title">
+                                    <h2 className="desc-item--title h5">
                                         {item.point_title}
-                                    </h5>
+                                    </h2>
 
                                     <div className="description-holder mb-4">
                                         {lines.map((line, index) => {

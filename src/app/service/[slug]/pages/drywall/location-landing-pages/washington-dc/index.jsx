@@ -64,7 +64,7 @@ const WashingtonDC = () => {
                     <div className="banner">
                         <div className="icon">🏡</div>
                         <div>
-                            <h3>Drywall Services Designed for Washington, DC Homes & Remodeling Projects</h3>
+                            <h2 className="h3">Drywall Services Designed for Washington, DC Homes & Remodeling Projects</h2>
                             <p>Washington, DC has a mix of established homes, additions, remodels and renovation projects. DMV General Contracting Group provides drywall work that can stand alone or be coordinated with larger remodeling projects, including kitchens, bathrooms, basements, additions and whole-home renovations.</p>
                         </div>
                     </div>
@@ -282,7 +282,7 @@ const WashingtonDC = () => {
                             <li><Link href="/service/bathroom-remodeling/washington-dc">Bathroom Remodeling in Washington, DC, MD</Link></li>
                             <li><Link href="/service/basement-remodeling/washington-dc">Basement Remodeling in Washington, DC, MD</Link></li>
                             <li><Link href="/service/home-additions/washington-dc">Home Additions in Washington, DC, MD</Link></li>
-                            <li><Link href="/service/design-build/washington-dc">Design-Build Contractor in Washington, DC, MD</Link></li>
+                            <li>Design-Build Contractor in Washington, DC, MD</li>
                             <li><Link href="/service/plumbing-services/washington-dc">Plumbing & Electrical Services in Washington, DC, MD</Link></li>
                         </ul>
                     </div>

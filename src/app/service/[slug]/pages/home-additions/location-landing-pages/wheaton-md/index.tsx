@@ -59,7 +59,7 @@ const WheatonMD = () => {
                 <div className="banner">
                     <div className="icon">🏘️</div>
                     <div>
-                        <h3>Wheaton Addition ROI — Why It Matters for Your Wheaton, MD Addition</h3>
+                        <h2 className="h3">Wheaton Addition ROI — Why It Matters for Your Wheaton, MD Addition</h2>
                         <p>Wheaton home prices run below comparable MoCo communities despite sharing the same school district, Metro Red Line access at Wheaton station, and DC proximity — which means home additions in Wheaton deliver a higher percentage return on investment than the same project in Bethesda or Chevy Chase. A $150,000 master suite addition on a Wheaton colonial that adds $110,000 in appraised value is a stronger percentage gain than the identical project in a $1.5M Bethesda home. MoCo DPS at 2425 Reedie Drive is literally our home permit office — in Wheaton, the same community we serve daily.</p>
                     </div>
                 </div>

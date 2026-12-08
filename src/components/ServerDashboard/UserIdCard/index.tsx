@@ -196,7 +196,7 @@ const UserIdCard: React.FC<UserIdCardProps> = ({
       </div>
 
       <div className="user-details">
-        <h6>{name || "User"}</h6>
+        <h3 className="h6">{name || "User"}</h3>
         <span className="short-message">
           {message || "No message"}
         </span>

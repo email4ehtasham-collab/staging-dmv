@@ -106,7 +106,7 @@ export default function Stories() {
                                     <div className={styles["content-side"]}>
                                         <div className={styles["info-header"]}>
                                             <span className={styles["tag"]}>Project Series</span>
-                                            <h2 className={styles["project-title"]}>{project.projectName}</h2>
+                                            <h2 className={`${styles["project-title"]} h2`}>{project.projectName}</h2>
                                             <p className={styles["main-desc"]}>{project.projectDesc}</p>
                                         </div>
 
@@ -137,7 +137,7 @@ export default function Stories() {
                                                                 <div className={styles["part-num"]}>{vIndex + 1}</div>
                                                             </div>
                                                             <div className={styles["mini-meta"]}>
-                                                                <h5>Part {vIndex + 1}</h5>
+                                                                <h2 className="h5">Part {vIndex + 1}</h2>
                                                             </div>
                                                         </div>
                                                     ))}

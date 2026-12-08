@@ -67,7 +67,7 @@
         align-items: center;
         justify-content: center;
 
-        h4 {
+        h4, :global(.h4) {
             text-transform: uppercase;
             letter-spacing: 5px;
             margin-bottom: 20px;
@@ -284,7 +284,7 @@
                         .mini-thumb img {
                             transform: scale(1.1);
                         }
-                        h5 {
+                        h5, :global(.h5) {
                             color: var(--primary-color);
                         }
                         .play-icon-sm {
@@ -344,7 +344,7 @@
                     }
 
                     .mini-meta {
-                        h5 {
+                        h5, :global(.h5) {
                             font-size: 0.9rem;
                             font-weight: 700;
                             margin: 0;

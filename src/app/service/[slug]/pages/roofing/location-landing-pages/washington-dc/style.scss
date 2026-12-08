@@ -7,7 +7,7 @@
         padding: 22px;
         margin: 30px 0;
     }
-    .dc-box h3 {
+    .dc-box h3, .dc-box .h3 {
         color: #00205b;
         margin-top: 0;
     }
@@ -29,7 +29,7 @@
         padding: 20px 22px;
         margin: 20px 0;
     }
-    .hprb-box h3 {
+    .hprb-box h3, .hprb-box .h3 {
         color: #7a3f00;
         margin-top: 0;
         font-size: 15px;
@@ -48,7 +48,7 @@
         padding: 18px 22px;
         margin: 20px 0;
     }
-    .license-box h3 {
+    .license-box h3, .license-box .h3 {
         font-size: 15px;
         font-family: sans-serif;
         font-weight: 700;
@@ -63,8 +63,6 @@
     }
 
     @media (max-width: 600px) {
-        .dc-box,
-        .hprb-box,
-        .license-box { padding: 16px 14px; }
+        .dc-box, .hprb-box, .license-box { padding: 16px 14px; }
     }
 }

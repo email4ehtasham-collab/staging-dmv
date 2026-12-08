@@ -63,7 +63,7 @@ const LaurelMD = () => {
                 <div className="banner">
                     <div className="icon">🏘️</div>
                     <div>
-                        <h3>Laurel Straddles Three Jurisdictions — City of Laurel, Montgomery County, and Prince George's County — Which Matters for Construction Permits but Has No Bearing on Carpet Installation, Which Requires No Permit Under Any Laurel Authority</h3>
+                        <h2 className="h3">Laurel Straddles Three Jurisdictions — City of Laurel, Montgomery County, and Prince George's County — Which Matters for Construction Permits but Has No Bearing on Carpet Installation, Which Requires No Permit Under Any Laurel Authority</h2>
                         <p>Laurel is one of the few Maryland cities that sits across three separate jurisdictions — the City of Laurel as its own municipality, Montgomery County to the west, and Prince George's County to the east — which creates a three-way permit landscape for construction work that confuses homeowners and contractors alike. For carpet installation, that complexity disappears entirely. Carpet installation is interior finish work and requires no building permit under any of Laurel's three jurisdictions — not from the City of Laurel at 8103 Sandy Spring Road, not from MoCo DPS at 2425 Reedie Drive, and not from PG County DPS. Whether your Laurel home is in West Laurel (MoCo), Russett (PG County), or the City of Laurel core, your carpet project proceeds from estimate to scheduling with no permit process of any kind. DMV General Contracting Group installs and replaces carpet for Laurel homeowners across all three jurisdictions — bedrooms, staircases, finished basements, lower-level family rooms, and whole-home replacements — with the same no-permit process, the same moisture-barrier basement pad standard, and the same free in-home estimate for every Laurel property regardless of which jurisdiction your home falls under.</p>
                     </div>
                 </div>
@@ -399,7 +399,7 @@ const LaurelMD = () => {
                     <h2>Explore Our Other Services in Laurel, MD</h2>
                     <ul>
                         <li><Link href="/service/flooring-remodeling/laurel-md">Hardwood, LVP & Tile Flooring in Laurel, MD</Link></li>
-                        <li><Link href="/service/kitchen-remodeling/laurel-md">Kitchen Remodeling in Laurel, MD</Link></li>
+                        <li>Kitchen Remodeling in Laurel, MD</li>
                         <li><Link href="/service/bathroom-remodeling/laurel-md">Bathroom Remodeling in Laurel, MD</Link></li>
                         <li><Link href="/service/basement-remodeling/laurel-md">Basement Remodeling in Laurel, MD</Link></li>
                         <li><Link href="/service/siding-installation/laurel-md">Siding Installation in Laurel, MD</Link></li>

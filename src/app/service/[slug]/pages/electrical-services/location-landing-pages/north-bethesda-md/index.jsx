@@ -65,7 +65,7 @@ const NorthBethesdaMD = () => {
                     <div className="banner">
                         <div className="icon">🏛️</div>
                         <div>
-                            <h3>North Bethesda Includes Established Neighborhoods and Older Homes — Its 1900s–1940s Bungalows, Foursquares, and Colonial Revival Homes Carry Electrical Conditions That Require a Contractor Who Knows the Town Permit Office, EPA RRP Protocols, and How to Work Inside Historic Plaster Walls Without Destroying What Makes These Homes Worth Preserving</h3>
+                            <h2 className="h3">North Bethesda Includes Established Neighborhoods and Older Homes — Its 1900s–1940s Bungalows, Foursquares, and Colonial Revival Homes Carry Electrical Conditions That Require a Contractor Who Knows the Town Permit Office, EPA RRP Protocols, and How to Work Inside Historic Plaster Walls Without Destroying What Makes These Homes Worth Preserving</h2>
                             <p>North Bethesda includes established residential neighborhoods with a mix of older and newer homes. Older properties can have aging electrical systems, original plaster, outdated panels, and wiring that has been modified over multiple renovation periods. The electrical systems in these homes reflect that age: knob-and-tube wiring routed through balloon framing, 60-amp fuse boxes that have never been updated, and original plaster walls that cannot be opened and patched like modern drywall without visible damage to the home's historic fabric. Electrical work in North Bethesda requires a contractor who understands all three realities simultaneously — the Montgomery County Department of Permitting Services (DPS), EPA RRP lead paint compliance for the pre-1978 painted surfaces that all electrical work will disturb, and the skill to route new wiring through historic balloon-framed walls with the minimum of plaster disruption. DMV General Contracting Group brings all three to every North Bethesda electrical project — and files every permit at Montgomery County Department of Permitting Services (DPS), the only correct permit office for electrical work within North Bethesda.</p>
                         </div>
                     </div>
@@ -377,11 +377,11 @@ const NorthBethesdaMD = () => {
                         <ul>
                             <li><Link href="/service/home-additions/north-bethesda-md">Home Additions in North Bethesda, MD</Link></li>
                             <li><Link href="/service/design-build/north-bethesda-md">Design-Build Contractor in North Bethesda, MD</Link></li>
-                            <li><Link href="/service/kitchen-remodeling/north-bethesda-md">Kitchen Remodeling in North Bethesda, MD</Link></li>
+                            <li>Kitchen Remodeling in North Bethesda, MD</li>
                             <li><Link href="/service/bathroom-remodeling/north-bethesda-md">Bathroom Remodeling in North Bethesda, MD</Link></li>
-                            <li><Link href="/service/siding-installation/north-bethesda-md">Siding Installation in North Bethesda, MD</Link></li>
+                            <li>Siding Installation in North Bethesda, MD</li>
                             <li><Link href="/service/flooring-remodeling/north-bethesda-md">Flooring Installation in North Bethesda, MD</Link></li>
-                            <li><Link href="/service/carpet-installation/north-bethesda-md">Carpet Installation in North Bethesda, MD</Link></li>
+                            <li>Carpet Installation in North Bethesda, MD</li>
                             <li><Link href="/service/plumbing-services/north-bethesda-md">Plumbing Services in North Bethesda, MD</Link></li>
                         </ul>
                     </div>

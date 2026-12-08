@@ -1,4 +1,6 @@
+import ResponsiveImage from "@/components/Common/ResponsiveImage";
 import { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo/resolve";
 import styled, { createGlobalStyle } from "styled-components";
 import NavitemActive from "@/components/Common/NavitemActive";
 
@@ -6,6 +8,8 @@ import PageData from "./pageData";
 import { Suspense } from "react";
 
 import StarsIcon from '@/assets/stars.svg';
+import PageSchema from "@/components/Schema/PageSchema";
+import { withOgImage } from "@/data/seo/ogImages";
 
 const GlobalStyles = createGlobalStyle`
     .modal-video {
@@ -101,19 +105,24 @@ const StyledCom = styled.div`
 
 `;
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: "Client Reviews & Testimonials | DMV General Contracting Group Bethesda MD",
-  description: "See what homeowners say about DMV General Contracting Group. Read verified reviews from satisfied clients across Maryland, Virginia & DC. 4.9★ rated on Google with 97+ reviews.",
+  description: "See what homeowners say about DMV General Contracting Group. Read verified reviews from satisfied clients across Maryland & DC. 4.9★ rated on Google with 97+ reviews.",
 
     alternates: {
       canonical: `/testimonials`,
     },
 };
 
+export function generateMetadata(): Promise<Metadata> {
+  return pageMetadata("/testimonials", baseMetadata).then((metadata) => withOgImage(metadata, "/testimonials"));
+}
+
 
 export default function TestimonialsPage() {
     return (
         <div className="page-wrapper">
+            <PageSchema path="/testimonials" />
             <NavitemActive nav="testimonials" />
             <GlobalStyles />
             <StyledCom>
@@ -123,7 +132,7 @@ export default function TestimonialsPage() {
                             <div className="h-list justify-content-center">
                                 <h1>Client Testimonials</h1>
                             </div>
-                            <h4 className="color-white mt-3">Real Stories. Real Impact.</h4>
+                            <h2 className="color-white mt-3 h4">Real Stories. Real Impact.</h2>
                             <p className="font-weight-600 mt-3">
                                 Hear directly from our clients how DMV General Contracting Group has transformed their homes and lives.
                             </p>
@@ -147,7 +156,7 @@ export default function TestimonialsPage() {
 							</div>
 						</div>
 						<div className='image-holder'>
-							<img src='./images/article.jpg' alt='Featured news article about a DMV General Contracting Group kitchen remodel' />
+							<ResponsiveImage src='./images/article.webp' alt='Featured news article about a DMV General Contracting Group kitchen remodel' />
 						</div>
 					</div>
 				</section>

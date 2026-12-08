@@ -58,7 +58,7 @@ const WashingtonDC = () => {
                 <div className="banner">
                     <div className="icon">🏘️</div>
                     <div>
-                        <h3>DC DLCP License &amp; DOB Expertise — Why It Matters for Your Washington, DC Addition</h3>
+                        <h2 className="h3">DC DLCP License &amp; DOB Expertise — Why It Matters for Your Washington, DC Addition</h2>
                         <p>Home additions in Washington DC require a DC DLCP contractor license — Maryland MHIC license alone does not authorize addition construction in the District. DMV General Contracting Group holds DC DLCP license #410526000209, covering all DC addition work. DC additions also file with the DC Department of Buildings (DC DOB) at 1100 4th Street SW — a different process from Maryland&apos;s MoCo DPS. For DC rowhouses in historic districts — Capitol Hill, Georgetown, Cleveland Park — additions that are visible from the street may require HPRB (Historic Preservation Review Board) approval before DC DOB permits are issued. Rear additions on DC rowhouses generally do not trigger HPRB review; pop-tops, front additions, and visible exterior changes do. DMV General Contracting Group navigates DC DOB permitting and HPRB review requirements in-house for every DC addition project.</p>
                     </div>
                 </div>
@@ -147,7 +147,7 @@ const WashingtonDC = () => {
                 <div className="internal-links">
                     <h2>Explore Our Other Services in Washington, DC</h2>
                     <ul>
-                        <li><Link href="/service/design-build/washington-dc">Design-Build Contractor in Washington, DC</Link></li>
+                        <li>Design-Build Contractor in Washington, DC</li>
                         <li><Link href="/service/adu/washington-dc">ADU Construction in Washington, DC</Link></li>
                         <li><Link href="/service/kitchen-remodeling/washington-dc">Kitchen Remodeling in Washington, DC</Link></li>
                         <li><Link href="/service/basement-remodeling/washington-dc">Basement Remodeling in Washington, DC</Link></li>

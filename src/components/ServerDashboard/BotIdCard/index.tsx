@@ -147,7 +147,7 @@ const BotIdCard: React.FC<BotIdCardProps> = ({
       </div>
 
       <div className="user-details">
-        <h6>{`User Session ${name}`}</h6>
+        <h3 className="h6">{`User Session ${name}`}</h3>
         <span className="bot-tag">Bot Journey</span>
       </div>
 

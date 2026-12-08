@@ -21,8 +21,8 @@ const WheatonMD = () => {
             answer: "Wheaton's home prices are priced below comparable Silver Spring, Kensington, and Bethesda properties despite sharing the same Montgomery County school district, Metro Red Line access at Wheaton station, and proximity to DC employment. This gap between Wheaton's current prices and its underlying location value means renovation returns are measured against a lower cost base — the same construction investment that produces a modest percentage gain on a $900,000 Bethesda home produces a significant percentage gain on a $600,000 Wheaton home. As Wheaton's community trajectory continues improving through the Wheaton Sector Plan and surrounding development, renovation-driven equity growth compounds that advantage further."
         },
         {
-            question: "How does DMV-GC Group handle MoCo DPS permits for Wheaton projects?",
-            answer: "Wheaton is unincorporated Montgomery County — all building permits go through MoCo DPS at 2425 Reedie Drive, Wheaton. Our permit office is literally in Wheaton. DMV-GC Group's in-house permit team handles all MoCo DPS permit filings, structural plan reviews, zoning submissions, and inspection scheduling for every Wheaton project. We file complete packages that do not require supplemental submissions. Wheaton homeowners never contact MoCo DPS during their project — we are the single point of contact with the county from initial filing through permit close."
+            question: "How does DMV General Contracting Group handle MoCo DPS permits for Wheaton projects?",
+            answer: "Wheaton is unincorporated Montgomery County — all building permits go through MoCo DPS at 2425 Reedie Drive, Wheaton. Our permit office is literally in Wheaton. DMV General Contracting Group's in-house permit team handles all MoCo DPS permit filings, structural plan reviews, zoning submissions, and inspection scheduling for every Wheaton project. We file complete packages that do not require supplemental submissions. Wheaton homeowners never contact MoCo DPS during their project — we are the single point of contact with the county from initial filing through permit close."
         },
         {
             question: "How much does a design-build renovation cost in Wheaton, MD?",
@@ -30,10 +30,10 @@ const WheatonMD = () => {
         },
         {
             question: "Can my Wheaton split-level support an open-concept conversion?",
-            answer: "In most cases, yes — but only when the load-bearing status of walls in the conversion area is confirmed by a structural engineer before any demolition begins. Wheaton's 1950s–1970s split-levels have load-bearing walls at locations that are not always visually obvious, and the multi-level floor plate creates structural conditions that differ from single-story or two-story construction. DMV-GC Group's in-house structural engineers walk Wheaton homes and assess load-bearing wall conditions before any design is finalized — so the open-concept layout you approve is one that can actually be built without mid-project structural discoveries."
+            answer: "In most cases, yes — but only when the load-bearing status of walls in the conversion area is confirmed by a structural engineer before any demolition begins. Wheaton's 1950s–1970s split-levels have load-bearing walls at locations that are not always visually obvious, and the multi-level floor plate creates structural conditions that differ from single-story or two-story construction. DMV General Contracting Group's in-house structural engineers walk Wheaton homes and assess load-bearing wall conditions before any design is finalized — so the open-concept layout you approve is one that can actually be built without mid-project structural discoveries."
         },
         {
-            question: "Is DMV-GC Group licensed for design-build work in Wheaton, MD?",
+            question: "Is DMV General Contracting Group licensed for design-build work in Wheaton, MD?",
             answer: "Yes. DMV General Contracting Group holds Maryland MHIC license #156178 — required for all home improvement and construction work in Wheaton, which is unincorporated Montgomery County. Fully bonded, comprehensive general liability and workers' compensation coverage, and a 1-year workmanship warranty on every Wheaton design-build project."
         }
     ];
@@ -64,7 +64,7 @@ const WheatonMD = () => {
                 <div className="banner">
                     <div className="icon">📈</div>
                     <div>
-                        <h3>Wheaton Offers One of the Strongest Renovation Return-on-Investment Cases in All of Montgomery County — Because Wheaton Home Prices Are Undervalued Relative to Their Location, and a Well-Executed Design-Build Renovation Captures That Gap</h3>
+                        <h2 className="h3">Wheaton Offers One of the Strongest Renovation Return-on-Investment Cases in All of Montgomery County — Because Wheaton Home Prices Are Undervalued Relative to Their Location, and a Well-Executed Design-Build Renovation Captures That Gap</h2>
                         <p>Wheaton is directly served by the Metro Red Line at Wheaton station — one of the deepest stations in the Washington Metro system — and sits squarely within Montgomery County's school district, minutes from Silver Spring, Kensington, and DC employment corridors. Despite these location attributes, Wheaton home prices consistently run below Silver Spring, Kensington, and Bethesda equivalents in the same county. That gap is the renovation ROI opportunity. A Wheaton homeowner who invests $120,000–$180,000 in a well-designed rear addition and whole-home renovation is not paying the premium that the same renovation costs in Bethesda — they are paying Wheaton construction prices and capturing Wheaton-to-Silver-Spring appreciation as the community's trajectory continues upward. DMV General Contracting Group has completed design-build renovations throughout Wheaton's established residential neighborhoods — Wheaton Hills, Glenmont, Arcola, and the neighborhoods surrounding the Wheaton Metro station — delivering additions, open-concept conversions, ADU constructions, and whole-home renovations under one contract, one team, and one point of accountability. MoCo DPS at 2425 Reedie Drive is literally down the street from many Wheaton projects — our permit team files there regularly and knows the Wheaton permitting landscape.</p>
                     </div>
                 </div>
@@ -101,12 +101,14 @@ const WheatonMD = () => {
                 </div>
 
                 <table className="compare-table">
+                    <tbody>
                     <tr><th>Factor</th><th>Design-Build (DMV-GC Group)</th><th>Traditional (Separate Architect + GC)</th></tr>
                     <tr><td><strong>Budget accuracy</strong></td><td>Construction team prices design in real time — no bid shock</td><td>Architect designs, GC bids higher — redesign costs time and money</td></tr>
                     <tr><td><strong>Structural assessment</strong></td><td>Engineer walks home before design — no mid-demo surprises</td><td>GC discovers load-bearing wall mid-demolition — change order</td></tr>
                     <tr><td><strong>Permit filing</strong></td><td>In-house team files complete MoCo DPS package first try</td><td>Incomplete package requires resubmission — weeks of delay</td></tr>
                     <tr><td><strong>Accountability</strong></td><td>One firm responsible — no blame gap between architect and GC</td><td>Architect and GC blame each other for overruns and delays</td></tr>
                     <tr><td><strong>ROI impact</strong></td><td>Budget-accurate project preserves renovation return</td><td>Every overrun directly compresses the ROI</td></tr>
+                    </tbody>
                 </table>
 
                 <h2>Our In-House Design-Build Team for Wheaton Projects</h2>
@@ -123,7 +125,7 @@ const WheatonMD = () => {
                 <div className="author-box">
                     <div className="author-avatar">🏗️</div>
                     <div className="author-info">
-                        <h4>About DMV-GC Group — Wheaton's Design-Build Contractor</h4>
+                        <h3 className="h4">About DMV-GC Group — Wheaton's Design-Build Contractor</h3>
                         <p>DMV General Contracting Group holds Maryland MHIC license #156178 and is based in North Bethesda — adjacent to Wheaton on the Georgia Avenue corridor. MoCo DPS at 2425 Reedie Drive, Wheaton is our primary permit office for Montgomery County projects — our permit team files there regularly and knows the Wheaton permit review landscape. We have completed kitchen remodels, open-concept conversions, rear additions, ADU constructions, and whole-home renovations throughout Wheaton's established residential neighborhoods. One firm, one contract, full accountability for Wheaton homeowners.</p>
                         <div className="author-creds">
                             <span className="cred">MHIC #156178</span>
@@ -231,6 +233,7 @@ const WheatonMD = () => {
                 <h2>Design-Build Project Costs in Wheaton, MD</h2>
 
                 <table className="cost-table">
+                    <tbody>
                     <tr><th>Project Type</th><th>Typical Design-Build Cost in Wheaton</th><th>Typical Value Added</th></tr>
                     <tr><td>Open-Concept Conversion (load-bearing)</td><td>$18,000 – $50,000+</td><td>$30,000 – $60,000 appraised value</td></tr>
                     <tr><td>Kitchen Remodel</td><td>$30,000 – $90,000+</td><td>$35,000 – $80,000 appraised value</td></tr>
@@ -239,6 +242,7 @@ const WheatonMD = () => {
                     <tr><td>Rear or Side Addition</td><td>$90,000 – $270,000+</td><td>$140,000 – $240,000 appraised value</td></tr>
                     <tr><td>ADU Construction</td><td>$65,000 – $200,000+</td><td>$1,500–$2,000/month rental income</td></tr>
                     <tr><td>Whole-Home Renovation</td><td>$120,000 – $380,000+</td><td>Significant equity capture vs. comparable unrenovated homes</td></tr>
+                    </tbody>
                 </table>
 
                 <div className="tip">

@@ -64,7 +64,7 @@ const GarrettParkMD = () => {
                 <div className="banner">
                     <div className="icon">🏠</div>
                     <div>
-                        <h3>Garrett Park's National Register Historic District Bungalows Deserve Siding That Honors Their Character — and the Town Permit Office at 4600 Oxford Street Is Not MoCo DPS in Wheaton</h3>
+                        <h2 className="h3">Garrett Park's National Register Historic District Bungalows Deserve Siding That Honors Their Character — and the Town Permit Office at 4600 Oxford Street Is Not MoCo DPS in Wheaton</h2>
                         <p>Garrett Park is one of the most architecturally coherent historic communities in Maryland — a National Register Historic District whose 1900s–1940s bungalows, cottages, and colonial revivals along the MARC Brunswick Line corridor have maintained their character more consistently than almost any comparable Maryland community. The original wood and cedar siding on these homes is part of what gives Garrett Park its character — and when that siding reaches the end of its serviceable life after 80–100 years, the replacement choice matters enormously. A vinyl siding installation on a 1928 Garrett Park Craftsman bungalow — while not prohibited — creates a visual incongruity that diminishes the home's relationship to the historic streetscape and affects its value in a market that prices historic character measurably. DMV General Contracting Group advises Garrett Park homeowners on period-appropriate siding materials — cedar that replicates the original, James Hardie that matches the profile while eliminating the maintenance, and LP SmartSide that delivers the wood aesthetic at better moisture performance. We also know that Garrett Park building permits — when required for sheathing repair or structural scope — go to the Town of Garrett Park permit office at 4600 Oxford Street, not to MoCo DPS at 2425 Reedie Drive in Wheaton. Getting that right from day one prevents the rejection and delay that less experienced contractors create for Garrett Park homeowners.</p>
                     </div>
                 </div>
@@ -333,7 +333,7 @@ const GarrettParkMD = () => {
                         <li><Link href="/service/adu/garrett-park-md">ADU Construction in Garrett Park, MD</Link></li>
                         <li><Link href="/service/decks/garrett-park-md">Deck Building in Garrett Park, MD</Link></li>
                         <li><Link href="/service/flooring-remodeling/garrett-park-md">Flooring Installation in Garrett Park, MD</Link></li>
-                        <li><Link href="/service/design-build/garrett-park-md">Design-Build Contractor in Garrett Park, MD</Link></li>
+                        <li>Design-Build Contractor in Garrett Park, MD</li>
                         <li><Link href="/service/roofing">Roofing in Garrett Park, MD</Link></li>
                     </ul>
                 </div>

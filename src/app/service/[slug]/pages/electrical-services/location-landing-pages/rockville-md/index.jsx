@@ -68,7 +68,7 @@ const RockvilleMD = () => {
                     <div className="banner">
                         <div className="icon">⚡</div>
                         <div>
-                            <h3>Electrical work in Rockville requires more than replacing a switch or installing a new circuit.</h3>
+                            <h2 className="h3">Electrical work in Rockville requires more than replacing a switch or installing a new circuit.</h2>
                             <p>Rockville includes newer neighborhoods as well as older residential properties and locally designated historic districts. The right electrical approach depends on the home's age, existing wiring, panel capacity, renovation scope and, for designated historic properties, whether the proposed work falls under the City's historic-review requirements.</p>
                         </div>
                     </div>

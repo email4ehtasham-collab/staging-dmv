@@ -69,7 +69,7 @@ const PotomacMD = () => {
                     <div className="banner">
                         <div className="icon">🛡️</div>
                         <div>
-                            <h3>Fence Installation Built for Potomac's Larger Lots & Estate Properties</h3>
+                            <h2 className="h3">Fence Installation Built for Potomac's Larger Lots & Estate Properties</h2>
                             <p>Potomac is known for larger residential properties, mature landscaping, wooded lots, pools and custom homes where fence installation often involves significantly more planning than a simple backyard perimeter. DMV General Contracting Group installs fencing for privacy, security, pets, pool safety and property definition — with solutions selected around the home's architecture, lot conditions, terrain and neighborhood requirements.</p>
                         </div>
                     </div>

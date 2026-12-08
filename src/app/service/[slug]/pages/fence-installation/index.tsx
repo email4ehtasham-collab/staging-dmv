@@ -1,6 +1,8 @@
 "use client";
+import ResponsiveImage from "@/components/Common/ResponsiveImage";
 
 import NavitemActive from "@/components/Common/NavitemActive";
+import ClientReviews from "@/components/Home/ClientReviews/ClientReviews";
 import Link from "next/link";
 import { useEffect } from "react";
 import { Accordion } from "react-bootstrap";
@@ -200,7 +202,7 @@ export default function FenceInstallation({ data }) {
                     </div>
 
                     <div className="image-holder main-image">
-                        <img src={`.${data.image}`} alt={data.title}/>
+                        <ResponsiveImage src={`.${data.image}`} alt={data.title}/>
                     </div>
 
                     <div className="intro">
@@ -230,6 +232,8 @@ export default function FenceInstallation({ data }) {
                         <div className="service-item">Montgomery County Permit Processing</div>
                         <div className="service-item">HOA Documentation Support</div>
                     </div>
+
+                    <ClientReviews id="home-reviews" />
 
                     <h2>Why Bethesda Homeowners Install Fences</h2>
                     <p>
@@ -344,6 +348,7 @@ export default function FenceInstallation({ data }) {
                     <div className="table-responsive">
                         <div className="table-holder">
                             <table className="cost-table comp-table">
+                                <tbody>
                                 <tr>
                                 <th>Material</th>
                                 <th>Privacy</th>
@@ -400,6 +405,7 @@ export default function FenceInstallation({ data }) {
                                 <td className="good">$</td>
                                 <td>Wooded lots, rural character, landscaping</td>
                                 </tr>
+                                </tbody>
                             </table>
                         </div>
                     </div>
@@ -464,6 +470,7 @@ export default function FenceInstallation({ data }) {
                     <div className="table-responsive">
                         <div className="table-holder">
                             <table className="cost-table">
+                                <tbody>
                                 <tr>
                                 <th>Fence Type</th>
                                 <th>Cost per Linear Foot</th>
@@ -524,6 +531,7 @@ export default function FenceInstallation({ data }) {
                                 <td>Per gate</td>
                                 <td>Sized for vehicle access; opener optional</td>
                                 </tr>
+                                </tbody>
                             </table>
                         </div>
                     </div>
@@ -683,7 +691,7 @@ export default function FenceInstallation({ data }) {
                         <li><Link href="/service/patios" style={{ color: '#1a6b9a' }}>Patio Installation in Bethesda, MD</Link></li>
                         <li><Link href="/service/home-additions" style={{ color: '#1a6b9a' }}>Home Additions in Bethesda, MD</Link></li>
                         <li><Link href="/service/adu" style={{ color: '#1a6b9a' }}>ADU Construction in Bethesda, MD</Link></li>
-                        <li><Link href="/service/siding" style={{ color: '#1a6b9a' }}>Siding Installation in Bethesda, MD</Link></li>
+                        <li><Link href="/service/siding-installation" style={{ color: '#1a6b9a' }}>Siding Installation in Bethesda, MD</Link></li>
                     </ul>
 
                     <div className="cta-banner">

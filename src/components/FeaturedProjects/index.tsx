@@ -10,11 +10,11 @@ const PROJECTS_DATA = [
 		id: "8",
 		title: "Bathroom Remodeling | Glover Park, Washington, D.C",
 		firstImage: {
-			imageUrl: '/images/before-after/primary-bathroom-entry-powder-room/after.jpg',
+			imageUrl: '/images/before-after/primary-bathroom-entry-powder-room/after.webp',
 			alt: "After result"
 		},
 		secondImage: {
-			imageUrl: '/images/before-after/primary-bathroom-entry-powder-room/before.jpg',
+			imageUrl: '/images/before-after/primary-bathroom-entry-powder-room/before.webp',
 			alt: "Before result"
 		}
 	},
@@ -22,11 +22,11 @@ const PROJECTS_DATA = [
 		id: "1",
 		title: "Chaplain St NW",
 		firstImage: {
-			imageUrl: '/images/before-after/chaplain-st-nw/after.jpg',
+			imageUrl: '/images/before-after/chaplain-st-nw/after.webp',
 			alt: "After cleaning result"
 		},
 		secondImage: {
-			imageUrl: '/images/before-after/chaplain-st-nw/before.jpg',
+			imageUrl: '/images/before-after/chaplain-st-nw/before.webp',
 			alt: "Before cleaning result"
 		}
 	},
@@ -34,11 +34,11 @@ const PROJECTS_DATA = [
 		id: "7",
 		title: "townhouse-renovation",
 		firstImage: {
-			imageUrl: '/images/before-after/townhouse-renovation-silver-spring/after.jpg',
+			imageUrl: '/images/before-after/townhouse-renovation-silver-spring/after.webp',
 			alt: "Townhouse Renovation After "
 		},
 		secondImage: {
-			imageUrl: '/images/before-after/townhouse-renovation-silver-spring/before.jpg',
+			imageUrl: '/images/before-after/townhouse-renovation-silver-spring/before.webp',
 			alt: "Townhouse Renovation Before"
 		}
 	},
@@ -46,11 +46,11 @@ const PROJECTS_DATA = [
 		id: "2",
 		title: "ADU Northwest",
 		firstImage: {
-			imageUrl: '/images/before-after/adu-northwest/after.jpg',
+			imageUrl: '/images/before-after/adu-northwest/after.webp',
 			alt: "After ADU"
 		},
 		secondImage: {
-			imageUrl: '/images/before-after/adu-northwest/before.jpg',
+			imageUrl: '/images/before-after/adu-northwest/before.webp',
 			alt: "Before ADU"
 		}
 	},
@@ -58,11 +58,11 @@ const PROJECTS_DATA = [
 		id: "3",
 		title: "kitchen remodel",
 		firstImage: {
-			imageUrl: '/images/before-after/julia-mike/after.jpg',
+			imageUrl: '/images/before-after/julia-mike/after.webp',
 			alt: "kitchen"
 		},
 		secondImage: {
-			imageUrl: '/images/before-after/julia-mike/before.jpg',
+			imageUrl: '/images/before-after/julia-mike/before.webp',
 			alt: "kitchen"
 		}
 	},
@@ -70,11 +70,11 @@ const PROJECTS_DATA = [
 		id: "4",
 		title: "kitchen remodel",
 		firstImage: {
-			imageUrl: '/images/before-after/global-park/after.jpg',
+			imageUrl: '/images/before-after/global-park/after.webp',
 			alt: "After kitchen"
 		},
 		secondImage: {
-			imageUrl: '/images/before-after/global-park/before.jpg',
+			imageUrl: '/images/before-after/global-park/before.webp',
 			alt: "Before kitchen"
 		}
 	},
@@ -82,11 +82,11 @@ const PROJECTS_DATA = [
 		id: "5",
 		title: "ADU",
 		firstImage: {
-			imageUrl: '/images/before-after/calvert-st-kitchen/after.jpg',
+			imageUrl: '/images/before-after/calvert-st-kitchen/after.webp',
 			alt: "After ADU"
 		},
 		secondImage: {
-			imageUrl: '/images/before-after/calvert-st-kitchen/before.jpg',
+			imageUrl: '/images/before-after/calvert-st-kitchen/before.webp',
 			alt: "Before ADU"
 		}
 	},
@@ -94,11 +94,11 @@ const PROJECTS_DATA = [
 		id: "6",
 		title: "ADU",
 		firstImage: {
-			imageUrl: '/images/before-after/robert-bean/after.jpg',
+			imageUrl: '/images/before-after/robert-bean/after.webp',
 			alt: "After ADU"
 		},
 		secondImage: {
-			imageUrl: '/images/before-after/robert-bean/before.jpg',
+			imageUrl: '/images/before-after/robert-bean/before.webp',
 			alt: "Before ADU"
 		}
 	}

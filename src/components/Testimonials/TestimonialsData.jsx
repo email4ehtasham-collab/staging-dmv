@@ -1,7 +1,7 @@
 export default [
     {
 		id: 1,
-		thumbnail: '/images/video-thumbnails/projects/michelle-rieff.jpg',
+		thumbnail: '/images/video-thumbnails/projects/michelle-rieff.webp',
         videoUrl: 'https://www.youtube.com/embed/6dLvZEz0LTM',
 		video_type: 'project',
 		projectLink: '/project/michelle-r-dual-bathroom-transformation',
@@ -10,7 +10,7 @@ export default [
     },
 	{
 		id: 2,
-		thumbnail: '/images/video-thumbnails/projects/teresa-faria.jpg',
+		thumbnail: '/images/video-thumbnails/projects/teresa-faria.webp',
         videoUrl: 'https://www.youtube.com/embed/RlxOQlRkZ3U',
 		video_type: 'project',
 		projectLink: '/project/teresa-f-modern-bathroom-transformation',
@@ -19,7 +19,7 @@ export default [
     },
 	{
         id: 3,
-        thumbnail: '/images/video-thumbnails/projects/robert-bean.jpg',
+        thumbnail: '/images/video-thumbnails/projects/robert-bean.webp',
         videoUrl: 'https://www.youtube.com/embed/prs2_RF8zKc',
 		video_type: 'project',
 		projectLink: '/project/robert-b-porch-addition-over-garage',
@@ -28,7 +28,7 @@ export default [
     },
 	{
         id: 8,
-        thumbnail: '/images/projects-galary/julia-mike/6.jpg',
+        thumbnail: '/images/projects-galary/julia-mike/6.webp',
         videoUrl: 'https://www.youtube.com/embed/XJ6Pi78jPxk',
 		video_type: 'project',
 		projectLink: '/project/julia-mike-complete-kitchen-living-renovation-new-hvac',
@@ -37,7 +37,7 @@ export default [
     },
 	{
         id: 9,
-        thumbnail: '/images/projects-galary/chaplain-st-nw/1.jpg',
+        thumbnail: '/images/projects-galary/chaplain-st-nw/1.webp',
         videoUrl: 'https://www.youtube.com/embed/ZwasHTh5NuE',
 		video_type: 'project',
 		projectLink: '/project/colin-nicole-merging-two-units',
@@ -46,7 +46,7 @@ export default [
     },
 	{
         id: 10,
-        thumbnail: '/images/projects-galary/calvert-st-kitchen/1.jpg',
+        thumbnail: '/images/projects-galary/calvert-st-kitchen/1.webp',
         videoUrl: 'https://www.youtube.com/embed/CofpFTG1QQs',
 		video_type: 'project',
 		projectLink: '/project/luxury-master-bath-entry-powder-room-transformation',
@@ -55,7 +55,7 @@ export default [
     },
 	{
 		id: 7,
-		thumbnail: '/images/video-thumbnails/reviews/dc-townhome-v2.jpg',
+		thumbnail: '/images/video-thumbnails/reviews/dc-townhome-v2.webp',
 		videoUrl: 'https://www.youtube.com/embed/nK91OAuS91I',
 		video_type: 'project',
 		projectLink: '/project/dc-townhome-kitchen-first-floor-renovation',
@@ -65,7 +65,7 @@ export default [
 	},
 	{
 		id: 11,
-		thumbnail: '/images/projects-galary/condo-renovation-in-bethesda/3.jpg',
+		thumbnail: '/images/projects-galary/condo-renovation-in-bethesda/3.webp',
 		videoUrl: 'https://www.youtube.com/embed/4Eij2PZbmdU',
 		video_type: 'project',
 		projectLink: '/project/bethesda-condo-full-renovation',
@@ -75,7 +75,7 @@ export default [
 	},
 	{
 		id: 12,
-		thumbnail: '/images/projects-galary/57-washignton-garage/main.jpg',
+		thumbnail: '/images/projects-galary/57-washignton-garage/main.webp',
 		videoUrl: 'https://www.youtube.com/embed/5ndMCYvWW_s',
 		video_type: 'project',
 		projectLink: '/project/nw-dc-adu-construction',
@@ -85,7 +85,7 @@ export default [
 	},
 	{
 		id: 4,
-		thumbnail: '/images/video-thumbnails/reviews/dc-townhome.jpg',
+		thumbnail: '/images/video-thumbnails/reviews/dc-townhome.webp',
 		videoUrl: 'https://www.youtube.com/embed/GjY9q6eWTo8',
 		video_type: 'review',
 		bottom_title: true,
@@ -96,7 +96,7 @@ export default [
 	},
 	{
         id: 5,
-        thumbnail: '/images/video-thumbnails/reviews/julia-mike.jpg',
+        thumbnail: '/images/video-thumbnails/reviews/julia-mike.webp',
 		imageAlt: 'Bethesda homeowner shareskitchen remodel experience with DMV General Contracting Group —video review',
         videoUrl: 'https://www.youtube.com/embed/lqNZQEIATYw',
 		video_type: 'review',
@@ -107,7 +107,7 @@ export default [
     },
 	{
         id: 6,
-        thumbnail: '/images/video-thumbnails/reviews/kaplan.jpg',
+        thumbnail: '/images/video-thumbnails/reviews/kaplan.webp',
 		imageAlt: 'Satisfied homeowner reviews bathroom renovation by DMV General Contracting Group in Maryland —video testimonial',
         videoUrl: 'https://www.youtube.com/embed/B3dLt6juEwc',
 		video_type: 'review',
@@ -119,7 +119,7 @@ export default [
     },
     {
         id: 7,
-        thumbnail: '/images/video-thumbnails/reviews/condo-extension.jpg',
+        thumbnail: '/images/video-thumbnails/reviews/condo-extension.webp',
 		imageAlt: 'DMV General Contracting Group client testimonial —home addition project review by Bethesda homeowner',
         videoUrl: 'https://www.youtube.com/embed/mTNj2jfgAeI',
 		video_type: 'review',

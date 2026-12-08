@@ -18,18 +18,18 @@ const NorthBethesdaMD = () => {
     const faqData = [
         {
             question: "How do the three North Bethesda zoning districts affect my home renovation project?",
-            answer: "Three zoning districts govern most North Bethesda properties: R-60 (quarter-acre+ lots, the historic housing stock), PD-15 and PD-21 (planned development districts, townhomes and condos), and CR zones (commercial-residential mixed-use, high-rise residential). Zoning determines what can be built — additions in R-60 districts are governed by lot coverage, setback, and FAR limits, while PD districts are governed by the specific approved development plan for each community. MoCo DPS at 2425 Reedie Drive issues all Montgomery County building permits, but the applicable zoning rules — and the maximum buildable footprint — are determined by the district governing your specific property. DMV-GC Group confirms your property's zoning district at the consultation before any design work begins."
+            answer: "Three zoning districts govern most North Bethesda properties: R-60 (quarter-acre+ lots, the historic housing stock), PD-15 and PD-21 (planned development districts, townhomes and condos), and CR zones (commercial-residential mixed-use, high-rise residential). Zoning determines what can be built — additions in R-60 districts are governed by lot coverage, setback, and FAR limits, while PD districts are governed by the specific approved development plan for each community. MoCo DPS at 2425 Reedie Drive issues all Montgomery County building permits, but the applicable zoning rules — and the maximum buildable footprint — are determined by the district governing your specific property. DMV General Contracting Group confirms your property's zoning district at the consultation before any design work begins."
         },
         {
-            question: "Does DMV-GC Group build accessory dwelling units (ADUs) in North Bethesda?",
-            answer: "Yes. ADUs are governed by Montgomery County law (Chapter 59 Section 3.2.17A) and require: a MoCo DPS building permit, a Use and Occupancy (U&amp;O) Certificate, and a Montgomery County Rental Facility License — issued separately by the Department of Permitting Services. The three North Bethesda zoning districts have different ADU requirements, especially for detached units and minimum lot sizes. DMV-GC Group handles MoCo DPS permitting, designs the ADU to satisfy the county's dimensional standards, coordinates the separate Rental Facility License, and delivers a finished, rentable unit."
+            question: "Does DMV General Contracting Group build accessory dwelling units (ADUs) in North Bethesda?",
+            answer: "Yes. ADUs are governed by Montgomery County law (Chapter 59 Section 3.2.17A) and require: a MoCo DPS building permit, a Use and Occupancy (U&amp;O) Certificate, and a Montgomery County Rental Facility License — issued separately by the Department of Permitting Services. The three North Bethesda zoning districts have different ADU requirements, especially for detached units and minimum lot sizes. DMV General Contracting Group handles MoCo DPS permitting, designs the ADU to satisfy the county's dimensional standards, coordinates the separate Rental Facility License, and delivers a finished, rentable unit."
         },
         {
             question: "How much does a design-build renovation cost in North Bethesda, MD?",
             answer: "North Bethesda design-build projects span the range of its housing stock. Kitchen remodels: $45,000–$150,000+ for townhomes, $60,000–$175,000+ for single-family R-60 homes. Primary bathrooms: $30,000–$80,000+. Basement remodels and ADUs: $50,000–$150,000+. Detached additions and ADUs. Whole-home renovations: $150,000–$650,000+. All costs include architectural design, structural engineering, MoCo DPS permitting, and construction by licensed in-house trades."
         },
         {
-            question: "Is DMV-GC Group licensed and insured for design-build work in North Bethesda, MD?",
+            question: "Is DMV General Contracting Group licensed and insured for design-build work in North Bethesda, MD?",
             answer: "Yes. DMV General Contracting Group has held Maryland MHIC license #156178 since 2019, is fully bonded with comprehensive general liability and workers' compensation coverage, and provides a 1-year workmanship warranty on all North Bethesda design-build projects. MoCo DPS permits are actively managed by our in-house permit specialists from application through closing."
         }
     ];
@@ -60,7 +60,7 @@ const NorthBethesdaMD = () => {
                 <div className="banner">
                     <div className="icon">🏠</div>
                     <div>
-                        <h3>North Bethesda's Design-Build Partner — From Constructed MD 355 Corridor Townhomes to Modern R-60 Detached Homes</h3>
+                        <h2 className="h3">North Bethesda's Design-Build Partner — From Constructed MD 355 Corridor Townhomes to Modern R-60 Detached Homes</h2>
                         <p>North Bethesda is a distinct Montgomery County community — roughly bounded by Rockville to the north, Bethesda to the south, I-495/I-270 to the east, and the Cabin John Creek valley to the west — built around the White Flint Metro Station and the 355/Nicholson Lane commercial corridor. Its residential character spans three zoning districts: R-60 single-family neighborhoods with roomy lots and established detached homes; PD-15 and PD-21 planned development districts with modern townhomes and condos; and CR mixed-use properties that blend residential with commercial. The community is also one of the leading hubs nationally for accessory dwelling units (ADUs) that boost housing and rental income. That range means the ideal North Bethesda design-build partner has to know how to add square footage to a detached post-war home on a quarter-acre lot, renovate a townhome within HOA-managed planned development rules, and build a complete, rentable ADU from foundation to U&amp;O Certificate. DMV General Contracting Group does all three — and our company is headquartered here in North Bethesda.</p>
                     </div>
                 </div>
@@ -117,7 +117,7 @@ const NorthBethesdaMD = () => {
                 <div className="author-box">
                     <div className="author-avatar">🏗️</div>
                     <div className="author-info">
-                        <h4>About DMV-GC Group — North Bethesda's Design-Build Contractor</h4>
+                        <h3 className="h4">About DMV-GC Group — North Bethesda's Design-Build Contractor</h3>
                         <p>DMV General Contracting Group holds Maryland MHIC license #156178 and is headquartered in North Bethesda — our projects and our team are local. We have completed kitchen remodels, basement renovations, primary suites, house additions, and ADU constructions throughout North Bethesda's R-60 neighborhoods, PD-15 and PD-21 planned development districts, and CR properties. We confirm your zoning district at consultation, design within its rules, manage MoCo DPS permitting in-house, and — for ADUs — coordinate your separate Rental Facility License so you have a legal, rentable unit on day one.</p>
                         <div className="author-creds">
                             <span className="cred">MHIC #156178</span>
@@ -182,7 +182,7 @@ const NorthBethesdaMD = () => {
                     <div className="housing-grid">
                         <div className="housing-card">
                             <div className="housing-tag">HIGHEST RENT</div>
-                            <h4>R-60 Neighborhoods / White Flint</h4>
+                            <h3 className="h4">R-60 Neighborhoods / White Flint</h3>
                             <p>Detached-unit ADUs near the White Flint Metro Station and 355 corridor command the highest rents in North Bethesda — attaching or converting square footage in R-60 single-family districts.</p>
                         </div>
                         <div className="housing-card">
@@ -353,7 +353,7 @@ const NorthBethesdaMD = () => {
                 <div className="internal-links">
                     <h2>Explore Our Other Services in North Bethesda, MD</h2>
                     <ul>
-                        <li><Link href="/service/kitchen-remodeling/north-bethesda-md">Kitchen Remodeling in North Bethesda, MD</Link></li>
+                        <li>Kitchen Remodeling in North Bethesda, MD</li>
                         <li><Link href="/service/bathroom-remodeling/north-bethesda-md">Bathroom Remodeling in North Bethesda, MD</Link></li>
                         <li><Link href="/service/basement-remodeling/north-bethesda-md">Basement Remodeling in North Bethesda, MD</Link></li>
                         <li><Link href="/service/adu/north-bethesda-md">ADU Construction in North Bethesda, MD</Link></li>

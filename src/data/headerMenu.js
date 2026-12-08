@@ -59,6 +59,7 @@ export const headerMenu = [
         label: "Basement Remodeling",
         href: "/service/basement-remodeling",
         submenu: [
+          { label: "Bethesda, MD", href: "/service/basement-remodeling/bethesda-md" },
           { label: "Washington, DC", href: "/service/basement-remodeling/washington-dc" },
           { label: "Rockville, MD", href: "/service/basement-remodeling/rockville-md" },
           { label: "Kensington, MD", href: "/service/basement-remodeling/kensington-md" },
@@ -74,10 +75,12 @@ export const headerMenu = [
         ]
       },
       {
-        label: "ADU & Guest House",
+        label: "ADU Builder",
         href: "/service/adu",
         submenu: [
           { label: "Washington, DC", href: "/service/adu/washington-dc" },
+          { label: "Bethesda, MD", href: "/service/adu/bethesda-md" },
+          { label: "Cabin John, MD", href: "/service/adu/cabin-john-md" },
           { label: "Rockville, MD", href: "/service/adu/rockville-md" },
           { label: "Kensington, MD", href: "/service/adu/kensington-md" },
           { label: "Potomac, MD", href: "/service/adu/potomac-md" },
@@ -178,8 +181,9 @@ export const headerMenu = [
       { 
         label: "Home Additions", 
         href: "/service/home-additions",
-        submenu: [
-          { label: "Washington, DC", href: "/service/home-additions/washington-dc" },
+         submenu: [
+           { label: "Bethesda, MD", href: "/service/home-additions/bethesda-md" },
+           { label: "Washington, DC", href: "/service/home-additions/washington-dc" },
           { label: "Rockville, MD", href: "/service/home-additions/rockville-md" },
           { label: "Potomac, MD", href: "/service/home-additions/potomac-md" },
           { label: "Wheaton, MD", href: "/service/home-additions/wheaton-md" },

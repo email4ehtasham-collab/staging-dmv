@@ -69,7 +69,7 @@ const NorthBethesdaMD = () => {
                     <div className="banner">
                         <div className="icon">🛡️</div>
                         <div>
-                            <h3>Fence Installation Built for North Bethesda's Larger Lots & Estate Properties</h3>
+                            <h2 className="h3">Fence Installation Built for North Bethesda's Larger Lots & Estate Properties</h2>
                             <p>North Bethesda is known for larger residential properties, mature landscaping, wooded lots, pools and custom homes where fence installation often involves significantly more planning than a simple backyard perimeter. DMV General Contracting Group installs fencing for privacy, security, pets, pool safety and property definition — with solutions selected around the home's architecture, lot conditions, terrain and neighborhood requirements.</p>
                         </div>
                     </div>
@@ -266,13 +266,13 @@ const NorthBethesdaMD = () => {
                         <h2>Explore Our Other Services in North Bethesda, MD</h2>
                         <ul>
                             <li><Link href="/service/home-additions/north-bethesda-md">Home Additions in North Bethesda, MD</Link></li>
-                            <li><Link href="/service/kitchen-remodeling/north-bethesda-md">Kitchen Remodeling in North Bethesda, MD</Link></li>
+                            <li>Kitchen Remodeling in North Bethesda, MD</li>
                             <li><Link href="/service/bathroom-remodeling/north-bethesda-md">Bathroom Remodeling in North Bethesda, MD</Link></li>
                             <li><Link href="/service/basement-remodeling/north-bethesda-md">Basement Remodeling in North Bethesda, MD</Link></li>
                             <li><Link href="/service/design-build/north-bethesda-md">Design-Build Contractor in North Bethesda, MD</Link></li>
                             <li><Link href="/service/decks/north-bethesda-md">Decks & Porches in North Bethesda, MD</Link></li>
                             <li><Link href="/service/concrete/north-bethesda-md">Concrete Services in North Bethesda, MD</Link></li>
-                            <li><Link href="/service/siding-installation/north-bethesda-md">Siding Installation in North Bethesda, MD</Link></li>
+                            <li>Siding Installation in North Bethesda, MD</li>
                         </ul>
                     </div>
 

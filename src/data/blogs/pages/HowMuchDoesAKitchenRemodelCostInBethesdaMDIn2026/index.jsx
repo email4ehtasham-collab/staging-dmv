@@ -1,4 +1,5 @@
 "use client";
+import ResponsiveImage from "@/components/Common/ResponsiveImage";
 import Link from "next/link";
 import { Accordion } from "react-bootstrap";
 
@@ -18,7 +19,7 @@ function TopHomeRemodelingTrendsHomeownersShouldFollow() {
                 How Much Does a Kitchen Remodel Cost in Bethesda, MD, in 2026?
             </h1>
             <div className="mb-3 image-holder main-image">
-                <img src="/images/blogs/how-much-does-a-kitchen-remodel-cost-in-bethesda-md-in-2026/image.jpg" alt="Kitchen Remodel Cost in Bethesda, MD, in 2026" />
+                <ResponsiveImage src="/images/blogs/how-much-does-a-kitchen-remodel-cost-in-bethesda-md-in-2026/image.webp" alt="Kitchen Remodel Cost in Bethesda, MD, in 2026" />
             </div>
 
             <p>Most homeowners start planning a kitchen renovation by browsing photos online. That is the wrong first step. Are you also thinking about upgrading your kitchen this year? Well, make sure you stay informed before you get started. The most essential thing is understanding the actual cost of kitchen remodeling in Bethesda, MD, in 2026. You must know what this project actually costs in this specific market beforehand. </p>

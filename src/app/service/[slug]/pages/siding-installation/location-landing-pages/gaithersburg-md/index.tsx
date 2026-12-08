@@ -64,7 +64,7 @@ const GaithersburgMD = () => {
                 <div className="banner">
                     <div className="icon">🏛️</div>
                     <div>
-                        <h3>Gaithersburg Is the Only MoCo Market Split Between Two Permitting Authorities — and Two HOA-Governed New Urbanism Communities — Which Is Why Local Jurisdiction Knowledge Matters More Here Than Almost Anywhere Else in the County</h3>
+                        <h2 className="h3">Gaithersburg Is the Only MoCo Market Split Between Two Permitting Authorities — and Two HOA-Governed New Urbanism Communities — Which Is Why Local Jurisdiction Knowledge Matters More Here Than Almost Anywhere Else in the County</h2>
                         <p>Gaithersburg is one of the few incorporated cities in Montgomery County, which means some Gaithersburg addresses pull siding permits through City of Gaithersburg Permitting & Inspections at 31 South Summit Avenue, while other addresses that share the same Gaithersburg mailing address and zip code — parts of North Potomac, Darnestown, Washingtonian, and Montgomery Village — are actually unincorporated county land permitted through Montgomery County DPS instead. On top of that, Kentlands and Lakelands operate active homeowners' association architectural review boards that require siding material, profile, and color approval before any installation begins — a step that simply doesn't exist in older, non-HOA neighborhoods like Olde Towne, Diamond Farm, and Washingtonian Woods. Getting either piece wrong costs Gaithersburg homeowners weeks of delay. DMV General Contracting Group verifies which jurisdiction and which HOA rules actually apply to your specific address before a single panel goes up.</p>
                     </div>
                 </div>

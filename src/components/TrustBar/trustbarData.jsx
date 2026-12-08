@@ -5,15 +5,15 @@ const trustbarData = [
 			title: '⭐ 4.9 | 97+ Reviews',
 		},
 		{
-			image: '/images/insured-icon.png',
+			image: '/images/insured-icon.webp',
 			title: 'Licensed & Insured',
 		},
 		{
-			image: '/images/warranty-period.png',
+			image: '/images/warranty-period.webp',
 			title: '1 Year Warranty',
 		},
 		{
-			image: '/images/consulting.png',
+			image: '/images/consulting.webp',
 			title: 'Free In-Home Consultation',
 		}
 	];

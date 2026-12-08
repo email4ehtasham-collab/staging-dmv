@@ -118,7 +118,7 @@ export default function BethesdaKitchenRelatedWork() {
         <div className={styles.layout}>
           <div className={styles.header}>
             <Badge>Related Work</Badge>
-            <h2 id="related-work-title">What Else Changes When You Remodel a Bethesda Kitchen?</h2>
+            <h2 className="h2" id="related-work-title">What Else Changes When You Remodel a Bethesda Kitchen?</h2>
             <div className={styles.intro}>
               <p>
                 A kitchen remodel in Bethesda often brings related work, and each of these can be added to the same

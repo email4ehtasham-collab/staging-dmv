@@ -73,59 +73,6 @@ const RoofingGarrettParkMD = () => {
         <div className="city-service-detail-page roofing-garrett-park-md">
             <div className="container">
                 {/* SCHEMA JSON-LD */}
-                <script
-                    type="application/ld+json"
-                    dangerouslySetInnerHTML={{
-                        __html: JSON.stringify({
-                            "@context": "https://schema.org",
-                            "@graph": [
-                                {
-                                    "@type": "LocalBusiness",
-                                    "@id": "https://www.dmv-gc.com/#business",
-                                    "name": "DMV General Contracting Group LLC",
-                                    "url": "https://www.dmv-gc.com/",
-                                    "telephone": "+1-240-730-1292",
-                                    "email": "support@dmv-gc.com",
-                                    "description": "Licensed and insured general contractor providing residential roofing inspection, repair, replacement, emergency roofing and maintenance services in Garrett Park, Maryland — a National Register Historic District. Town of Garrett Park permit office at 4600 Oxford Street.",
-                                    "address": {
-                                        "@type": "PostalAddress",
-                                        "streetAddress": "11810 Grand Park Ave. Suite 500",
-                                        "addressLocality": "North Bethesda",
-                                        "addressRegion": "MD",
-                                        "postalCode": "20852",
-                                        "addressCountry": "US"
-                                    },
-                                    "areaServed": { "@type": "City", "name": "Garrett Park" }
-                                },
-                                {
-                                    "@type": "Service",
-                                    "name": "Roofing Services in Garrett Park, MD",
-                                    "provider": { "@type": "LocalBusiness", "name": "DMV General Contracting Group LLC", "telephone": "+1-240-730-1292", "url": "https://www.dmv-gc.com/" },
-                                    "areaServed": { "@type": "City", "name": "Garrett Park" },
-                                    "serviceType": "Residential Roof Inspection, Repair, Replacement, Emergency Roofing and Maintenance"
-                                },
-                                {
-                                    "@type": "BreadcrumbList",
-                                    "itemListElement": [
-                                        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.dmv-gc.com/" },
-                                        { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.dmv-gc.com/services" },
-                                        { "@type": "ListItem", "position": 3, "name": "Roofing", "item": "https://www.dmv-gc.com/service/roofing" },
-                                        { "@type": "ListItem", "position": 4, "name": "Garrett Park, MD", "item": "https://www.dmv-gc.com/service/roofing/garrett-park-md" }
-                                    ]
-                                },
-                                {
-                                    "@type": "FAQPage",
-                                    "mainEntity": faqData.map(faq => ({
-                                        "@type": "Question",
-                                        "name": faq.question,
-                                        "acceptedAnswer": { "@type": "Answer", "text": faq.answer }
-                                    }))
-                                }
-                            ]
-                        })
-                    }}
-                />
-
                 {/* BREADCRUMB */}
                 <nav className="breadcrumb" aria-label="Breadcrumb">
                     <Link href="/">Home</Link><span>›</span>
@@ -335,7 +282,7 @@ const RoofingGarrettParkMD = () => {
                         <li><Link href="/service/electrical-services/garrett-park-md">Electrical Services in Garrett Park, MD</Link></li>
                         <li><Link href="/service/kitchen-remodeling/garrett-park-md">Kitchen Remodeling in Garrett Park, MD</Link></li>
                         <li><Link href="/service/bathroom-remodeling/garrett-park-md">Bathroom Remodeling in Garrett Park, MD</Link></li>
-                        <li><Link href="/service/design-build/garrett-park-md">Design-Build Contractor in Garrett Park, MD</Link></li>
+                        <li>Design-Build Contractor in Garrett Park, MD</li>
                     </ul>
                 </div>
 

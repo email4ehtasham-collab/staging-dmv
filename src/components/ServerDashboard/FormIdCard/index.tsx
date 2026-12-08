@@ -127,7 +127,7 @@ const FormIdCard: React.FC<FormIdCardProps> = ({
       </div>
 
       <div className="user-details">
-        <h6>{nameId ? nameId : 'New Form'}</h6>
+        <h3 className="h6">{nameId ? nameId : 'New Form'}</h3>
         <span className="form-tag">Lead Form</span>
       </div>
 

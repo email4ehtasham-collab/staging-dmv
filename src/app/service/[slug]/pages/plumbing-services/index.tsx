@@ -1,6 +1,8 @@
 "use client";
+import ResponsiveImage from "@/components/Common/ResponsiveImage";
 
 import NavitemActive from "@/components/Common/NavitemActive";
+import ClientReviews from "@/components/Home/ClientReviews/ClientReviews";
 import Link from "next/link";
 import { useEffect } from "react";
 import { Accordion } from "react-bootstrap";
@@ -185,7 +187,7 @@ export default function PlumbingServices({ data }) {
                     </div>
 
                     <div className="image-holder main-image">
-                        <img src={`.${data.image}`} alt={data.title}/>
+                        <ResponsiveImage src={`.${data.image}`} alt={data.title}/>
                     </div>
 
                     <div className="intro">
@@ -307,6 +309,7 @@ export default function PlumbingServices({ data }) {
                     <div className="table-responsive">
                         <div className="table-holder">
                             <table className="cost-table wh-table">
+                                <tbody>
                                 <tr>
                                 <th>Type</th>
                                 <th>Efficiency</th>
@@ -349,6 +352,7 @@ export default function PlumbingServices({ data }) {
                                 <td>$1,800 – $3,500</td>
                                 <td>Max efficiency, may qualify for tax credit</td>
                                 </tr>
+                                </tbody>
                             </table>
                         </div>
                     </div>
@@ -373,6 +377,7 @@ export default function PlumbingServices({ data }) {
                     <div className="table-responsive">
                         <div className="table-holder">
                             <table className="cost-table pipe-table">
+                                <tbody>
                                 <tr>
                                 <th>Pipe Material</th>
                                 <th>Lifespan</th>
@@ -401,6 +406,7 @@ export default function PlumbingServices({ data }) {
                                 <td>Rigid, handles high temps, good for hot water lines</td>
                                 <td>Specific applications — less common than PEX</td>
                                 </tr>
+                                </tbody>
                             </table>
                         </div>
                     </div>
@@ -463,6 +469,7 @@ export default function PlumbingServices({ data }) {
                     <div className="table-responsive">
                         <div className="table-holder">
                             <table className="cost-table remodel-table">
+                                <tbody>
                                 <tr>
                                 <th>Project Type</th>
                                 <th>Typical Plumbing Work Included</th>
@@ -491,6 +498,7 @@ export default function PlumbingServices({ data }) {
                                 <td><strong>Whole-Home Renovation</strong></td>
                                 <td>Full repipe during renovation (most cost-effective time), new fixtures throughout, water heater replacement</td>
                                 </tr>
+                                </tbody>
                             </table>
                         </div>
                     </div>
@@ -503,6 +511,7 @@ export default function PlumbingServices({ data }) {
                     <div className="table-responsive">
                         <div className="table-holder">
                             <table className="cost-table">
+                                <tbody>
                                 <tr>
                                 <th>Service</th>
                                 <th>Typical Cost Range</th>
@@ -568,6 +577,7 @@ export default function PlumbingServices({ data }) {
                                 <td>$800 – $2,000</td>
                                 <td>Unit cost additional; Bethesda's hard water makes this popular</td>
                                 </tr>
+                                </tbody>
                             </table>
                         </div>
                     </div>
@@ -577,6 +587,8 @@ export default function PlumbingServices({ data }) {
                         <p>Our licensed plumbers will assess your plumbing system and provide a detailed, no-surprise estimate — at no charge. Available 7 days a week.</p>
                         <Link href="/contact-us" className="cta-btn">Schedule Free Plumbing Estimate →</Link>
                     </div>
+
+                    <ClientReviews id="home-reviews" />
 
                     <h2>Why Choose DMV General Contracting Group for Plumbing in Bethesda</h2>
                     <p>

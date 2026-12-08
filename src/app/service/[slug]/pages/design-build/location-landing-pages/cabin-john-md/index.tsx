@@ -26,14 +26,14 @@ const CabinJohnMD = () => {
         },
         {
             question: "Does crawlspace encapsulation need to happen before a kitchen renovation in Cabin John?",
-            answer: "In most Cabin John homes with elevated crawlspace moisture — which is the majority — yes. Encapsulation before kitchen flooring installation prevents the flooring failure that occurs when moisture from below affects a new floor installed over an unaddressed crawlspace. The encapsulation scope is typically $8,000–$25,000 depending on the crawlspace size and system design. That investment protects the kitchen renovation investment above it — a kitchen that costs $45,000–$90,000 is worth protecting with the precondition scope that makes it durable. DMV-GC Group presents encapsulation recommendations based on what we find at the consultation, not as a default upsell."
+            answer: "In most Cabin John homes with elevated crawlspace moisture — which is the majority — yes. Encapsulation before kitchen flooring installation prevents the flooring failure that occurs when moisture from below affects a new floor installed over an unaddressed crawlspace. The encapsulation scope is typically $8,000–$25,000 depending on the crawlspace size and system design. That investment protects the kitchen renovation investment above it — a kitchen that costs $45,000–$90,000 is worth protecting with the precondition scope that makes it durable. DMV General Contracting Group presents encapsulation recommendations based on what we find at the consultation, not as a default upsell."
         },
         {
             question: "How much does a design-build renovation cost in Cabin John, MD?",
             answer: "Design-build costs in Cabin John depend on scope. Crawlspace encapsulation runs $8,000–$25,000+. Kitchen remodels run $32,000–$98,000+. Bathroom renovations run $22,000–$70,000+. Open-concept conversions run $18,000–$55,000+. Rear additions range from $115,000–$360,000+. ADU construction runs $70,000–$250,000+. Whole-home renovations range from $130,000–$430,000+. Design, structural engineering, moisture assessment, and MoCo DPS permit processing are all included."
         },
         {
-            question: "Is DMV-GC Group licensed for design-build in Cabin John, MD?",
+            question: "Is DMV General Contracting Group licensed for design-build in Cabin John, MD?",
             answer: "Yes. DMV General Contracting Group holds Maryland MHIC license #156178 — required for all home improvement and construction work in Cabin John, which is unincorporated Montgomery County served by MoCo DPS at 2425 Reedie Drive, Wheaton. Fully bonded, comprehensive general liability and workers' compensation coverage, and a 1-year workmanship warranty on every Cabin John design-build project."
         }
     ];
@@ -64,7 +64,7 @@ const CabinJohnMD = () => {
                 <div className="banner">
                     <div className="icon">🌿</div>
                     <div>
-                        <h3>Cabin John Sits Between the C&O Canal and Cabin John Creek — and That Location Gives It the Highest Crawlspace Moisture Conditions in Montgomery County. Every Design-Build Project Here Starts With a Moisture Assessment, Not a Floor Plan</h3>
+                        <h2 className="h3">Cabin John Sits Between the C&O Canal and Cabin John Creek — and That Location Gives It the Highest Crawlspace Moisture Conditions in Montgomery County. Every Design-Build Project Here Starts With a Moisture Assessment, Not a Floor Plan</h2>
                         <p>Cabin John is one of the most distinctive and tightly-knit communities in Montgomery County — a small enclave of 1930s–1960s cottages, colonials, and Cape Cods nestled between the C&O Canal National Historical Park to the south and Cabin John Creek to the east. The same geography that makes Cabin John exceptional — mature tree canopy, creek-side proximity, canal corridor access — creates the highest sustained crawlspace moisture conditions in the county. The C&O Canal maintains a permanent water table influence throughout the Cabin John floodplain, and Cabin John Creek's drainage basin keeps soil moisture elevated year-round in ways that Bethesda, Rockville, and Silver Spring homes simply do not experience. For Cabin John homeowners planning design-build renovations, this is not a minor footnote — it is the first thing that must be assessed. Flooring specification, subfloor condition, addition foundation design, and basement waterproofing decisions all depend on the moisture conditions specific to your Cabin John property. DMV General Contracting Group walks the crawlspace at the free consultation for every Cabin John project. We assess moisture before we design anything. The floor plan comes second. The moisture reality comes first.</p>
                     </div>
                 </div>
@@ -134,7 +134,7 @@ const CabinJohnMD = () => {
                 <div className="author-box">
                     <div className="author-avatar">🌿</div>
                     <div className="author-info">
-                        <h4>About DMV-GC Group — Cabin John's Design-Build Contractor</h4>
+                        <h3 className="h4">About DMV-GC Group — Cabin John's Design-Build Contractor</h3>
                         <p>DMV General Contracting Group holds Maryland MHIC license #156178 and operates from North Bethesda — adjacent to Cabin John on the MacArthur Boulevard corridor. We have completed kitchen remodels, bathroom renovations, flooring installations, rear additions, ADU constructions, and whole-home renovations throughout Cabin John's cottage and colonial neighborhoods. We walk the crawlspace at every Cabin John consultation. We assess moisture before specifying flooring. We design addition foundations that manage the moisture conditions rather than inherit them. We file with MoCo DPS at 2425 Reedie Drive for all permit-required scope. One firm, one contract, moisture-first — every Cabin John project.</p>
                         <div className="author-creds">
                             <span className="cred">MHIC #156178</span>

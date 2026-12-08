@@ -1,13 +1,18 @@
+import ResponsiveImage from "@/components/Common/ResponsiveImage";
 import { notFound } from "next/navigation";
 import { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo/resolve";
 import ServiceData from "@/data/services/ServiceData";
 import NavitemActive from "@/components/Common/NavitemActive";
+import ClientReviews from "@/components/Home/ClientReviews/ClientReviews";
 import getDynamicComponent from "../getDynamicComponent";
 
 import OurValues from "@/components/OurValues";
 import StarsIcon from '@/assets/stars.svg';
 
 import styles from "./style.module.scss";
+import PageSchema from "@/components/Schema/PageSchema";
+import { withOgImage } from "@/data/seo/ogImages";
 
 export function generateStaticParams() {
     return ServiceData.map((service) => ({ slug: service.slug }));
@@ -23,14 +28,14 @@ export async function generateMetadata(
     (s) => s.slug === slug
   );
 
-  return {
+  return pageMetadata(`/service/${slug}`, {
     title: service?.meta_title || "Service",
     description: service?.meta_description || "",
     
     alternates: {
         canonical: `/service/${slug}`,
     },
-  };
+  }).then((metadata) => withOgImage(metadata, `/service/${slug}`));
 
 }
 
@@ -46,40 +51,47 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         const DynamicComponent = getDynamicComponent(slug);
 
         if (DynamicComponent) {
-            return <DynamicComponent data={service} />;
+            return (
+                <>
+                    <PageSchema path={`/service/${slug}`} />
+                    <DynamicComponent data={service} />
+                </>
+            );
         }
     }
 
     return (
         <main className="page-wrapper">
+            <PageSchema path={`/service/${slug}`} />
             <NavitemActive nav="service" />
             <div className="container">
-                <h3 className="section-title mb-2">
+                <h1 className="section-title mb-2 h3">
                     <div className={'stars-icon'}>
                         <StarsIcon />
                     </div>
                     {service.title}
-                </h3>
+                </h1>
 
                 <p>{service.desc}</p>
                 <p>{service.desc_dt_1}</p>
 
                 <div className={`image-holder ${styles["main-image"]}`}>
-                    <img
+                    <ResponsiveImage
                     src={service.image.replace(/^\./, "")}
                     alt={service.imageAlt || service.title}
+                    priority
                     />
                 </div>
 
-                <h3 className="mt-5 mb-4">
+                <h2 className="mt-5 mb-4 h3">
                     {service.points_main_title}
-                </h3>
+                </h2>
 
                 {service.points_items?.map((item, index) => (
                     <div className="desc-item" key={index}>
-                    <h5 className={styles["desc-item--title"]}>
+                    <h3 className={`${styles["desc-item--title"]} h5`}>
                         {item.point_title}
-                    </h5>
+                    </h3>
                     <p className="mb-4">
                         {item.point_desc}
                     </p>
@@ -89,6 +101,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
 
             </div>
             <OurValues />
+            <ClientReviews id="home-reviews" />
         </main>
     );
 }

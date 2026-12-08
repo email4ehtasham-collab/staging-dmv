@@ -21,7 +21,7 @@ const NorthBethesdaMD = () => {
         },
         {
             question: "Is DMV General Contracting Group local to North Bethesda?",
-            answer: "Yes — DMV General Contracting Group is headquartered at 11810 Grand Park Ave, Suite 500, North Bethesda, MD 20852. We are based in North Bethesda, file permits at MoCo DPS daily, and are familiar with every neighborhood and housing era in the community. When you hire DMV General Contracting Group for a North Bethesda addition, you are hiring your neighbor."
+            answer: "Yes — DMV General Contracting Group is headquartered at 11810 Grand Park Ave #500, North Bethesda, MD 20852. We are based in North Bethesda, file permits at MoCo DPS daily, and are familiar with every neighborhood and housing era in the community. When you hire DMV General Contracting Group for a North Bethesda addition, you are hiring your neighbor."
         },
         {
             question: "Do older North Bethesda ranches need electrical upgrades for a home addition?",
@@ -80,7 +80,7 @@ const NorthBethesdaMD = () => {
                 <div className="banner">
                     <div className="icon">🏠</div>
                     <div>
-                        <h3>North Bethesda Is Where DMV General Contracting Group Is Headquartered — and Where We Know Every Neighborhood, Every Housing Era, and Every MoCo DPS Permit Requirement That Applies to Home Additions Here</h3>
+                        <h2 className="h3">North Bethesda Is Where DMV General Contracting Group Is Headquartered — and Where We Know Every Neighborhood, Every Housing Era, and Every MoCo DPS Permit Requirement That Applies to Home Additions Here</h2>
                         <p>DMV General Contracting Group is based at 11810 Grand Park Ave, Suite 500, North Bethesda, MD 20852 — this is our home community, not a service area we drive to from another county. We know North Bethesda&apos;s housing stock in detail: the 1950s–1970s ranches in Luxmanor, Tilden Woods, and Garrett Park Estates that are the most active addition candidates in the community — undersized by today&apos;s standards, sitting on generous lots, and structurally well-suited to second-story additions that transform a single-level ranch into a full two-story home. We know the newer townhome and attached-home stock near the Pike &amp; Rose corridor and the White Flint area, where bump-outs and lower-level expansions are the more common addition scope. And we file every North Bethesda addition permit with MoCo DPS at 2425 Reedie Drive — the same permit office we use daily for projects across Montgomery County — knowing the reviewers, the submission standards, and the typical approval timeline for North Bethesda projects. If you are adding onto a North Bethesda home, you are hiring your neighbor.</p>
                     </div>
                 </div>
@@ -248,13 +248,13 @@ const NorthBethesdaMD = () => {
                     <ul>
                         <li><Link href="/service/design-build/north-bethesda-md">Design-Build Contractor in North Bethesda, MD</Link></li>
                         <li><Link href="/service/adu/north-bethesda-md">ADU Construction in North Bethesda, MD</Link></li>
-                        <li><Link href="/service/kitchen-remodeling/north-bethesda-md">Kitchen Remodeling in North Bethesda, MD</Link></li>
+                        <li>Kitchen Remodeling in North Bethesda, MD</li>
                         <li><Link href="/service/bathroom-remodeling/north-bethesda-md">Bathroom Remodeling in North Bethesda, MD</Link></li>
                         <li><Link href="/service/basement-remodeling/north-bethesda-md">Basement Remodeling in North Bethesda, MD</Link></li>
-                        <li><Link href="/service/siding-installation/north-bethesda-md">Siding Installation in North Bethesda, MD</Link></li>
+                        <li>Siding Installation in North Bethesda, MD</li>
                         <li><Link href="/service/decks/north-bethesda-md">Deck Building in North Bethesda, MD</Link></li>
                         <li><Link href="/service/flooring-remodeling/north-bethesda-md">Flooring Installation in North Bethesda, MD</Link></li>
-                        <li><Link href="/service/carpet-installation/north-bethesda-md">Carpet Installation in North Bethesda, MD</Link></li>
+                        <li>Carpet Installation in North Bethesda, MD</li>
                     </ul>
                 </div>
 

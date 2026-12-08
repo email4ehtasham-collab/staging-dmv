@@ -106,7 +106,7 @@ export default function BethesdaKitchenCostDrivers() {
                 <span className={styles.iconBox}>{driver.icon}</span>
                 <span className={styles.step}>{String(index + 1).padStart(2, "0")}</span>
               </div>
-              <h3 className={styles.cardTitle}>{driver.title}</h3>
+              <h3 className={`${styles.cardTitle} h3`}>{driver.title}</h3>
               <p className={styles.cardText}>{driver.text}</p>
             </article>
           ))}

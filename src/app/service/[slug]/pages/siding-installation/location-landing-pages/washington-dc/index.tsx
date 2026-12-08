@@ -64,7 +64,7 @@ const WashingtonDC = () => {
                 <div className="banner">
                     <div className="icon">🏛️</div>
                     <div>
-                        <h3>DC Has 54 Historic Districts Covering About 27,000 Buildings — and the Rule Most Homeowners Get Wrong Is That Standard Fiber Cement Siding Isn't Approved on Front-Facing Rowhouse Elevations in Most of Them</h3>
+                        <h2 className="h3">DC Has 54 Historic Districts Covering About 27,000 Buildings — and the Rule Most Homeowners Get Wrong Is That Standard Fiber Cement Siding Isn't Approved on Front-Facing Rowhouse Elevations in Most of Them</h2>
                         <p>Washington, DC's rowhouse-dominated housing stock means historic preservation review touches an enormous share of the city — 54 designated historic districts cover roughly 27,000 buildings, and exterior work on any of them, including siding replacement, generally needs sign-off from the DC Historic Preservation Office (HPO) or the Historic Preservation Review Board (HPRB) before the Department of Buildings will issue a permit. The detail that catches homeowners off guard: based on documented HPO staff guidance, standard fiber-cement products like James Hardie have not been approved for a historic rowhouse's front-facing elevation, even though they're commonly accepted on rear and side walls not visible from the street. Georgetown adds a further wrinkle — its historic district isn't reviewed by DC's HPRB at all, but by the US Commission of Fine Arts' Old Georgetown Board, a distinct federal process. Skipping preservation review isn't a paperwork formality either: DC's 2024 Protecting Historic Homes Amendment Act allows fines up to $25,000 per violation for unpermitted historic-district work. DMV General Contracting Group checks a DC property's historic status, applicable district guidelines, and correct reviewing body before recommending a single material.</p>
                     </div>
                 </div>
@@ -332,7 +332,7 @@ const WashingtonDC = () => {
                         <li><Link href="/service/adu/washington-dc">ADU Construction in Washington, DC</Link></li>
                         <li><Link href="/service/decks/washington-dc">Deck Building in Washington, DC</Link></li>
                         <li><Link href="/service/flooring-remodeling/washington-dc">Flooring Installation in Washington, DC</Link></li>
-                        <li><Link href="/service/design-build/washington-dc">Design-Build Contractor in Washington, DC</Link></li>
+                        <li>Design-Build Contractor in Washington, DC</li>
                         <li><Link href="/service/roofing">Roofing in Washington, DC</Link></li>
                     </ul>
                 </div>

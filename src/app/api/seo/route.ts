@@ -69,7 +69,7 @@ export async function GET(request: NextRequest) {
     site,
     scripts,
     audit: db.audit,
-    storage: store.isWritable() ? "file" : "memory",
+    storage: store.name === "mongo" ? "mongo" : store.isWritable() ? "file" : "memory",
     writable: store.isWritable(),
     session: sessionFrom(user),
     limits: SEO_LIMITS,

@@ -35,7 +35,7 @@
     gap: 16px;
 
     .icon { font-size: 32px; flex-shrink: 0; margin-top: 2px; }
-    h3 { font-size: 16px; font-family: sans-serif; font-weight: 700; margin: 0 0 6px; color: #fff; }
+    h3, .h3 { font-size: 16px; font-family: sans-serif; font-weight: 700; margin: 0 0 6px; color: #fff; }
     p { font-size: 13px; color: rgba(255,255,255,0.92); margin: 0; font-family: sans-serif; line-height: 1.65; }
   }
 
@@ -51,7 +51,7 @@
     border-radius: 10px;
     border-top: 4px solid #1a6b8a;
 
-    h3 { font-size: 14px; font-family: sans-serif; font-weight: 700; margin: 0 0 4px; color: #111; }
+    h3, .h3 { font-size: 14px; font-family: sans-serif; font-weight: 700; margin: 0 0 4px; color: #111; }
     p { font-size: 12px; color: #555; margin: 0; line-height: 1.6; }
 
     .auth { font-size: 11px; font-family: sans-serif; font-weight: 700; padding: 2px 8px; border-radius: 12px; display: inline-block; margin-bottom: 8px; }
@@ -85,7 +85,7 @@
     background: #fff8f0;
     border-color: #f0cfa0;
 
-    h3 {
+    h3, .h3 {
       color: #8B4513;
     }
   }

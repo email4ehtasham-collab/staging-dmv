@@ -110,7 +110,12 @@ export default function BethesdaKitchenServices() {
             align="center"
             eyebrow={<Badge>Services</Badge>}
             title="Bethesda Kitchen Remodeling Services"
-            text="Our Bethesda kitchen remodeling team handles six kinds of projects, and each kitchen renovation in Bethesda, MD is shaped around the house it sits in:"
+            text={
+              <>
+                Our <strong>Bethesda kitchen remodeling</strong> team handles six kinds of projects, and each{" "}
+                <strong>kitchen renovation in Bethesda, MD</strong> is shaped around the house it sits in:
+              </>
+            }
           />
           <Button href="/service/kitchen-remodeling" variant="secondary" className={styles.headerButton}>
             All Kitchen Services
@@ -121,7 +126,7 @@ export default function BethesdaKitchenServices() {
           {services.map((service) => (
             <article className={styles.card} key={service.title}>
               <span className={styles.icon}>{service.icon}</span>
-              <h3 className={styles.cardTitle}>{service.title}</h3>
+              <h3 className={`${styles.cardTitle} h3`}>{service.title}</h3>
               <p className={styles.cardText}>{service.text}</p>
             </article>
           ))}

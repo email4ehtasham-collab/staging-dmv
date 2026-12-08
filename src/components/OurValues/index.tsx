@@ -14,7 +14,7 @@ const OurValues = () => {
 						</div>	
 						Core Values
 					</h3>
-					<h5 className='text-primary fw-bold'>Core Values at DMV General Contracting Group</h5>
+					<h4 className='text-primary fw-bold h5'>Core Values at DMV General Contracting Group</h4>
 					<p className='mb-1'>At our residential contracting company, our work is followed by a clear set of values that shape and determine how we approach every residential remodeling and home renovation project.</p>
 					<p>These core principles then influence our aspirations, decisions, and actions, defining the way we treat every home as our own. Also, they showcase our commitment to high-quality craftsmanship and long-term client relationships.</p>
 				</div>

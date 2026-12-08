@@ -249,7 +249,7 @@ export default function ServerDashboard() {
                                 <div className="brand-icon">D</div>
                                 <div>
                                     <span className="dashboard-kicker">DMV GC</span>
-                                    <h3 className="main-title">Dashboard</h3>
+                                    <h2 className="main-title h3">Dashboard</h2>
                                 </div>
                             </div>
                             <Dropdown align="end">

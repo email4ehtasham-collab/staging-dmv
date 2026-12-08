@@ -137,7 +137,7 @@ export default function HeaderOldDesign() {
             <Container className={`h-list justify-content-between ${styles["header-inner"]}`}>
             <Link href="/" className={styles["logo-holder"]}>
                 <Image
-                    src="/images/logo.png"
+                    src="/images/logo.webp"
                     alt="dmv gc logo"
                     width={200}
                     height={60}

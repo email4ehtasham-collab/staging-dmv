@@ -24,7 +24,7 @@
     }
 
     .banner-text {
-      h3 {
+      h3, .h3 {
         color: #fff;
         margin-bottom: 8px;
         font-size: 17px;
@@ -55,7 +55,7 @@
     border-radius: 10px;
     border-left: 4px solid var(--primary-color);
 
-    h3 {
+    h3, .h3 {
       font-size: 15px;
       margin: 0 0 6px;
       color: #333;

@@ -72,7 +72,7 @@
   .spec-box {
     background: #fff8f0;
     border-color: #f0cfa0;
-    h3 { color: #8B4513; }
+    h3, .h3 { color: #8B4513; }
   }
 
   .character-banner {
@@ -91,7 +91,7 @@
       margin-top: 2px;
     }
 
-    h3 {
+    h3, .h3 {
       font-size: 16px;
       font-family: sans-serif;
       font-weight: 700;
@@ -149,7 +149,7 @@
     border-radius: 10px;
     border-top: 4px solid #5d4037;
 
-    h3 {
+    h3, .h3 {
       font-size: 16px;
       margin: 0 0 8px;
       color: #111;
@@ -205,7 +205,7 @@
       margin-bottom: 8px;
     }
 
-    h3 {
+    h3, .h3 {
       font-size: 13px;
       font-family: sans-serif;
       font-weight: 700;
@@ -234,7 +234,7 @@
     border: 1px solid #d7ccc8;
     border-radius: 10px;
 
-    h3 {
+    h3, .h3 {
       font-size: 15px;
       font-family: sans-serif;
       margin: 0 0 6px;

@@ -68,59 +68,6 @@ const HardscapingKensingtonMD = () => {
         <div className="city-service-detail-page hardscaping-kensington-md hardscaping-page">
             <div className="container">
                 {/* SCHEMA JSON-LD */}
-                <script
-                    type="application/ld+json"
-                    dangerouslySetInnerHTML={{
-                        __html: JSON.stringify({
-                            "@context": "https://schema.org",
-                            "@graph": [
-                                {
-                                    "@type": "LocalBusiness",
-                                    "@id": "https://www.dmv-gc.com/#business",
-                                    "name": "DMV General Contracting Group LLC",
-                                    "url": "https://www.dmv-gc.com/",
-                                    "telephone": "+1-240-730-1292",
-                                    "email": "support@dmv-gc.com",
-                                    "description": "Professional hardscaping contractor serving Kensington, MD. Natural stone patios, walkways, retaining walls, and driveways for Kensington's pre-1950 bungalows, foursquares and colonials. Town of Kensington permit at 3710 Mitchell Street. Mature tree root zone assessment. Period-appropriate materials. MHIC #156178.",
-                                    "address": {
-                                        "@type": "PostalAddress",
-                                        "streetAddress": "11810 Grand Park Ave. Suite 500",
-                                        "addressLocality": "North Bethesda",
-                                        "addressRegion": "MD",
-                                        "postalCode": "20852",
-                                        "addressCountry": "US"
-                                    },
-                                    "areaServed": { "@type": "City", "name": "Kensington" }
-                                },
-                                {
-                                    "@type": "Service",
-                                    "name": "Hardscaping Services in Kensington, MD",
-                                    "provider": { "@type": "LocalBusiness", "name": "DMV General Contracting Group LLC", "telephone": "+1-240-730-1292", "url": "https://www.dmv-gc.com/" },
-                                    "areaServed": { "@type": "City", "name": "Kensington" },
-                                    "serviceType": "Hardscaping, Natural Stone Patio, Walkways, Retaining Walls, Driveway Paving, Outdoor Kitchen, Permeable Pavers"
-                                },
-                                {
-                                    "@type": "BreadcrumbList",
-                                    "itemListElement": [
-                                        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.dmv-gc.com/" },
-                                        { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.dmv-gc.com/services" },
-                                        { "@type": "ListItem", "position": 3, "name": "Hardscaping", "item": "https://www.dmv-gc.com/service/hardscaping" },
-                                        { "@type": "ListItem", "position": 4, "name": "Kensington, MD", "item": "https://www.dmv-gc.com/service/hardscaping/kensington-md" }
-                                    ]
-                                },
-                                {
-                                    "@type": "FAQPage",
-                                    "mainEntity": faqData.map(faq => ({
-                                        "@type": "Question",
-                                        "name": faq.question,
-                                        "acceptedAnswer": { "@type": "Answer", "text": faq.answer }
-                                    }))
-                                }
-                            ]
-                        })
-                    }}
-                />
-
                 {/* BREADCRUMB */}
                 <nav className="breadcrumb" aria-label="Breadcrumb">
                     <Link href="/">Home</Link><span>›</span>
@@ -358,7 +305,7 @@ const HardscapingKensingtonMD = () => {
                         <li><Link href="/service/patios/kensington-md">Patio Installation in Kensington, MD</Link></li>
                         <li><Link href="/service/fence-installation/kensington-md">Fence Installation in Kensington, MD</Link></li>
                         <li><Link href="/service/decks/kensington-md">Deck Building in Kensington, MD</Link></li>
-                        <li><Link href="/service/home-additions/kensington-md">Home Additions in Kensington, MD</Link></li>
+                        <li>Home Additions in Kensington, MD</li>
                         <li><Link href="/service/design-build/kensington-md">Design-Build Contractor in Kensington, MD</Link></li>
                         <li><Link href="/service/concrete/kensington-md">Concrete Services in Kensington, MD</Link></li>
                     </ul>

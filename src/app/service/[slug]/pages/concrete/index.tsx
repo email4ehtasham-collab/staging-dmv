@@ -1,6 +1,8 @@
 "use client";
+import ResponsiveImage from "@/components/Common/ResponsiveImage";
 
 import NavitemActive from "@/components/Common/NavitemActive";
+import ClientReviews from "@/components/Home/ClientReviews/ClientReviews";
 import Link from "next/link";
 import { useEffect } from "react";
 import { Accordion } from "react-bootstrap";
@@ -202,7 +204,7 @@ export default function Concrete({ data }) {
                     </div>
 
                     <div className="image-holder main-image">
-                        <img src={`.${data.image}`} alt={data.title}/>
+                        <ResponsiveImage src={`.${data.image}`} alt={data.title}/>
                     </div>
 
                     <div className="intro">
@@ -347,6 +349,7 @@ export default function Concrete({ data }) {
                     <div className="table-responsive">
                         <div className="table-holder">
                             <table className="cost-table comp-table">
+                                <tbody>
                                 <tr>
                                 <th>Factor</th>
                                 <th>Concrete <span className="rec">Our Top Pick</span></th>
@@ -401,6 +404,7 @@ export default function Concrete({ data }) {
                                 <td>Front yards, premium patios, high-end homes</td>
                                 <td>Large driveways where cost is the main driver</td>
                                 </tr>
+                                </tbody>
                             </table>
                         </div>
                     </div>
@@ -463,6 +467,7 @@ export default function Concrete({ data }) {
                     <div className="table-responsive">
                         <div className="table-holder">
                             <table className="cost-table">
+                                <tbody>
                                 <tr>
                                 <th>Project Type</th>
                                 <th>Cost per Sq Ft</th>
@@ -529,6 +534,7 @@ export default function Concrete({ data }) {
                                 <td>$1,500 – $4,800 (600 sq ft)</td>
                                 <td>For structurally sound concrete needing surface refresh</td>
                                 </tr>
+                                </tbody>
                             </table>
                         </div>
                     </div>
@@ -538,6 +544,8 @@ export default function Concrete({ data }) {
                         <p>We'll visit your property, assess existing conditions, measure the project area, and provide a detailed itemized estimate — at no cost and no obligation.</p>
                         <Link href="/contact-us" className="cta-btn">Schedule Free Concrete Consultation →</Link>
                     </div>
+
+                    <ClientReviews id="home-reviews" />
 
                     <h2>Why Choose DMV General Contracting Group for Concrete Work in Bethesda</h2>
                     <p>

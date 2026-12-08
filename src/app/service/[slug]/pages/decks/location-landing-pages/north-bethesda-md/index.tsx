@@ -7,186 +7,12 @@ import { useEffect } from "react";
 import { Accordion } from "react-bootstrap";
 import { useMyContext } from "@/hooks/context";
 
-const schemaJsonLd = {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "LocalBusiness",
-        "@id": "https://www.dmv-gc.com/#business",
-        "name": "DMV-GC Group",
-        "alternateName": "DMV General Contracting Group LLC",
-        "image": "https://www.dmv-gc.com/logo.png",
-        "url": "https://www.dmv-gc.com",
-        "telephone": "+12407301292",
-        "email": "support@dmv-gc.com",
-        "foundingDate": "2018",
-        "description": "Licensed deck builder headquartered in North Bethesda, MD at 11810 Grand Park Ave. Custom deck construction across all North Bethesda neighborhoods — White Flint Farm, Luxmanor, Tilden Woods, Pike District — with elevated split-level deck expertise, Montgomery County permit management, and HOA coordination where applicable.",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "11810 Grand Park Ave, Suite 500",
-          "addressLocality": "North Bethesda",
-          "addressRegion": "MD",
-          "postalCode": "20852",
-          "addressCountry": "US"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": 39.0458,
-          "longitude": -77.1139
-        },
-        "areaServed": [
-          {
-            "@type": "City",
-            "name": "North Bethesda",
-            "sameAs": "https://en.wikipedia.org/wiki/North_Bethesda,_Maryland"
-          },
-          {
-            "@type": "City",
-            "name": "Bethesda"
-          },
-          {
-            "@type": "City",
-            "name": "Rockville"
-          },
-          {
-            "@type": "City",
-            "name": "Garrett Park"
-          },
-          {
-            "@type": "City",
-            "name": "Kensington"
-          }
-        ],
-        "hasCredential": [
-          {
-            "@type": "EducationalOccupationalCredential",
-            "name": "MHIC License",
-            "credentialCategory": "Maryland Home Improvement Contractor License"
-          }
-        ],
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "97",
-          "bestRating": "5"
-        },
-        "priceRange": "$$$"
-      },
-      {
-        "@type": "Service",
-        "@id": "https://www.dmv-gc.com/service/decks/north-bethesda-md#service",
-        "serviceType": "Deck Building",
-        "name": "Deck Building in North Bethesda, MD",
-        "alternateName": [
-          "Custom Deck Construction",
-          "Split-Level Deck",
-          "Composite Deck",
-          "Elevated Deck",
-          "White Flint Deck"
-        ],
-        "provider": {
-          "@id": "https://www.dmv-gc.com/#business"
-        },
-        "areaServed": {
-          "@type": "City",
-          "name": "North Bethesda",
-          "sameAs": "https://en.wikipedia.org/wiki/North_Bethesda,_Maryland"
-        },
-        "description": "Custom deck building in North Bethesda, MD by the community's own local contractor — headquartered at 11810 Grand Park Ave. Elevated split-level decks, composite rear decks, multi-level outdoor living builds, and under-deck dry space systems across White Flint Farm, Luxmanor, Tilden Woods, and the Pike District.",
-        "offers": {
-          "@type": "Offer",
-          "priceCurrency": "USD",
-          "priceSpecification": {
-            "@type": "PriceSpecification",
-            "minPrice": "18000",
-            "maxPrice": "92000",
-            "priceCurrency": "USD"
-          }
-        }
-      },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://www.dmv-gc.com/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Services",
-            "item": "https://www.dmv-gc.com/services"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Decks",
-            "item": "https://www.dmv-gc.com/service/decks"
-          },
-          {
-            "@type": "ListItem",
-            "position": 4,
-            "name": "North Bethesda, MD",
-            "item": "https://www.dmv-gc.com/service/decks/north-bethesda-md"
-          }
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "How much does it cost to build a deck in North Bethesda, MD?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Deck construction in North Bethesda, MD typically costs between $18,000 and $92,000 depending on home type, size, material, and features. A ground-level or low-elevation deck for a ranch or townhome runs $18,000–$32,000. A composite elevated split-level deck costs $34,000–$62,000. An elevated deck with under-deck drainage system runs $44,000–$72,000. A multi-level deck with pergola and built-in features costs $55,000–$92,000. As North Bethesda's local contractor headquartered at 11810 Grand Park Ave, DMV-GC Group provides free in-home consultations with honest, itemized estimates."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is DMV-GC Group based in North Bethesda?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. DMV-GC Group is headquartered at 11810 Grand Park Ave, Suite 500, North Bethesda, MD 20852 — in the Pike District redevelopment area near the White Flint Metro station. We are North Bethesda's local licensed deck contractor, with direct familiarity with every neighborhood's housing stock, the Montgomery County permit process, and the White Flint Metro area's property market."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What deck type works best for North Bethesda's split-level homes?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "North Bethesda's 1960s–70s split-levels in White Flint Farm, Luxmanor, and surrounding neighborhoods have main living floors 4–6 feet above rear grade — creating a natural elevated rear deck connection from the living or dining room. An elevated composite or pressure-treated rear deck with stairs to the lower yard is the most functional configuration, often paired with an under-deck drainage system that converts the 4–6 feet of clearance below into a usable covered dry patio. DMV-GC Group has built elevated split-level decks throughout North Bethesda's established neighborhoods — minutes from our Grand Park Avenue office."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does DMV-GC Group handle Montgomery County deck permits for North Bethesda?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. North Bethesda is an unincorporated community in Montgomery County — all deck permits go through Montgomery County DPS. DMV-GC Group files all required building permits with structural drawings and manages all county correspondence, plan review, and inspection scheduling as a standard part of every North Bethesda deck project — from our office minutes from your home."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is DMV-GC Group licensed for deck building in North Bethesda, MD?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. DMV-GC Group holds a Maryland MHIC license — required for all home improvement and construction work in North Bethesda and Montgomery County. We are fully bonded, carry comprehensive general liability insurance and workers' compensation coverage, and provide a 1-year workmanship warranty on every deck project. As North Bethesda's local contractor, we stand behind our work in the community where we operate every day."
-            }
-          }
-        ]
-      }
-    ]
-  };
-
 const faqData = [
   { eventKey: "0", question: "How much does it cost to build a deck in North Bethesda, MD?", answer: "Deck construction in North Bethesda typically costs $18,000–$92,000 depending on home type, size, material, and features. A compact Pike District townhome deck runs $18,000–$32,000. An elevated split-level deck in pressure-treated costs $26,000–$46,000. A composite elevated split-level deck runs $34,000–$62,000. Adding an under-deck drainage system brings that to $44,000–$72,000. A multi-level deck with pergola and outdoor kitchen runs $55,000–$92,000. Montgomery County permits are included in every scope. Free in-home consultations from our North Bethesda office." },
-  { eventKey: "1", question: "Is DMV-GC Group actually based in North Bethesda?", answer: "Yes. DMV-GC Group is headquartered at 11810 Grand Park Ave, Suite 500, North Bethesda, MD 20852 — in the Pike District, steps from the White Flint Metro. We are not a contractor commuting from another county. We are North Bethesda's local licensed deck contractor with direct familiarity with White Flint Farm, Luxmanor, Tilden Woods, and the Pike District — and the Montgomery County DPS permit process that governs every deck project here." },
-  { eventKey: "2", question: "What is an under-deck drainage system and is it worth adding in North Bethesda?", answer: "An under-deck drainage system is a waterproof ceiling installed beneath an elevated deck that channels rain through gutters and downspouts — converting the under-deck area from a wet, muddy space to a functional covered outdoor room. For North Bethesda's split-levels with 4–6 feet of clearance beneath the elevated deck, this is consistently the most popular add-on. At $9,000–$18,000 additional, it adds a second fully usable outdoor zone without consuming any extra yard footprint — one of the best dollar-per-square-foot outdoor investments available in North Bethesda. DMV-GC Group integrates under-deck system design into new deck builds from the first drawing, and can also retrofit to existing elevated decks." },
-  { eventKey: "3", question: "Does DMV-GC Group handle Montgomery County deck permits for North Bethesda?", answer: "Yes. North Bethesda is in unincorporated Montgomery County — all deck permits go through Montgomery County DPS. DMV-GC Group files all required building permits with complete structural drawings and manages all county correspondence, plan review, and inspection scheduling from our North Bethesda office. Homeowners never need to contact the county directly for any part of the permit process." },
-  { eventKey: "4", question: "Is DMV-GC Group licensed for deck building in North Bethesda, MD?", answer: "Yes. DMV-GC Group holds a Maryland MHIC license — required for all home improvement and construction work in North Bethesda and Montgomery County. We employ licensed electricians and plumbers in-house, are fully bonded, carry comprehensive general liability insurance and workers' compensation coverage, and provide a 1-year workmanship warranty on every deck project. As the community's local contractor, we stand behind our work in the neighborhood where we operate every day." }
+  { eventKey: "1", question: "Is DMV General Contracting Group actually based in North Bethesda?", answer: "Yes. DMV General Contracting Group is headquartered at 11810 Grand Park Ave #500, North Bethesda, MD 20852 — in the Pike District, steps from the White Flint Metro. We are not a contractor commuting from another county. We are North Bethesda's local licensed deck contractor with direct familiarity with White Flint Farm, Luxmanor, Tilden Woods, and the Pike District — and the Montgomery County DPS permit process that governs every deck project here." },
+  { eventKey: "2", question: "What is an under-deck drainage system and is it worth adding in North Bethesda?", answer: "An under-deck drainage system is a waterproof ceiling installed beneath an elevated deck that channels rain through gutters and downspouts — converting the under-deck area from a wet, muddy space to a functional covered outdoor room. For North Bethesda's split-levels with 4–6 feet of clearance beneath the elevated deck, this is consistently the most popular add-on. At $9,000–$18,000 additional, it adds a second fully usable outdoor zone without consuming any extra yard footprint — one of the best dollar-per-square-foot outdoor investments available in North Bethesda. DMV General Contracting Group integrates under-deck system design into new deck builds from the first drawing, and can also retrofit to existing elevated decks." },
+  { eventKey: "3", question: "Does DMV General Contracting Group handle Montgomery County deck permits for North Bethesda?", answer: "Yes. North Bethesda is in unincorporated Montgomery County — all deck permits go through Montgomery County DPS. DMV General Contracting Group files all required building permits with complete structural drawings and manages all county correspondence, plan review, and inspection scheduling from our North Bethesda office. Homeowners never need to contact the county directly for any part of the permit process." },
+  { eventKey: "4", question: "Is DMV General Contracting Group licensed for deck building in North Bethesda, MD?", answer: "Yes. DMV General Contracting Group holds a Maryland MHIC license — required for all home improvement and construction work in North Bethesda and Montgomery County. We employ licensed electricians and plumbers in-house, are fully bonded, carry comprehensive general liability insurance and workers' compensation coverage, and provide a 1-year workmanship warranty on every deck project. As the community's local contractor, we stand behind our work in the neighborhood where we operate every day." }
 ];
 
 export default function DecksNorthBethesdaMD() {
@@ -247,9 +73,9 @@ export default function DecksNorthBethesdaMD() {
               🏠
             </div>
             <div>
-              <h3>
+              <h2 className="h3">
                 DMV-GC Group Is North Bethesda&apos;s Own Deck Contractor — Headquartered at 11810 Grand Park Ave, Suite 500
-              </h3>
+              </h2>
               <p>
                 When you hire DMV-GC Group for a North Bethesda deck project, you&apos;re hiring the team that works here every day — headquartered in the Pike District, steps from the White Flint Metro station. We know every North Bethesda neighborhood&apos;s housing stock from the inside: the 1960s–70s split-levels of White Flint Farm and Luxmanor, the colonials of Tilden Woods, the townhomes of the Pike District redevelopment corridor. We know the Montgomery County permit process and can schedule consultations faster, respond to mid-project questions sooner, and follow up on punch list items the same day — because our office is minutes from your home, not an hour away.
               </p>
@@ -360,9 +186,9 @@ export default function DecksNorthBethesdaMD() {
               🏠
             </div>
             <div className="author-info">
-              <h4>
+              <h3 className="h4">
                 About DMV-GC Group — North Bethesda&apos;s Local Licensed Deck Contractor
-              </h4>
+              </h3>
               <p>
                 DMV-GC Group is headquartered at 11810 Grand Park Ave, Suite 500, North Bethesda, MD 20852 — in the Pike District, steps from White Flint Metro. We have built decks, converted basements to ADUs, remodeled kitchens and bathrooms, and completed whole-home renovations throughout every North Bethesda neighborhood. Our team knows the split-level housing stock of White Flint Farm and Luxmanor, the colonial configurations of Tilden Woods, the compact lower-level footprints of Pike District townhomes, and the Montgomery County DPS permit process that governs every North Bethesda deck project. Maryland MHIC licensed. 1-year workmanship warranty on every project.
               </p>
@@ -1000,9 +826,7 @@ export default function DecksNorthBethesdaMD() {
             </h2>
             <ul>
               <li>
-                <Link href="/service/kitchen-remodeling/north-bethesda-md">
-                  Kitchen Remodeling in North Bethesda, MD
-                </Link>
+                Kitchen Remodeling in North Bethesda, MD
               </li>
               <li>
                 <Link href="/service/bathroom-remodeling">
@@ -1052,7 +876,6 @@ export default function DecksNorthBethesdaMD() {
         </div>
       </div>
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaJsonLd) }} />
     </main>
   );
 }

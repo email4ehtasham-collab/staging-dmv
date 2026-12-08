@@ -88,7 +88,7 @@ export default function BethesdaKitchenDesign() {
         <div className={styles.layoutContainer}>
           <div className={styles.subsectionHeader}>
             <span className={styles.stepNumber}>01</span>
-            <h3 className={styles.subsectionTitle}>Layout</h3>
+            <h3 className={`${styles.subsectionTitle} h3`}>Layout</h3>
           </div>
           <p className={styles.subsectionIntro}>Bethesda kitchens most often use one of these four layouts:</p>
 
@@ -96,7 +96,7 @@ export default function BethesdaKitchenDesign() {
             {layouts.map((layout) => (
               <article className={styles.layoutCard} key={layout.title}>
                 <div className={styles.floorplan}>{layout.graphic}</div>
-                <h4>{layout.title}</h4>
+                <strong className={styles.layoutTitle}>{layout.title}</strong>
                 <p>{layout.text}</p>
               </article>
             ))}

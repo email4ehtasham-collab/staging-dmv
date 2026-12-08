@@ -1,4 +1,5 @@
 "use client";
+import ResponsiveImage from "@/components/Common/ResponsiveImage";
 
 import Link from "next/link";
 
@@ -12,14 +13,14 @@ function Card({ image, title, description, slug,  }) {
   return (
     <div id={slug} className={styles["blog-card"]}>
         <div className={`image-holder ${styles["blog-image"]}`}>
-            <img src={image} alt={title} />
+            <ResponsiveImage src={image} alt={title} />
         </div>
         <div className='grid' data-gap="10" grid-item-width="1/1">
-            <h4 className='font-weight-bold'>
+            <h2 className='font-weight-bold h4'>
                 <Link href={`/blog/${slug}`} >
                     {title}
                 </Link>
-            </h4>
+            </h2>
             <div className='description-holder'>
                 <p>
                     {`${description.slice(0, 250)}...`}

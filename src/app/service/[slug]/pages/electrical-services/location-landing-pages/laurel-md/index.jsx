@@ -65,7 +65,7 @@ const LaurelMD = () => {
                     <div className="banner">
                         <div className="icon">🏛️</div>
                         <div>
-                            <h3>Laurel Is a historic-area and older-home — Its 1900s–1940s Bungalows, Foursquares, and Colonial Revival Homes Carry Electrical Conditions That Require a Contractor Who Knows the Town Permit Office, EPA RRP Protocols, and How to Work Inside Historic Plaster Walls Without Destroying What Makes These Homes Worth Preserving</h3>
+                            <h2 className="h3">Laurel Is a historic-area and older-home — Its 1900s–1940s Bungalows, Foursquares, and Colonial Revival Homes Carry Electrical Conditions That Require a Contractor Who Knows the Town Permit Office, EPA RRP Protocols, and How to Work Inside Historic Plaster Walls Without Destroying What Makes These Homes Worth Preserving</h2>
                             <p>Laurel is one of the most architecturally distinctive communities in City of Laurel — a historic-area and older-home whose compact, tree-shaded streets are lined with early 20th century bungalows, craftsman foursquares, and colonial revival homes built between the 1890s and 1940s. The electrical systems in these homes reflect that age: knob-and-tube wiring routed through balloon framing, 60-amp fuse boxes that have never been updated, and original plaster walls that cannot be opened and patched like modern drywall without visible damage to the home's historic fabric. Electrical work in Laurel requires a contractor who understands all three realities simultaneously — the City of Laurel Department of Permitting Services permit office at City of Laurel Department of Permitting Services (not MoCo DPS, which cannot accept Laurel permit applications), EPA RRP lead paint compliance for the pre-1978 painted surfaces that all electrical work will disturb, and the skill to route new wiring through historic balloon-framed walls with the minimum of plaster disruption. DMV General Contracting Group brings all three to every Laurel electrical project — and files every permit at City of Laurel Department of Permitting Services, the only correct permit office for electrical work within Laurel's town limits.</p>
                         </div>
                     </div>
@@ -377,7 +377,7 @@ const LaurelMD = () => {
                         <ul>
                             <li><Link href="/service/home-additions/laurel-md">Home Additions in Laurel, MD</Link></li>
                             <li><Link href="/service/design-build/laurel-md">Design-Build Contractor in Laurel, MD</Link></li>
-                            <li><Link href="/service/kitchen-remodeling/laurel-md">Kitchen Remodeling in Laurel, MD</Link></li>
+                            <li>Kitchen Remodeling in Laurel, MD</li>
                             <li><Link href="/service/bathroom-remodeling/laurel-md">Bathroom Remodeling in Laurel, MD</Link></li>
                             <li><Link href="/service/siding-installation/laurel-md">Siding Installation in Laurel, MD</Link></li>
                             <li><Link href="/service/flooring-remodeling/laurel-md">Flooring Installation in Laurel, MD</Link></li>

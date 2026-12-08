@@ -24,7 +24,7 @@
       margin-top: 2px;
     }
 
-    h3 {
+    h3, .h3 {
       font-size: 16px;
       font-family: sans-serif;
       font-weight: 700;
@@ -63,18 +63,18 @@
       border: 2px solid #2973b0;
     }
 
-    h3 {
+    h3, .h3 {
       font-size: 15px;
       font-family: sans-serif;
       font-weight: 700;
       margin: 0 0 6px;
     }
 
-    &.upper h3 {
+    &.upper h3, &.upper .h3 {
       color: #1565c0;
     }
 
-    &.lower h3 {
+    &.lower h3, &.lower .h3 {
       color: #2973b0;
     }
 

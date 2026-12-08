@@ -7,7 +7,7 @@
         padding: 20px 22px;
         margin: 20px 0;
     }
-    .potomac-box h3 {
+    .potomac-box h3, .potomac-box .h3 {
         font-size: 16px;
         font-family: sans-serif;
         font-weight: 700;
@@ -28,7 +28,7 @@
         padding: 20px 22px;
         margin: 20px 0;
     }
-    .permit-box h3 {
+    .permit-box h3, .permit-box .h3 {
         font-size: 16px;
         font-family: sans-serif;
         font-weight: 700;
@@ -43,7 +43,6 @@
     }
 
     @media (max-width: 600px) {
-        .potomac-box,
-        .permit-box { padding: 16px 14px; }
+        .potomac-box, .permit-box { padding: 16px 14px; }
     }
 }

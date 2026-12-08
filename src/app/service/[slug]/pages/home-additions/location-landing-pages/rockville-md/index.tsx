@@ -58,7 +58,7 @@ const RockvilleMD = () => {
                 <div className="banner">
                     <div className="icon">🏘️</div>
                     <div>
-                        <h3>Dual Jurisdiction Expertise — Why It Matters for Your Rockville, MD Addition</h3>
+                        <h2 className="h3">Dual Jurisdiction Expertise — Why It Matters for Your Rockville, MD Addition</h2>
                         <p>Rockville&apos;s dual-jurisdiction permit landscape requires parcel-level confirmation — properties in King Farm, Congressional, and the City of Rockville core file with the City of Rockville at 111 Maryland Avenue, while Congressional-area parcels in unincorporated MoCo and other surrounding addresses file with MoCo DPS at 2425 Reedie Drive. Additionally, Rockville&apos;s housing stock spans two distinct eras — King Farm&apos;s 1999–2007 modern colonials and Twinbrook&apos;s 1950s–1960s split-levels and cape cods — which present different structural conditions for addition design. DMV General Contracting Group confirms Rockville permit jurisdiction by parcel at the consultation and brings appropriate structural expertise for whichever Rockville era your home represents.</p>
                     </div>
                 </div>

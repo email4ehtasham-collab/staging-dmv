@@ -27,7 +27,7 @@
     /* BANNER */
     .banner { background: linear-gradient(135deg, var(--primary-color), var(--primary-dark, #3182bd)); color: #fff; padding: 20px 26px; border-radius: 10px; margin-bottom: 32px; display: flex; align-items: flex-start; gap: 16px; }
     .banner .icon { font-size: 32px; flex-shrink: 0; margin-top: 2px; }
-    .banner h3 { font-size: 16px; font-family: sans-serif; font-weight: 700; margin: 0 0 6px; color: #fff; }
+    .banner h3, .banner .h3 { font-size: 16px; font-family: sans-serif; font-weight: 700; margin: 0 0 6px; color: #fff; }
     .banner p { font-size: 13px; color: rgba(255,255,255,0.92); margin: 0; font-family: sans-serif; line-height: 1.65; }
 
     /* INTRO */
@@ -41,15 +41,15 @@
     .trust-item span { font-size: 14px; color: #777; }
 
     /* SECTIONS */
-    h2 { font-size: 26px; font-weight: 700; color: #111; margin: 44px 0 14px; padding-bottom: 10px; border-bottom: 2px solid #cbe5fb; }
-    h3 { font-size: 19px; font-weight: 700; color: #222; margin: 28px 0 12px; }
+    h2, .h2 { font-size: 26px; font-weight: 700; color: #111; margin: 44px 0 14px; padding-bottom: 10px; border-bottom: 2px solid #cbe5fb; }
+    h3, .h3 { font-size: 19px; font-weight: 700; color: #222; margin: 28px 0 12px; }
     p { margin-bottom: 16px; color: #333; }
 
     /* SERVICE GRID */
     .service-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 16px 0 28px; }
     .service-card { background: #fafafa; border: 1px solid #e8e8e8; border-radius: 10px; padding: 20px; }
     .service-card .s-icon { font-size: 28px; margin-bottom: 10px; }
-    .service-card h3 { font-size: 16px; font-family: sans-serif; font-weight: 700; color: #111; margin: 0 0 8px; }
+    .service-card h3, .service-card .h3 { font-size: 16px; font-family: sans-serif; font-weight: 700; color: #111; margin: 0 0 8px; }
     .service-card p { font-size: 14px; color: #555; margin: 0; line-height: 1.6; }
 
     /* JURISDICTION / PERMIT GRID */
@@ -57,14 +57,14 @@
     .juris-card { padding: 20px; border-radius: 10px; border: 1px solid #e8e8e8; }
     .juris-card.city { background: #f5fbf5; border-color: #cce6cc; }
     .juris-card.moco { background: #ebf6ff; border-color: #cbe5fb; }
-    .juris-card h3 { font-size: 16px; font-family: sans-serif; font-weight: 700; margin: 0 0 6px; }
+    .juris-card h3, .juris-card .h3 { font-size: 16px; font-family: sans-serif; font-weight: 700; margin: 0 0 6px; }
     .juris-card .j-tag { display: inline-block; font-size: 11px; font-family: sans-serif; font-weight: 700; padding: 2px 8px; border-radius: 20px; background: var(--primary-color); color: #fff; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.04em; }
     .juris-card ul { margin: 0; padding: 0 0 0 18px; font-size: 13px; color: #555; line-height: 1.7; }
     .juris-card li { margin-bottom: 8px; }
 
     /* PERMIT BOX */
     .permit-box { background: #f5fbf5; border: 1px solid #cce6cc; border-radius: 10px; padding: 22px 24px; margin: 16px 0 28px; }
-    .permit-box h3 { margin: 0 0 12px; font-size: 16px; font-family: sans-serif; font-weight: 700; color: var(--primary-color); }
+    .permit-box h3, .permit-box .h3 { margin: 0 0 12px; font-size: 16px; font-family: sans-serif; font-weight: 700; color: var(--primary-color); }
     .permit-box ul { margin: 0; padding: 0 0 0 18px; font-size: 14px; color: #444; line-height: 1.8; }
     .permit-box li { margin-bottom: 10px; }
 
@@ -73,7 +73,7 @@
     .step { display: flex; gap: 16px; align-items: flex-start; padding: 18px 0; border-bottom: 1px solid #f0f0f0; }
     .step:last-child { border-bottom: none; }
     .step-num { width: 36px; height: 36px; background: var(--primary-color); color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; flex-shrink: 0; }
-    .step-content h3 { margin: 0 0 4px; font-size: 16px; font-weight: 700; color: #111; }
+    .step-content h3, .step-content .h3 { margin: 0 0 4px; font-size: 16px; font-weight: 700; color: #111; }
     .step-content p { margin: 0; font-size: 14px; color: #555; line-height: 1.6; }
 
     /* COST TABLE */
@@ -109,7 +109,7 @@
         border-radius: 50%; display: flex; align-items: center;
         justify-content: center; font-size: 22px; flex-shrink: 0;
     }
-    .author-info h4 { font-size: 15px; font-family: sans-serif; font-weight: 700; color: #111; margin: 0 0 4px; }
+    .author-info h4, .author-info .h4 { font-size: 15px; font-family: sans-serif; font-weight: 700; color: #111; margin: 0 0 4px; }
     .author-info p { font-size: 13px; color: #555; margin: 0; line-height: 1.6; font-family: sans-serif; }
     .author-creds {
         display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px;
@@ -140,7 +140,7 @@
         background: #f9f9f9; border: 1px solid #e8e8e8;
         border-radius: 8px; padding: 18px 22px; margin: 18px 0;
     }
-    .nearby-box h3 { margin: 0 0 8px; font-size: 16px; }
+    .nearby-box h3, .nearby-box .h3 { margin: 0 0 8px; font-size: 16px; }
     .nearby-box p { margin: 0; font-size: 14px; color: #555; }
     .nearby-box a { color: var(--primary-color); text-decoration: none; }
     .nearby-box a:hover { text-decoration: underline; }
@@ -154,19 +154,19 @@
     .success { background: #eafaf1; border-left: 4px solid #27ae60; padding: 14px 18px; border-radius: 0 8px 8px 0; margin: 20px 0; font-size: 14px; color: #1e5631; font-family: sans-serif; line-height: 1.6; }
     .danger-note { background: #fff0f0; border-left: 4px solid #dc2626; padding: 14px 18px; border-radius: 0 8px 8px 0; margin: 20px 0; font-size: 14px; color: #7f1d1d; font-family: sans-serif; line-height: 1.6; }
     .roi-box { background: #fefdf5; border-left: 4px solid #f59e0b; padding: 18px 22px; border-radius: 0 10px 10px 0; margin: 20px 0; border: 1px solid #fdebd0; }
-    .roi-box h3 { margin: 0 0 12px; font-size: 16px; font-family: sans-serif; font-weight: 700; color: #b45309; }
+    .roi-box h3, .roi-box .h3 { margin: 0 0 12px; font-size: 16px; font-family: sans-serif; font-weight: 700; color: #b45309; }
     .roi-box ul { margin: 0; padding: 0 0 0 18px; font-size: 14px; color: #444; line-height: 1.8; }
     .roi-box li { margin-bottom: 12px; }
     .split-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 16px 0 28px; }
     .split-card { padding: 20px; border-radius: 10px; }
     .split-card.challenge { background: #fff0f0; border: 1px solid #fecaca; }
     .split-card.solution { background: #f0fdf4; border: 1px solid #bbf7d0; }
-    .split-card h3 { margin: 0 0 10px; font-size: 15px; font-family: sans-serif; font-weight: 700; }
+    .split-card h3, .split-card .h3 { margin: 0 0 10px; font-size: 15px; font-family: sans-serif; font-weight: 700; }
     .split-card ul { margin: 0; padding: 0 0 0 18px; font-size: 13px; color: #444; line-height: 1.7; }
 
     /* CTA BANNER */
     .cta-banner { background: var(--primary-color); color: #fff; padding: 28px 32px; border-radius: 10px; margin: 36px 0; text-align: center; }
-    .cta-banner h2 { color: #fff; border: none; font-size: 22px; margin: 0 0 8px; }
+    .cta-banner h2, .cta-banner .h2 { color: #fff; border: none; font-size: 22px; margin: 0 0 8px; }
     .cta-banner p { color: rgba(255,255,255,0.88); margin: 0 0 18px; font-size: 15px; }
     .cta-btn { display: inline-block; background: #fff; color: var(--primary-color); padding: 12px 28px; border-radius: 6px; font-weight: 700; font-size: 15px; text-decoration: none; margin: 4px; }
     .cta-btn.outline {
@@ -176,13 +176,13 @@
 
     /* INTERNAL LINKS */
     .internal-links { margin: 32px 0; }
-    .internal-links h2 { font-size: 18px; font-weight: 700; margin-bottom: 12px; }
+    .internal-links h2, .internal-links .h2 { font-size: 18px; font-weight: 700; margin-bottom: 12px; }
     .internal-links ul { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
     .internal-links li a { color: var(--primary-color); text-decoration: none; font-size: 14px; font-weight: 500; }
     .internal-links li a:hover { text-decoration: underline; }
 
-    h2.accordion-header { margin: 0; border: 0; padding-bottom: 0; }
-    h3.accordion-header { margin: 0; border: 0; padding-bottom: 0; }
+    h2.accordion-header, .h2.accordion-header { margin: 0; border: 0; padding-bottom: 0; }
+    h3.accordion-header, .h3.accordion-header { margin: 0; border: 0; padding-bottom: 0; }
 
     @media (max-width: 1024px) {
         .trust-bar { grid-template-columns: 1fr 1fr; }

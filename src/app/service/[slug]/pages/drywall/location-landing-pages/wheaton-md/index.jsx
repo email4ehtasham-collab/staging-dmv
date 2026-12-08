@@ -64,7 +64,7 @@ const WheatonMD = () => {
                     <div className="banner">
                         <div className="icon">🏡</div>
                         <div>
-                            <h3>Drywall Services Designed for Wheaton Homes & Remodeling Projects</h3>
+                            <h2 className="h3">Drywall Services Designed for Wheaton Homes & Remodeling Projects</h2>
                             <p>Wheaton has a mix of established homes, additions, remodels and renovation projects. DMV General Contracting Group provides drywall work that can stand alone or be coordinated with larger remodeling projects, including kitchens, bathrooms, basements, additions and whole-home renovations.</p>
                         </div>
                     </div>

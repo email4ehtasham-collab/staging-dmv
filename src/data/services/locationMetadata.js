@@ -1,11 +1,23 @@
 const locationMetadata = {
+    "adu/bethesda-md": {
+        title: "ADU Builder in Bethesda, MD | DMV General Contracting",
+        description: "Licensed ADU builder in Bethesda, MD. Detached cottages, basement units, garage conversions and in-law suites. DHCA license and Montgomery County permits handled. Free feasibility check.",
+    },
+    "adu/cabin-john-md": {
+        title: "ADU Builder in Cabin John, MD | DMV General Contracting",
+        description: "Licensed ADU builder in Cabin John, MD. Detached cottages, basement apartments, garage conversions and in-law suites under Montgomery County rules. Free feasibility check.",
+    },
     "kitchen-remodeling/bethesda-md": {
-        title: "Kitchen Remodeling in Bethesda, MD | Licensed Kitchen Contractor | DMV General Contracting Group",
-        description: "Licensed kitchen remodeling contractor in Bethesda, MD. Full gut renovations, custom cabinets, countertops, layout changes and permits handled in-house. MHIC #156178. Call (240) 730-1292.",
+        title: "Kitchen Remodeling in Bethesda, MD | DMV General Contracting",
+        description: "Bethesda kitchen remodeling from $35,000–$75,000 for most mid-range jobs. Kitchen remodeling in Bethesda, MD with design, permits and a 1-year warranty.",
     },
     "bathroom-remodeling/bethesda-md": {
-        title: "Bathroom Remodeling Bethesda MD | Bethesda Bathroom Remodeling",
-        description: "Bathroom remodeling in Bethesda, MD: primary baths, walk-in showers, tub-to-shower conversions and powder rooms. Costs, permits and timelines.",
+        title: "Bathroom Remodeling Bethesda MD | DMV General Contracting",
+        description: "Bethesda bathroom remodeling from $25,000–$45,000 for a full remodel. Bathroom remodeling in Bethesda, MD with design, permits and a 1-year warranty.",
+    },
+    "basement-remodeling/bethesda-md": {
+        title: "Basement Remodeling Bethesda MD | DMV General Contracting",
+        description: "Bethesda basement finishing from $30–$85 per sq ft, $30,000–$90,000 for most jobs. Basement remodeling in Bethesda, MD with permits and a 1-year warranty.",
     },
     "junk-removal/bethesda-md": {
         title: "Junk Removal Services in Bethesda, MD | DMV General Contracting Group",
@@ -166,6 +178,10 @@ const locationMetadata = {
     "carpet-installation/laurel-md": {
         title: "Carpet Installation & Replacement in Laurel, MD | Colonial, Townhome & Basement Carpet Contractor | DMV General Contracting Group",
         description: "Expert carpet installation & replacement in Laurel, MD. Premium nylon, triexta & wool carpet for Laurel's colonials, townhomes & finished basements across City of Laurel, MoCo & PG County. No permit required for carpet. MHIC licensed. 4.9★ rated. Free estimate. Call +1 240-730-1292!",
+    },
+    "home-additions/bethesda-md": {
+        title: "Home Additions in Bethesda, MD | DMV General Contracting",
+        description: "Bethesda home addition contractor for second stories, bump-outs and suites. Home additions in Bethesda, MD cost $200–$400 per sq ft, permits included.",
     },
     "home-additions/cabin-john-md": {
         title: "Home Additions in Cabin John, MD | Licensed Addition Contractor | DMV General Contracting Group",

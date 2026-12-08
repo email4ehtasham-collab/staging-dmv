@@ -65,7 +65,7 @@ const KensingtonMD = () => {
                     <div className="banner">
                         <div className="icon">🏚️</div>
                         <div>
-                            <h3>Kensington's Pre-1950 Housing Stock Carries Electrical Conditions That Generic Contractors Are Not Prepared For — Knob-and-Tube Wiring, 60A Fuse Boxes, Federal Pacific Panels, Aluminum Branch Circuits, and Lead Paint That Makes Every Wall Penetration an EPA RRP Event</h3>
+                            <h2 className="h3">Kensington's Pre-1950 Housing Stock Carries Electrical Conditions That Generic Contractors Are Not Prepared For — Knob-and-Tube Wiring, 60A Fuse Boxes, Federal Pacific Panels, Aluminum Branch Circuits, and Lead Paint That Makes Every Wall Penetration an EPA RRP Event</h2>
                             <p>Kensington is one of the oldest incorporated municipalities in Montgomery County — and its housing stock reflects that history. A meaningful portion of Kensington homes were built between the 1900s and 1950s, when knob-and-tube wiring was the standard and electrical service was sized for a fraction of what today's households demand. Many of these homes have had partial electrical updates over the decades — some rooms rewired, others left with original knob-and-tube — creating hybrid systems where the active wiring type is not always obvious without a full assessment. Kensington's pre-1978 homes also frequently have lead paint on walls, trim, and ceilings, meaning that any electrical work requiring wall penetrations or box installations must comply with EPA RRP (Renovation, Repair and Painting) rules — a requirement that many electricians skip, leaving Kensington homeowners with undisclosed lead exposure liability. DMV General Contracting Group is EPA RRP certified, experienced with Kensington's hybrid old-home wiring conditions, and files all electrical permits at the correct office: the Town of Kensington at 3710 Mitchell Street — not MoCo DPS, which is the wrong permit authority for Kensington and will not accept Kensington permit applications.</p>
                         </div>
                     </div>
@@ -391,10 +391,10 @@ const KensingtonMD = () => {
                     <div className="internal-links">
                         <h2>Explore Our Other Services in Kensington, MD</h2>
                         <ul>
-                            <li><Link href="/service/home-additions/kensington-md">Home Additions in Kensington, MD</Link></li>
+                            <li>Home Additions in Kensington, MD</li>
                             <li><Link href="/service/design-build/kensington-md">Design-Build Contractor in Kensington, MD</Link></li>
                             <li><Link href="/service/kitchen-remodeling/kensington-md">Kitchen Remodeling in Kensington, MD</Link></li>
-                            <li><Link href="/service/bathroom-remodeling/kensington-md">Bathroom Remodeling in Kensington, MD</Link></li>
+                            <li>Bathroom Remodeling in Kensington, MD</li>
                             <li><Link href="/service/basement-remodeling/kensington-md">Basement Remodeling in Kensington, MD</Link></li>
                             <li><Link href="/service/siding-installation/kensington-md">Siding Installation in Kensington, MD</Link></li>
                             <li><Link href="/service/flooring-remodeling/kensington-md">Flooring Installation in Kensington, MD</Link></li>

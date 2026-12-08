@@ -59,7 +59,7 @@ const GarrettParkMD = () => {
                 <div className="banner">
                     <div className="icon">🏘️</div>
                     <div>
-                        <h3>Historic District Addition Expertise — Why It Matters for Your Garrett Park, MD Addition</h3>
+                        <h2 className="h3">Historic District Addition Expertise — Why It Matters for Your Garrett Park, MD Addition</h2>
                         <p>Garrett Park is a National Register Historic District — and home additions here require a contractor who understands what that means for exterior design, permit filing, and material selection. The Town of Garrett Park issues its own building permits at 4600 Oxford Street — not MoCo DPS at 2425 Reedie Drive. While the National Register designation does not technically prohibit exterior additions, it creates a strong community expectation that additions respect the original architectural vocabulary of the neighborhood&apos;s 1900s–1940s bungalows, cottages, and colonial revivals. An addition that is visually incompatible with the Garrett Park streetscape affects property value in a community that prices historic character measurably. DMV General Contracting Group designs Garrett Park additions to be contextually appropriate — in scale, material, and roofline — while delivering the modern interior spaces homeowners need.</p>
                     </div>
                 </div>
@@ -144,7 +144,7 @@ const GarrettParkMD = () => {
                 <div className="internal-links">
                     <h2>Explore Our Other Services in Garrett Park, MD</h2>
                     <ul>
-                        <li><Link href="/service/design-build/garrett-park-md">Design-Build Contractor in Garrett Park, MD</Link></li>
+                        <li>Design-Build Contractor in Garrett Park, MD</li>
                         <li><Link href="/service/adu/garrett-park-md">ADU Construction in Garrett Park, MD</Link></li>
                         <li><Link href="/service/kitchen-remodeling/garrett-park-md">Kitchen Remodeling in Garrett Park, MD</Link></li>
                         <li><Link href="/service/basement-remodeling/garrett-park-md">Basement Remodeling in Garrett Park, MD</Link></li>

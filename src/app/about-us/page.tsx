@@ -1,3 +1,4 @@
+import ResponsiveImage from "@/components/Common/ResponsiveImage";
 import Link from 'next/link';
 
 import styles from './style.module.scss';
@@ -8,27 +9,35 @@ import CalltoAction from '@/components/CalltoAction';
 import NavitemActive from "@/components/Common/NavitemActive";
 
 import { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo/resolve";
 
 import StarsIcon from '@/assets/stars.svg';
+import PageSchema from "@/components/Schema/PageSchema";
+import { withOgImage } from "@/data/seo/ogImages";
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: "About DMV General Contracting Group | Licensed General Contractor Bethesda MD",
-  description: "Learn about DMV General Contracting Group — a trusted design-build general contractor serving Bethesda MD, Virginia & DC. Years of experience, licensed in-house teams & 4.9★ rated. Meet our team.",
+  description: "Learn about DMV General Contracting Group — a trusted design-build general contractor serving Bethesda MD & DC. Years of experience, licensed in-house teams & 4.9★ rated. Meet our team.",
   
   alternates: {
     canonical: "/about-us",
   },
 };
 
+export function generateMetadata(): Promise<Metadata> {
+  return pageMetadata("/about-us", baseMetadata).then((metadata) => withOgImage(metadata, "/about-us"));
+}
+
 function AboutPage() {
 
 	return (
 		<main className='page-wrapper'>
+			<PageSchema path="/about-us" />
 			<NavitemActive nav="about" />
 			<div className={styles['about-page']}>
 				<div className={styles['banner-holder']}>
 					<div className={`image-holder ${styles['main-image-holder']}`}>
-						<img src={'/images/hero-banner.jpg'} alt={'banner'} />
+						<ResponsiveImage src={'/images/hero-banner.webp'} alt={'banner'} priority />
 					</div>
 					<div className={styles['content-data']}>
 						{/* <span className='sub-title'>Specializing in Home remodeling</span> */}
@@ -39,19 +48,19 @@ function AboutPage() {
 					<div className='container'>
 						<div className='row'>
 							<div className='col-md-8'>
-								<h3 className='section-title mb-2'>
+								<h2 className='section-title mb-2 h3'>
 									<div className={'stars-icon'}>
 										<StarsIcon />
 									</div>
 									About DMV General Contracting Group
-								</h3>
+								</h2>
 								<p>We are a full-service <span className='fw-bold'>general contractor</span> keenly focused on home improvement and residential construction projects that are built to start. With a vision to redefine the excellent standards in the industry, we began this <span className='fw-bold'>construction company</span> serving homeowners who want unparalleled <span className='fw-bold'>building and renovation solutions</span> without any stress and shortcuts.</p>
 								<div className='desc-item'>
-									<h5 className={styles['desc-item--title']}>Our Mission:</h5>
+									<h3 className={`${styles['desc-item--title']} h5`}>Our Mission:</h3>
 									<p>We strive to exceed client's expectations with a focus on reliable construction, smart design, and renovations that add function, comfort, and long-term value to every project we take on.</p>
 								</div>
 								<div className='desc-item'>
-									<h5 className={styles['desc-item--title']}>Core Values:</h5>
+									<h4 className={`${styles['desc-item--title']} h5`}>Core Values:</h4>
 									<p>Each of our projects reflects our promise to treat and improve your home as if it were our own.</p>
 								</div>
 								<div className='desc-item'>
@@ -70,7 +79,7 @@ function AboutPage() {
 							</div>
 							<div className='col-md-4'>
 								<div className={`image-holder ${styles['gus-image']}`}>
-									<img src={'/images/gus-port.jpg'} alt={'banner'} />
+									<ResponsiveImage src={'/images/gus-port.webp'} alt={'banner'} />
 								</div>
 							</div>
 						</div>					

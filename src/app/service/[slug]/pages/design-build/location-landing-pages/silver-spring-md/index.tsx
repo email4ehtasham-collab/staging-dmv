@@ -21,15 +21,15 @@ const SilverSpringMD = () => {
             answer: "Silver Spring homes are priced below Bethesda and Chevy Chase equivalents despite sharing the same Montgomery County school district, the same proximity to DC employment, and comparable Metro access at Silver Spring station — the metro area's largest transit hub with both Red Line and Ride On connections. This gap between Silver Spring's current prices and its underlying location value means renovation dollars build equity against a lower base — a well-executed design-build renovation on a $725,000 Silver Spring home produces a stronger percentage return than the same renovation on a $900,000 Bethesda home. As Silver Spring's community trajectory continues improving through downtown revitalization and surrounding neighborhood investment, renovation-driven equity gains compound that advantage further."
         },
         {
-            question: "How does DMV-GC Group handle MoCo DPS permits for Silver Spring projects?",
-            answer: "Silver Spring is unincorporated Montgomery County — all building permits go through MoCo DPS at 2425 Reedie Drive, Wheaton. DMV-GC Group's permit office is based in North Bethesda, directly adjacent to Silver Spring along the Georgia Avenue corridor — the same permit jurisdiction that serves Silver Spring. Our in-house permit team handles all MoCo DPS filings, structural plan reviews, zoning submissions, and inspection scheduling for every Silver Spring project. We file complete packages that do not require supplemental submissions. Silver Spring homeowners never contact MoCo DPS during their project."
+            question: "How does DMV General Contracting Group handle MoCo DPS permits for Silver Spring projects?",
+            answer: "Silver Spring is unincorporated Montgomery County — all building permits go through MoCo DPS at 2425 Reedie Drive, Wheaton. DMV General Contracting Group's permit office is based in North Bethesda, directly adjacent to Silver Spring along the Georgia Avenue corridor — the same permit jurisdiction that serves Silver Spring. Our in-house permit team handles all MoCo DPS filings, structural plan reviews, zoning submissions, and inspection scheduling for every Silver Spring project. We file complete packages that do not require supplemental submissions. Silver Spring homeowners never contact MoCo DPS during their project."
         },
         {
             question: "Can a Silver Spring split-level support an open-concept conversion?",
-            answer: "In most cases, yes — but only when the load-bearing status of walls in the conversion area is confirmed by a structural engineer before any demolition begins. Silver Spring's 1950s–1970s split-levels have load-bearing walls at locations that are not always visually obvious, and the multi-level floor plate creates structural conditions that differ from single-story or two-story construction. DMV-GC Group's in-house structural engineers walk Silver Spring homes and assess load-bearing wall conditions before any design is finalized — so the open-concept layout you approve is one that can actually be built without mid-project structural discoveries."
+            answer: "In most cases, yes — but only when the load-bearing status of walls in the conversion area is confirmed by a structural engineer before any demolition begins. Silver Spring's 1950s–1970s split-levels have load-bearing walls at locations that are not always visually obvious, and the multi-level floor plate creates structural conditions that differ from single-story or two-story construction. DMV General Contracting Group's in-house structural engineers walk Silver Spring homes and assess load-bearing wall conditions before any design is finalized — so the open-concept layout you approve is one that can actually be built without mid-project structural discoveries."
         },
         {
-            question: "Is DMV-GC Group licensed for design-build work in Silver Spring, MD?",
+            question: "Is DMV General Contracting Group licensed for design-build work in Silver Spring, MD?",
             answer: "Yes. DMV General Contracting Group holds Maryland MHIC license #156178 — required for all home improvement and construction work in Silver Spring, which is unincorporated Montgomery County. Fully bonded, comprehensive general liability and workers' compensation coverage, and a 1-year workmanship warranty on every Silver Spring design-build project."
         }
     ];
@@ -59,7 +59,7 @@ const SilverSpringMD = () => {
                 <div className="banner">
                     <div className="icon">📈</div>
                     <div>
-                        <h3>Silver Spring Offers One of the Strongest Renovation Return-on-Investment Cases in Montgomery County — Because Silver Spring Home Prices Are Still Below Bethesda/Chevy Chase While Sharing the Same County School District, Same Transit Access, and Same Proximity to DC</h3>
+                        <h2 className="h3">Silver Spring Offers One of the Strongest Renovation Return-on-Investment Cases in Montgomery County — Because Silver Spring Home Prices Are Still Below Bethesda/Chevy Chase While Sharing the Same County School District, Same Transit Access, and Same Proximity to DC</h2>
                         <p>Silver Spring is directly served by Silver Spring Metro station — the largest transit hub in the Washington Metro system's Maryland suburbs, with both Red Line rail and extensive Ride On bus connections — and sits squarely within Montgomery County's school district, directly adjacent to DC employment corridors. Despite these location attributes, Silver Spring home prices consistently run below Bethesda and Chevy Chase equivalents in the same county. That gap is the renovation ROI opportunity. A Silver Spring homeowner who invests $120,000–$200,000 in a well-designed rear addition and whole-home renovation is not paying the premium that the same renovation costs in Bethesda — they are paying Silver Spring construction prices and capturing appreciation as the community's trajectory continues upward through downtown revitalization and neighborhood investment. DMV General Contracting Group has completed design-build renovations throughout Silver Spring's residential neighborhoods — Takoma Park, Forest Glen, Woodmoor, Colesville, and the established neighborhoods surrounding Silver Spring station — delivering additions, open-concept conversions, ADU constructions, and whole-home renovations under one contract, one team, and one point of accountability.</p>
                     </div>
                 </div>
@@ -96,12 +96,14 @@ const SilverSpringMD = () => {
                 </div>
 
                 <table className="compare-table">
+                    <tbody>
                     <tr><th>Factor</th><th>Design-Build (DMV-GC Group)</th><th>Traditional (Separate Architect + GC)</th></tr>
                     <tr><td><strong>Budget accuracy</strong></td><td>Construction team prices design in real time — no bid shock</td><td>Architect designs, GC bids higher — redesign costs time and money</td></tr>
                     <tr><td><strong>Structural assessment</strong></td><td>Engineer walks home before design — no mid-demo surprises</td><td>GC discovers load-bearing wall mid-demolition — change order</td></tr>
                     <tr><td><strong>Permit filing</strong></td><td>In-house team files complete MoCo DPS package first try</td><td>Incomplete package requires resubmission — weeks of delay</td></tr>
                     <tr><td><strong>Accountability</strong></td><td>One firm responsible — no blame gap between architect and GC</td><td>Architect and GC blame each other for overruns and delays</td></tr>
                     <tr><td><strong>ROI impact</strong></td><td>Budget-accurate project preserves renovation return</td><td>Every overrun directly compresses the ROI</td></tr>
+                    </tbody>
                 </table>
 
                 <h2>Our In-House Design-Build Team for Silver Spring Projects</h2>
@@ -118,7 +120,7 @@ const SilverSpringMD = () => {
                 <div className="author-box">
                     <div className="author-avatar">🏗️</div>
                     <div className="author-info">
-                        <h4>About DMV-GC Group — Silver Spring's Design-Build Contractor</h4>
+                        <h3 className="h4">About DMV-GC Group — Silver Spring's Design-Build Contractor</h3>
                         <p>DMV General Contracting Group holds Maryland MHIC license #156178 and is based in North Bethesda — directly adjacent to Silver Spring along the Georgia Avenue corridor. We have completed kitchen remodels, open-concept conversions, rear additions, ADU constructions, and whole-home renovations throughout Silver Spring's established residential neighborhoods. One firm, one contract, full accountability for Silver Spring homeowners.</p>
                         <div className="author-creds">
                             <span className="cred">MHIC #156178</span>
@@ -190,6 +192,7 @@ const SilverSpringMD = () => {
                 <h2>Design-Build Project Costs in Silver Spring, MD</h2>
 
                 <table className="cost-table">
+                    <tbody>
                     <tr><th>Project Type</th><th>Typical Design-Build Cost</th><th>Typical Value Added</th></tr>
                     <tr><td>Open-Concept Conversion</td><td>$18,000 – $50,000+</td><td>$30,000 – $60,000</td></tr>
                     <tr><td>Kitchen Remodel</td><td>$30,000 – $90,000+</td><td>$35,000 – $80,000</td></tr>
@@ -198,6 +201,7 @@ const SilverSpringMD = () => {
                     <tr><td>Rear or Side Addition</td><td>$90,000 – $270,000+</td><td>$140,000 – $240,000</td></tr>
                     <tr><td>ADU Construction</td><td>$65,000 – $200,000+</td><td>$1,500–$2,200/month rental</td></tr>
                     <tr><td>Whole-Home Renovation</td><td>$120,000 – $380,000+</td><td>Significant equity capture</td></tr>
+                    </tbody>
                 </table>
 
                 <div className="tip">

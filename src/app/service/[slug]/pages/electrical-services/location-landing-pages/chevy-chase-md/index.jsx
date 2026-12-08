@@ -68,7 +68,7 @@ const ChevyChaseMD = () => {
                     <div className="banner">
                         <div className="icon">⚡</div>
                         <div>
-                            <h3>Electrical work in Chevy Chase requires more than replacing a switch or installing a new circuit.</h3>
+                            <h2 className="h3">Electrical work in Chevy Chase requires more than replacing a switch or installing a new circuit.</h2>
                             <p>Chevy Chase includes newer neighborhoods as well as older residential properties and historic properties and designated historic areas. The right electrical approach depends on the home's age, existing wiring, panel capacity, renovation scope and, for designated historic properties, whether the proposed work falls under the City's historic-review requirements.</p>
                         </div>
                     </div>
@@ -301,7 +301,7 @@ const ChevyChaseMD = () => {
                             <li><Link href="/service/bathroom-remodeling/chevy-chase-md">Bathroom Remodeling in Chevy Chase, MD</Link></li>
                             <li><Link href="/service/siding-installation/chevy-chase-md">Siding Installation in Chevy Chase, MD</Link></li>
                             <li><Link href="/service/flooring-remodeling/chevy-chase-md">Flooring Installation in Chevy Chase, MD</Link></li>
-                            <li><Link href="/service/plumbing-services/chevy-chase-md">Plumbing Services in Chevy Chase, MD</Link></li>
+                            <li>Plumbing Services in Chevy Chase, MD</li>
                         </ul>
                     </div>
 

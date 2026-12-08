@@ -5,6 +5,7 @@ import axios from "axios";
 import { ToastContainer, toast } from "react-toastify";
 
 import styles from './style.module.scss';
+import { trackFormSuccess } from '@/lib/tracking';
 
 const ContactForm = () => {
     
@@ -23,6 +24,7 @@ const ContactForm = () => {
             const response = await axios.post('https://api.dmv-gc.com/api/auth/contact-form', formData);
             if (response.status === 200) {
                 toast.success('Form submitted successfully!',{ position: 'top-right' });
+                trackFormSuccess('contact_form');
                 setFormData({
                     name: '',
                     phoneNumber: '',

@@ -80,7 +80,7 @@ export default function BethesdaBathroomDesign() {
         <div className={styles.layoutContainer}>
           <div className={styles.subsectionHeader}>
             <span className={styles.stepNumber}>01</span>
-            <h3 className={styles.subsectionTitle}>House Style</h3>
+            <h3 className={`${styles.subsectionTitle} h3`}>House Style</h3>
           </div>
           <p className={styles.subsectionIntro}>The approach changes with the style of house:</p>
 
@@ -88,7 +88,7 @@ export default function BethesdaBathroomDesign() {
             {houseStyles.map((style) => (
               <article className={styles.layoutCard} key={style.title}>
                 <div className={styles.floorplan}>{style.graphic}</div>
-                <h4>{style.title}</h4>
+                <strong className={styles.layoutTitle}>{style.title}</strong>
                 <p>{style.text}</p>
               </article>
             ))}

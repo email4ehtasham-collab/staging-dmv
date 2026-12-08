@@ -64,7 +64,7 @@ const ChevyChaseMD = () => {
                 <div className="banner">
                     <div className="icon">🏛️</div>
                     <div>
-                        <h3>"Chevy Chase" Is Not One Town — It's Nine Separate Municipalities Packed Into a Few Square Miles, and One of Them Is a Full Historic District Requiring County Historic Preservation Commission Review Before a Single Siding Panel Comes Off</h3>
+                        <h2 className="h3">"Chevy Chase" Is Not One Town — It's Nine Separate Municipalities Packed Into a Few Square Miles, and One of Them Is a Full Historic District Requiring County Historic Preservation Commission Review Before a Single Siding Panel Comes Off</h2>
                         <p>Unlike almost anywhere else in Montgomery County, "Chevy Chase" is a colloquial name covering the Town of Chevy Chase, Chevy Chase Village, the Village of Martin's Additions, Chevy Chase Section 3, Chevy Chase Section 5, the Village of North Chevy Chase, the tiny Village of Drummond, the neighboring Town of Somerset, and an unincorporated pocket that goes straight to Montgomery County DPS — nine distinct local governments inside a few square miles along Connecticut Avenue. Several require their own local review of exterior work before or alongside a county permit. Chevy Chase Village carries an additional layer entirely: it is a designated historic district on the Montgomery County Master Plan for Historic Preservation, which means most full siding replacements need a Historic Area Work Permit (HAWP) reviewed by the county's Historic Preservation Commission — with Village-level review expected first. Getting the jurisdiction and the historic review sequence wrong here doesn't just delay a project, it can require re-doing the application from scratch. DMV General Contracting Group identifies exactly which of Chevy Chase's nine governments applies to your address before recommending a single material.</p>
                     </div>
                 </div>
@@ -330,7 +330,7 @@ const ChevyChaseMD = () => {
                         <li><Link href="/service/bathroom-remodeling/chevy-chase-md">Bathroom Remodeling in Chevy Chase, MD</Link></li>
                         <li><Link href="/service/basement-remodeling/chevy-chase-md">Basement Remodeling in Chevy Chase, MD</Link></li>
                         <li><Link href="/service/adu/chevy-chase-md">ADU Construction in Chevy Chase, MD</Link></li>
-                        <li><Link href="/service/decks/chevy-chase-md">Deck Building in Chevy Chase, MD</Link></li>
+                        <li>Deck Building in Chevy Chase, MD</li>
                         <li><Link href="/service/flooring-remodeling/chevy-chase-md">Flooring Installation in Chevy Chase, MD</Link></li>
                         <li><Link href="/service/design-build/chevy-chase-md">Design-Build Contractor in Chevy Chase, MD</Link></li>
                         <li><Link href="/service/roofing">Roofing in Chevy Chase, MD</Link></li>

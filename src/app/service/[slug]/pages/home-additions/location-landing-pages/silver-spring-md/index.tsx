@@ -58,7 +58,7 @@ const SilverSpringMD = () => {
                 <div className="banner">
                     <div className="icon">🏘️</div>
                     <div>
-                        <h3>Split-Level Structural Expertise — Why It Matters for Your Silver Spring, MD Addition</h3>
+                        <h2 className="h3">Split-Level Structural Expertise — Why It Matters for Your Silver Spring, MD Addition</h2>
                         <p>Silver Spring&apos;s 1950s–1970s split-levels and colonials present structural conditions that differ meaningfully from newer construction — load-bearing walls at unexpected locations, multi-level floor plates that complicate addition connections, and original electrical panels that often need upgrading when an addition expands the home&apos;s load. DMV General Contracting Group&apos;s in-house structural engineers and architects are experienced designing additions that integrate correctly with Silver Spring&apos;s split-level architecture — not just attaching a room to the rear elevation without understanding the structural context.</p>
                     </div>
                 </div>
